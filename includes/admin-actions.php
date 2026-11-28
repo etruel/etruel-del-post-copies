@@ -36,10 +36,17 @@ if ( ! defined( 'ABSPATH' ) ) exit;
  * @return void
 */
 function wpedpc_post_actions() {
-	if ( isset( $_POST['wpedpc_action'] ) ) {
-		$action = esc_html($_POST['wpedpc_action']);
-		do_action( 'wpedpc_' . $action, $_POST );
+	if ( ! isset( $_POST['wpedpc_action'] ) ) {
+		return;
 	}
+	// Only known actions, only for administrators. admin_init also runs for
+	// anonymous visitors on admin-ajax.php and admin-post.php.
+	$allowed = (array) apply_filters( 'wpedpc_allowed_post_actions', array( 'save_settings' ) );
+	$action  = sanitize_key( wp_unslash( $_POST['wpedpc_action'] ) );
+	if ( ! in_array( $action, $allowed, true ) || ! current_user_can( 'manage_options' ) ) {
+		return;
+	}
+	do_action( 'wpedpc_' . $action, $_POST );
 }
 add_action( 'admin_init', 'wpedpc_post_actions' );
 

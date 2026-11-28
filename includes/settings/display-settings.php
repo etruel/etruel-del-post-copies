@@ -37,6 +37,7 @@ function wpedpc_options_page() {
 
 	?>
 	<div class="wrap">
+		<h1><?php esc_html_e( 'Settings', 'etruel-del-post-copies' ); ?></h1>
 		<h2 class="nav-tab-wrapper">
 			<?php
 			foreach( wpedpc_get_settings_tabs() as $tab_id => $tab_name ) {
@@ -202,6 +203,8 @@ function wpedpc_update_settings($settings) {
 function wpedpc_cleaner_settings( $options = array() ) {
 	//All default values
 	$settings['excluded_ids'] = (isset($options['excluded_ids']) && !empty($options['excluded_ids']) ) ? $options['excluded_ids'] :  "";
+	// Only deletes data when the plugin is uninstalled (see uninstall.php), never on save.
+	$settings['delete_data_on_uninstall'] = ! empty( $options['delete_data_on_uninstall'] ) ? 1 : 0;
 	
 	if ( false == get_option( 'wpedpc_settings' ) ) {
 		add_option( 'wpedpc_settings', $settings );

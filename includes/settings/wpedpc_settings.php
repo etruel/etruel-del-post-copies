@@ -18,128 +18,88 @@ if ( ! defined( 'WP_ADMIN' ) ) {
 add_action( 'wpedpc_settings_tab_settings', 'wpedpc_settings' );
 function wpedpc_settings() {
 	global $wpedpc_options;
-
-	// Load saved options (fallback to empty array)
 	$wpedpc_options = get_option( 'wpedpc_settings', array() );
-
-	$extensions = function_exists( 'wpedpc_extensions' ) ? wpedpc_extensions() : array();
+	$ids            = array_filter( array_map( 'absint', explode( ',', (string) ( $wpedpc_options['excluded_ids'] ?? '' ) ) ) );
 	?>
-	<style>
-		.postbox .handlediv{
-			float: right;
-			text-align: center;
-		}
-		.postbox .hndle {
-		  border-bottom: 1px solid #ccd0d4;
-		}
-		#poststuff .stuffbox > h3, #poststuff h2, #poststuff h3.hndle {
-			font-size: 14px;
-			padding: 8px 12px;
-			margin: 0;
-			line-height: 1.4;
-		}
-		@media (max-width: 850px){
-			#wpbody-content #post-body.columns-2 #postbox-container-1 {
-		    margin-right: 0;
-		    width: 100%;
-			}
-			#poststuff #post-body.columns-2 #side-sortables {
-				min-height: 0;
-				width: auto;
-			}
-		}
-	</style>
-
-	<div class="metabox-holder">
-		<div class="wrap">
-			<h2><?php _e( 'Global Settings', 'etruel-del-post-copies' ); ?></h2>
-
-			<!-- Form: method POST, action empty (same page). -->
-			<form method="post" id="edpcsettings" action="">
-				<div id="poststuff">
-					<div id="post-body" class="metabox-holder columns-2">
-						<div id="postbox-container-1" class="postbox-container">
-							<?php
-							// Keep your external "myplugins.php" include if present
-							if ( file_exists( __DIR__ . '/myplugins.php' ) ) {
-								include __DIR__ . '/myplugins.php';
-							}
-							?>
-						</div>
-
-						<div id="postbox-container-2" class="postbox-container">
-							<div id="normal-sortables" class="meta-box-sortables ui-sortable">
-								<?php wp_nonce_field( 'wpedpc-settings' ); ?>
-
-								<div id="exluded-post" class="postbox">
-									<button type="button" class="handlediv button-link" aria-expanded="true">
-										<span class="screen-reader-text"><?php _e( 'Click to toggle' ); ?></span>
-										<span class="toggle-indicator" aria-hidden="true"></span>
-									</button>
-
-									<h3 class="hndle ui-sortable-handle">
-										<span class="dashicons dashicons-welcome-write-blog"></span>
-										<span><?php _e( 'Exclude Posts Settings', 'etruel-del-post-copies' ); ?></span>
-									</h3>
-
-									<div class="inside">
-										<p><b><?php _e( 'Exclude Posts (types) by ID separated by commas:', 'etruel-del-post-copies' ); ?></b></p>
-
-										<!-- Escaped value to prevent execution on output -->
-										<input class="large-text" type="text"
-										       value="<?php echo esc_attr( $wpedpc_options['excluded_ids'] ?? '' ); ?>"
-										       name="excluded_ids">
-
-										<p class="description"><?php _e( 'If you want some posts/pages never be deleted by any campaign of this plugin, you can type here its IDs, and will be excluded from ALL delete queries.', 'etruel-del-post-copies' ); ?><br>
-											<?php _e( 'To get Post IDs Go to Posts in your WordPress admin, and click the post you need the ID of. Then, if you look in the address bar of your browser, you\'ll see something like this:', 'etruel-del-post-copies' ); ?><br>
-											<code><?php echo esc_html( admin_url( '/post.php' ) ); ?>?post=<b>1280</b>&action=edit</code> <?php _e( 'The number, in this case 1280, is the post ID.', 'etruel-del-post-copies' ); ?>
-										</p>
-									</div>
-								</div>
-
-								<div class="clear"></div>
-
-								<?php do_action( 'wpedpc_global_settings_form' ); ?>
-
-								<div class="clear"></div>
-
-								<div class="postbox">
-									<button type="button" class="handlediv button-link" aria-expanded="true">
-										<span class="screen-reader-text"><?php _e( 'Click to toggle' ); ?></span>
-										<span class="toggle-indicator" aria-hidden="true"></span>
-									</button>
-
-									<h3 class="hndle ui-sortable-handle">
-										<span class="dashicons dashicons-admin-tools"></span>
-										<span><?php _e( 'Uninstalling Options', 'etruel-del-post-copies' ); ?></span>
-									</h3>
-
-									<div class="inside">
-										<p><b><?php _e( "Uninstalling Plugin Delete Post Copies.", 'etruel-del-post-copies' ); ?></b></p>
-										<label>
-											<input class="checkbox-input" type="checkbox" value="1" name="wpedpc_uninstall_plugin">
-											<?php _e( "Delete all options and also delete all campaigns of this plugin.", 'etruel-del-post-copies' ); ?>
-										</label>
-										<p class="description">
-											<?php _e( "By checking this option you will delete all data and campaigns of this plugin and deactivate it when save changes.", 'etruel-del-post-copies' ); ?><br>
-											<strong><?php _e( "CAUTION: ", 'etruel-del-post-copies' ); ?></strong> <?php _e( "This action can't be undo.", 'etruel-del-post-copies' ); ?><br>
-										</p>
-									</div>
-								</div>
-
-								<div class="clear"></div>
-
-								<input type="hidden" name="wpedpc_action" value="save_settings" />
-								<input type="hidden" name="do" value="WPdpc_setup" />
-								<input id="submit" type="submit" name="submit" class="button-primary" value="<?php _e( 'Save Changes', 'etruel-del-post-copies' ); ?>" />
-							</div>
-						</div>
-					</div>
+	<form method="post" id="edpcsettings" action="" class="wpedpc-settings">
+		<?php wp_nonce_field( 'wpedpc-settings' ); ?>
+		<div class="wpedpc-card">
+			<div class="wpedpc-settings-row">
+				<div>
+					<h2><label for="excluded_posts"><?php esc_html_e( 'Posts no rule may touch', 'etruel-del-post-copies' ); ?></label></h2>
+					<p class="description"><?php esc_html_e( 'Use this for pages and posts that must never be removed, like your home page or legal notices.', 'etruel-del-post-copies' ); ?></p>
 				</div>
-			</form>
-
+				<div>
+					<select id="excluded_posts" name="excluded_ids[]" multiple="multiple" class="wpedpc-select2" data-placeholder="<?php esc_attr_e( 'Search posts by title', 'etruel-del-post-copies' ); ?>">
+						<?php foreach ( $ids as $id ) : ?>
+							<option value="<?php echo (int) $id; ?>" selected="selected"><?php echo esc_html( '#' . $id . ' ' . get_the_title( $id ) ); ?></option>
+						<?php endforeach; ?>
+					</select>
+					<?php
+					// Front page, posts page, privacy page...: always protected, not editable here.
+					$always = class_exists( 'WPEDPC_Finder' ) ? WPEDPC_Finder::core_protected_ids() : array();
+					$names  = array();
+					foreach ( $always as $always_id ) {
+						if ( get_post( $always_id ) ) {
+							$names[] = esc_html( '#' . $always_id . ' ' . get_the_title( $always_id ) );
+						}
+					}
+					?>
+					<p class="description wpedpc-always-protected">
+						<?php
+						if ( $names ) {
+							/* translators: %s: list of pages. */
+							echo wp_kses_post( sprintf( __( 'Always protected, without adding them here: %s (front page, posts page, privacy policy and shop pages).', 'etruel-del-post-copies' ), implode( ', ', $names ) ) );
+						} else {
+							esc_html_e( 'The front page, the posts page and the privacy policy page are always protected, once they are set in Settings › Reading and Settings › Privacy.', 'etruel-del-post-copies' );
+						}
+						?>
+					</p>
+				</div>
+			</div>
 		</div>
-	</div>
+
+		<?php do_action( 'wpedpc_global_settings_form' ); ?>
+
+		<div class="wpedpc-card">
+			<div class="wpedpc-settings-row">
+				<div>
+					<h2><?php esc_html_e( 'When the plugin is deleted', 'etruel-del-post-copies' ); ?></h2>
+					<p class="description"><?php esc_html_e( 'Deactivating the plugin always keeps your rules and history.', 'etruel-del-post-copies' ); ?></p>
+				</div>
+				<div>
+					<label class="wpedpc-check">
+						<input type="checkbox" value="1" name="delete_data_on_uninstall" <?php checked( ! empty( $wpedpc_options['delete_data_on_uninstall'] ) ); ?>>
+						<?php esc_html_e( 'Delete all rules, history and settings', 'etruel-del-post-copies' ); ?>
+					</label>
+					<p class="description"><?php esc_html_e( 'Takes effect only when you delete the plugin from the Plugins screen. Nothing is removed when you save this page.', 'etruel-del-post-copies' ); ?></p>
+				</div>
+			</div>
+		</div>
+
+		<input type="hidden" name="wpedpc_action" value="save_settings" />
+		<input type="hidden" name="do" value="WPdpc_setup" />
+		<p class="submit"><input id="submit" type="submit" name="submit" class="button button-primary" value="<?php esc_attr_e( 'Save Changes', 'etruel-del-post-copies' ); ?>" /></p>
+	</form>
+
+	<?php if ( ! defined( 'WPEDPC_OP_VER' ) ) : ?>
+		<aside class="wpedpc-pro-card" aria-label="<?php esc_attr_e( 'PRO add-on', 'etruel-del-post-copies' ); ?>">
+			<div>
+				<h2><?php esc_html_e( 'Delete posts by date', 'etruel-del-post-copies' ); ?></h2>
+				<p><?php esc_html_e( 'The PRO add-on adds a “Delete by date” section to every rule: remove posts older than a date or keep only the last few months.', 'etruel-del-post-copies' ); ?></p>
+			</div>
+			<a class="button" href="https://etruel.com/downloads/etruel-del-post-copies-pro/" target="_blank" rel="noopener"><?php esc_html_e( 'Learn more', 'etruel-del-post-copies' ); ?></a>
+		</aside>
+	<?php endif; ?>
+	<p class="wpedpc-muted">
+		<?php
+		printf(
+			/* translators: %s: link to the reviews page. */
+			esc_html__( 'Does this plugin help you? %s', 'etruel-del-post-copies' ),
+			'<a href="https://wordpress.org/support/plugin/etruel-del-post-copies/reviews/#new-post" target="_blank" rel="noopener">' . esc_html__( 'Leave a review on WordPress.org', 'etruel-del-post-copies' ) . '</a>'
+		);
+		?>
+	</p>
 	<?php
 }
 
@@ -151,21 +111,18 @@ add_action( 'wpedpc_save_settings', 'wpedpc_settings_save' );
 function wpedpc_settings_save() {
 	// Capability check
 	if ( ! current_user_can( 'manage_options' ) ) {
-		wp_die( __( 'You do not have permission to perform this action.', 'etruel-del-post-copies' ) );
+		wp_die( esc_html__( 'You do not have permission to perform this action.', 'etruel-del-post-copies' ) );
 	}
 
 	// Nonce check
 	if ( ! isset( $_REQUEST['_wpnonce'] ) || ! wp_verify_nonce( wp_unslash( $_REQUEST['_wpnonce'] ), 'wpedpc-settings' ) ) {
-		wp_die( __( 'Try again', 'etruel-del-post-copies' ) );
+		wp_die( esc_html__( 'The link has expired. Go back, reload the page and try again.', 'etruel-del-post-copies' ) );
 	}
 
 	if ( 'POST' === $_SERVER['REQUEST_METHOD'] ) {
 
-		// Handle uninstall option (same behavior you had)
-		if ( isset( $_POST['wpedpc_uninstall_plugin'] ) && $_POST['wpedpc_uninstall_plugin'] ) {
-			add_action( 'admin_notices', 'wpedpc_deactivating_notice' );
-			return;
-		}
+		// The old "delete everything now" checkbox is gone: data is only removed by
+		// uninstall.php when "Delete all plugin data when uninstalling" is checked.
 
 		// Allow other filters to process/clean the settings. We added a filter below to sanitize excluded_ids.
 		$cfg = apply_filters( 'wpedpc_clean_settings', wp_unslash( $_POST ) );
@@ -178,7 +135,7 @@ function wpedpc_settings_save() {
 		} else {
 			// Fallback: directly update option (sanitized by filter)
 			update_option( 'wpedpc_settings', $cfg );
-			wpedpc_add_admin_notice( array( 'text' => __( 'Settings saved (fallback).', 'etruel-del-post-copies' ), 'below-h2' => false ) );
+			wpedpc_add_admin_notice( array( 'text' => __( 'Settings saved.', 'etruel-del-post-copies' ), 'below-h2' => false ) );
 		}
 	}
 }
@@ -254,62 +211,3 @@ function wpedpc_clean_existing_options_on_admin_init() {
 	}
 }
 
-/**
- * Admin header notify + uninstall behavior (kept from your original code, slightly cleaned)
- */
-function wpedpc_deactivating_notice() {
-
-	// Delete all plugin campaigns
-	$args = array(
-		'post_type'   => 'wpedpcampaign',
-		'post_status' => get_post_stati(),
-		'numberposts' => -1,
-	);
-	$campaigns  = get_posts( $args );
-	$ccount     = 0;
-	$statuserr  = 0;
-
-	foreach ( $campaigns as $campaign ) {
-		$postid = $campaign->ID;
-		if ( $postid != '' ) {
-			$custom_field_keys = get_post_custom_keys( $postid );
-			if ( is_array( $custom_field_keys ) ) {
-				foreach ( $custom_field_keys as $key => $value ) {
-					delete_post_meta( $postid, $key, '' );
-				}
-			}
-			$error = wp_delete_post( $postid, true );
-			if ( ! $error ) {
-				$statuserr++;
-			} else {
-				$ccount++;
-			}
-		}
-	}
-
-	delete_option( 'wpedpc_settings' );
-	$mess = sprintf( __( 'All Settings and %s campaigns were deleted and the plugin was deactivated.', 'etruel-del-post-copies' ), $ccount );
-	$mess .= '<br />';
-	if ( $statuserr > 0 ) {
-		$mess = sprintf( __( 'There was %s errors when the campaigns were being deleted.', 'etruel-del-post-copies' ), $statuserr );
-		$mess .= '<br />';
-	}
-	$mess .= __( 'Now you can uninstall WP Delete Post Copies from plugins Page.', 'etruel-del-post-copies' );
-	$mess .= '<br />';
-	$mess .= '<a href="' . esc_url( admin_url( 'plugins.php#wp-delete-post-copies' ) ) . '">' . __( 'Go To Plugins Page to uninstall now.', 'etruel-del-post-copies' ) . '</a>';
-	$class  = "notice";
-	$class .= " is-dismissible";
-	$class .= " below-h2";
-
-	$wpedpc_message = '<div id="message" class="' . esc_attr( $class ) . '"><p>' . $mess . '</p></div>';
-
-	// Deactivate plugin
-	if ( defined( 'WPEDPC_PLUGIN_FILE' ) ) {
-		deactivate_plugins( plugin_basename( WPEDPC_PLUGIN_FILE ) );
-	}
-
-	echo $wpedpc_message;
-
-	// Exit to prevent further rendering (matches original behavior)
-	exit;
-}
