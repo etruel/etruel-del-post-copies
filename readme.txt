@@ -2,9 +2,10 @@
 Contributors: etruel, khaztiel, gerarjos14, vanbom  
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=VTNR4BH8XPDR6  
 Tags: posts, duplicates, delete, duplicated posts, remove copies  
-Requires at least: 3.1.0  
-Tested up to: 6.9.4
-Stable tag: 6.0.4
+Requires at least: 6.2  
+Tested up to: 7.1
+Requires PHP: 7.4
+Stable tag: 7.0.0
 License: GPLv2 or later  
 License URI: http://www.gnu.org/licenses/gpl-2.0.html  
 
@@ -22,21 +23,17 @@ Maker of Campaigns of deletes. With every campaign can search and delete duplica
 
 === Key Features ===
 
-* Detects duplicates by **title**, **content**, or both.
-* Supports **manual or scheduled** deletion via WordPress cron.
-* Choose to keep the **first** or **last** post among duplicates.
-* Filter by **categories**, **post types**, and **post status** (including revisions and inherit).
-* Supports all post types (public or private).
-* Choose to move **posts to trash** or **delete them permanently**, including attachments and images.
-* Allows limiting queries to avoid server timeouts or heavy loads.
-* It also deletes:
-  - Attachments (media files linked to posts).
-  - Locally hosted images found in `<img>` HTML tags in post content.
-  - Custom metadata from the `postmeta` table.
-* Preview posts before deletion.
-* Exclude posts by specific IDs.
-* Manually delete single posts from the preview table.
-* Logs stored in tabs for better performance and quick reference.
+* Detects duplicates by **title**, **content**, or both, optionally ignoring capitalization and extra spaces.
+* Finds duplicates on large sites: the database returns only the repeated posts, whatever the size of the site.
+* **Review before removing:** every manual clean-up shows the duplicate groups first. You choose which copy stays in each group and can skip any copy.
+* Choose which copy is kept: the oldest, the newest, the most recently edited, the one with most comments or the one with a featured image.
+* **Move to Trash by default.** Deleting permanently is a separate option and asks you to type the number of posts to confirm.
+* Clean-ups run in small batches with a progress bar and a **Stop** button, so the server never times out.
+* **History** of every run: which posts were removed, which post was kept instead, **Restore** while they are in the Trash, and a CSV report.
+* Optional **schedule**: every day, every week, every few hours or a custom cron expression.
+* Filter by **post types**, **post status** and **categories**. Internal post types are hidden unless you ask for them.
+* Protect posts that no rule may touch.
+* Attached files and images in the content are only deleted with "Delete permanently", only inside the uploads folder and only if no other post uses them.
 
 == Why use WP Delete Post Copies? ==
 
@@ -48,9 +45,9 @@ Cleaning up duplicate content is essential for:
 ✅ **Maintaining editorial quality** — Keep your content clear and consistent.  
 ✅ **Saving time** — Automate cleanups and avoid tedious manual checks.
 
-== Why use WP Delete Post Copies? ==
+== Large sites ==
 
-Is probable that if there is a large amount of duplicated posts, for the timeouts on each server, the query can be interrupted when is proceeding manually and therefore the log can't be recorded. To avoid this decreases the "Limit per time" value. A value of 100 or 150 is suitable, but also with 10 at a time, works very well.
+Manual clean-ups work in batches of 10 posts per request, so they are not interrupted by server timeouts. Scheduled runs remove up to "copies per run" posts each time (100 by default); lower that value on slow servers.
 
 **PLEASE MAKE BACKUPs OF YOUR DATABASE AND FILES BEFORE USE.**
 This will avoid you many problems if something goes wrong.
@@ -86,18 +83,30 @@ You can either install it automatically from the WordPress admin, or do it manua
 
 1. Upload the plugin to `/wp-content/plugins/` and unzip it.
 2. Activate it from the **Plugins** menu in WordPress.
-3. Go to **Deletes** on menu to start using it.
+3. Go to **Duplicate Posts** in the admin menu and run a quick scan, or create a rule.
 
 == Screenshots ==
-1. Settings Page with Global options.
-1. Campaigns of deletes Page.
-1. Editing a Campaign.
-1. Running a Campaign in manual mode to delete duplicates.
-1. You can see a table with duplicated posts to delete and its details or attachments.  
-1. You can delete a single post by mouse click and get details of this action by clicking the title.
-1. The logs are also in a new tab saving time to load the page. Click on title to refresh.
+1. Rules list: schedule switch, what each rule compares and the result of its last run.
+2. Step 1 of a rule: where to look and what counts as a duplicate.
+3. Step 2: review the duplicate groups. The kept copy is marked in green.
+4. Step 3: Move to Trash (recommended) or delete permanently.
+5. Deleting permanently asks you to type the number of posts.
+6. Done: summary, View Trash, CSV report and History.
 
 == Changelog ==
+
+= 7.0.0 =
+
+* **New interface:** "Duplicate Posts" menu with Rules (previously Campaigns), a 3-step rule editor (What to compare, Review, Clean up), a History page and a simpler Settings page.
+* **Review before removing:** manual clean-ups always show the duplicate groups first and only remove the posts you saw.
+* **Better detection:** duplicates are found with SQL, so they are found on sites of any size. The posts-per-run limit now counts copies, not posts read.
+* **Choose which copy stays:** oldest, newest, most recently edited, most comments or with a featured image. Option to ignore capitalization and extra spaces.
+* **Safer by default:** Move to Trash is the default; files are never deleted in Trash mode; deleting permanently asks for confirmation.
+* **Batches with progress and Stop**, history of every post removed, **Restore** and **CSV report**.
+* **Simple schedule** without cron knowledge: at regular intervals (5 minutes to 12 hours), on chosen days of the week at up to 4 times, or once a month. A plain-language summary and the next 3 runs are shown while you edit. Cron expressions stay available as an advanced option, checked as you type. New rules do not run automatically until you turn it on.
+* **Security:** closed public AJAX endpoints, nonces and capability checks everywhere, file deletion limited to the uploads folder, escaped output and sanitized input.
+* **Fixes:** scheduled rules that stopped running, "Deactivate" that did not deactivate, running a rule turning its schedule on, Run Now errors, posts repeated in several categories, empty titles counted as duplicates, uninstall option deleting data on save, and more.
+* Requires WordPress 6.2 and PHP 7.4 or later.
 
 = 6.0.4 Mar 24, 2026 =
 

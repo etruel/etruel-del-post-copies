@@ -24,6 +24,7 @@ function wpedpc_admin_rate_us( $footer_text ) {
 	global $typenow;
 
 	if ( $typenow == 'wpedpcampaign' ) {
+		/* translators: 1: etruel.com URL, 2: WordPress.org reviews URL. */
 		$rate_text = sprintf( __( 'Thank you for using <a href="%1$s" target="_blank">WP Delete Post Copies</a>! Please <a href="%2$s" target="_blank">rate us</a> on <a href="%2$s" target="_blank">WordPress.org</a>', 'etruel-del-post-copies' ),
 			'http://etruel.com',
 			'https://wordpress.org/support/view/plugin-reviews/etruel-del-post-copies?filter=5&rate=5#postform'

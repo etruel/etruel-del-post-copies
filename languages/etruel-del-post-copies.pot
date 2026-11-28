@@ -1,805 +1,2787 @@
-#, fuzzy
+# Copyright (C) 2026 Etruel Developments LLC
+# This file is distributed under the same license as the WP Delete Post Copies plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: WP Delete Post Copies\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2021-10-07 03:20+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Project-Id-Version: WP Delete Post Copies 7.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/etruel-del-post-copies\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: \n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Loco https://localise.biz/\n"
-"X-Loco-Version: 2.5.3; wp-5.8.1\n"
+"POT-Creation-Date: 2026-11-28T14:49:16+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: etruel-del-post-copies\n"
-"X-Poedit-Basepath: ..\n"
-"X-Poedit-SearchPath-0: .\n"
-"Language: "
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:233
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:388
+#. Plugin Name of the plugin
+#: edel-post-copies.php
+msgid "WP Delete Post Copies"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: edel-post-copies.php
+msgid "https://etruel.com/downloads/wp-delete-post-copies/"
+msgstr ""
+
+#. Description of the plugin
+#: edel-post-copies.php
+msgid "Delete duplicate posts by title or content, including attachments, with powerful filters. Supports manual and scheduled cleanups."
+msgstr ""
+
+#. Author of the plugin
+#: edel-post-copies.php
+msgid "Etruel Developments LLC"
+msgstr ""
+
+#. Author URI of the plugin
+#: edel-post-copies.php
+msgid "https://etruel.com"
+msgstr ""
+
+#: edel-post-copies.php:65
+#: edel-post-copies.php:70
+msgid "Cheatin&#8217; huh?"
+msgstr ""
+
+#: edel-post-copies.php:162
+#: edel-post-copies.php:163
+#: edel-post-copies.php:238
+#: includes/meta-boxes-campaign.php:702
+#: includes/post-types.php:394
+#: includes/post-types.php:666
+msgid "History"
+msgstr ""
+
+#: edel-post-copies.php:171
+#: edel-post-copies.php:172
+#: includes/meta-boxes-campaign.php:1041
+#: includes/settings/display-settings.php:22
+#: includes/settings/display-settings.php:40
+msgid "Settings"
+msgstr ""
+
+#: edel-post-copies.php:182
+msgid "Every Five Minutes"
+msgstr ""
+
+#: edel-post-copies.php:239
+msgid "Download CSV"
+msgstr ""
+
+#: edel-post-copies.php:241
+msgid "Every run of every rule. Copies still in the Trash can be restored from here."
+msgstr ""
+
+#: edel-post-copies.php:243
+msgid "Filter by rule"
+msgstr ""
+
+#: edel-post-copies.php:245
+msgid "All rules"
+msgstr ""
+
+#: edel-post-copies.php:250
+msgid "Filter by result"
+msgstr ""
+
+#: edel-post-copies.php:252
+msgid "All results"
+msgstr ""
+
+#: edel-post-copies.php:253
+#: includes/meta-boxes-campaign.php:305
+#: includes/post-types.php:354
+msgid "Completed"
+msgstr ""
+
+#: edel-post-copies.php:254
+#: includes/meta-boxes-campaign.php:306
+msgid "Nothing to clean up"
+msgstr ""
+
+#: edel-post-copies.php:255
+#: includes/meta-boxes-campaign.php:307
+#: includes/post-types.php:352
+msgid "Stopped"
+msgstr ""
+
+#: edel-post-copies.php:256
+msgid "With errors"
+msgstr ""
+
+#: edel-post-copies.php:271
+msgid "- WordPress 6.2 or higher needed!"
+msgstr ""
+
+#: edel-post-copies.php:275
+msgid "- PHP 7.4 or higher needed!"
+msgstr ""
+
+#. translators: 1: etruel.com URL, 2: WordPress.org reviews URL.
+#: includes/admin-footer.php:28
 #, php-format
-msgid "!! Problem deleting post %s - %s !!"
+msgid "Thank you for using <a href=\"%1$s\" target=\"_blank\">WP Delete Post Copies</a>! Please <a href=\"%2$s\" target=\"_blank\">rate us</a> on <a href=\"%2$s\" target=\"_blank\">WordPress.org</a>"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:129
-#, php-format
-msgid "%1$s %2$s moved to the Trash."
-msgid_plural "%1$s %3$s moved to the Trash."
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:127
-#, php-format
-msgid "%1$s %2$s not updated, somebody is editing it."
-msgid_plural "%1$s %3$s not updated, somebody is editing them."
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:128
-#, php-format
-msgid "%1$s %2$s permanently deleted."
-msgid_plural "%1$s %3$s permanently deleted."
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:130
-#, php-format
-msgid "%1$s %2$s restored from the Trash."
-msgid_plural "%1$s %3$s restored from the Trash."
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:126
-#, php-format
-msgid "%1$s %2$s updated."
-msgid_plural "%1$s %3$s updated."
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:115
-#, php-format
-msgid "%1$s published."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:116
-#, php-format
-msgid "%1$s saved."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:49
-#, php-format
-msgid "%1$s Settings"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:117
-#, php-format
-msgid "%1$s submitted."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:113
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:114
-#, php-format
-msgid "%1$s updated."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:72
-#, php-format
-msgid "%s errors"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:74
-#, php-format
-msgid "%s posts"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:236
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:391
-#, php-format
-msgid "'%s' (ID #%s) Deleted!"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:187
-msgid "(Copy)"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/edel-post-copies.php:371
-msgid "- PHP 5.4.0 or higher needed!"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/edel-post-copies.php:367
-msgid "- WordPress 3.1 or higher needed!"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:372
-#, php-format
-msgid "-- img file:'%s' Deleted! "
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:357
-#, php-format
-msgid "-- Post image id:'%s' Deleted! "
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:384
-#, php-format
-msgid "-- Post META key:'%s', value: '%s'. Deleted! "
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/myplugins.php:7
-msgid "About"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:51
-msgid "Actions to do"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:364
-msgid "Activate"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:363
-msgid "Activate schedule"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:399
-msgid "Active:"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:39
-msgid "Add New"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:40
-#, php-format
-msgid "Add New %1$s"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/licenses-settings.php:21
-msgid ""
-"Add-On to enabled WP-Delete Post Copies plugin to delete posts by dates "
-"instead of duplicates. As prior certain date or prior to certains months ago."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:43
-msgid "All Campaigns"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:173
-#, php-format
-msgid ""
-"All Settings and %s campaigns were deleted and the plugin was deactivated."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:339
-msgid "Also delete media attachments:"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:345
-msgid "Also search and delete images in content:"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:88
-msgid "An error has occurred while attempting to execute this action"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:407
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:421
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:436
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:455
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:469
-msgid "Any (*)"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:91
-msgid "Are you sure you want to delete the post with ID:"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:71
-msgid "Auto"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:89
-msgid ""
-"By checking this option you will delete all data and campaigns of this "
-"plugin and deactivate it when save changes."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:508
-msgid "By default always remains first post added and others are deleted."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:80
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:79
-msgid "Campaign"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:302
-msgid "Campaign cleared"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:97
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:140
-msgid "Campaign ID must exist."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:81
-msgid "Campaign Results"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:262
-msgid "Campaign schedule activated"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:262
-msgid "Campaign schedule Deactivated"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:80
-msgid "Campaigns of Deletes"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:264
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:280
-msgid ""
-"Can't change campaign status.  You can try to refresh the page or inside "
-"campaign's edit."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/class-wpedpc-campaign.php:226
+#. translators: %s: property name.
+#: includes/class-wpedpc-campaign.php:242
 #, php-format
 msgid "Can't get property %s"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:643
-msgid "Categories"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:243
-msgid "Category"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:90
-msgid "CAUTION: "
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/edel-post-copies.php:76
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/edel-post-copies.php:81
-msgid "Cheatin&#8217; huh?"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:83
-msgid "Click here to load Logs"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/myplugins.php:13
-msgid "Click here to make a Donation"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:296
-msgid "Click to do the selected action."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:250
-msgid "Copy campaign failed, could not find original:"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:247
-msgid "Correct Post Date"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:246
-msgid "Correct Post ID"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:56
-msgid "Date"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:418
-msgid "Days:"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:364
-msgid "Deactivate"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:363
-msgid "Deactivate this campaign"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:87
-msgid "Delete all options and also delete all campaigns of this plugin."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:272
-msgid "Delete Copies Right Now"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:53
-msgid "Delete only in Categories"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:46
-msgid "Delete Post Copies Logs"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:296
-msgid "Don't Exist: "
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:52
-msgid "Duplicated Posts"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:41
-#, php-format
-msgid "Edit %1$s"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:103
-#, php-format
-msgid "Enter %s name here"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:273
-msgid "Erase Logs"
-msgstr ""
-
-#. Author of the plugin
-msgid "Etruel Developments LLC"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/plugins.php:54
-msgid "etruel's Store"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:611
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:64
-msgid "Exclude Posts (types) by ID separated by commas:"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/class-wpedpc-select2.php:49
-msgid "Exclude Posts (types) by title:"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:62
-msgid "Exclude Posts Settings"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:294
-msgid "Exist: "
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:59
-msgid "Finished In"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/plugins.php:25
-msgid "General Settings"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/licenses-settings.php:145
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/myplugins.php:51
-msgid "Get this extension"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:47
-msgid "Global Settings"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:296
-msgid "Go"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:181
-msgid "Go To Plugins Page to uninstall now."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:452
-msgid "Hours:"
-msgstr ""
-
-#. Author URI of the plugin
-msgid "https://etruel.com"
-msgstr ""
-
-#. URI of the plugin
-msgid "https://etruel.com/downloads/wp-delete-post-copies/"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:346
-msgid ""
-"If checked, all images into the post content will be deleted before delete "
-"post. CAUTION: this haven't trash."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:340
-msgid ""
-"If checked, the images and all media attached to the post will be deleted or "
-"moved to trash."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:326
-msgid ""
-"If checked, the posts are moved to trash, if not, the posts will be deleted "
-"permanently."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/myplugins.php:11
-msgid "If you like it, I really appreciate a donation."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:66
-msgid ""
-"If you want some posts/pages never be deleted by any campaign of this plugin,"
-" you can type here its IDs, and will be excluded from ALL delete queries."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:613
-msgid ""
-"If you want some posts/pages never be deleted by plugin, you can type here "
-"its IDs, and will be excluded from delete queries."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:509
-msgid "If you want to get the lastone check 2nd option."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:666
-msgid "Ignore Categories"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:667
-msgid ""
-"Ignore post categories in delete queries. Recommended as better performance."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:50
-msgid "Include/Exclude Posts"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/licenses-settings.php:120
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/display-settings.php:23
-msgid "Licenses"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:313
-msgid "Limit per time:"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:86
-msgid "Loading..."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:82
-msgid "Logs"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:119
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:27
-msgid "Logs of campaign deleted"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:525
-msgid "Look at on Content."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:524
-msgid "Look at on Title."
-msgstr ""
-
-#. Description of the plugin
-msgid ""
-"Maker of Campaigns of deletes. With every campaign can search and delete "
-"duplicated posts (types) by title or content on different categories."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:71
-msgid "Manual"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:466
-msgid "Minutes: "
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:57
-msgid "Mode"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:432
-msgid "Months:"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:325
-msgid "Move to Trash:"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:42
-#, php-format
-msgid "New %1$s"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/class-wpedpc-campaign.php:247
+#: includes/class-wpedpc-campaign.php:263
 msgid "New Campaign of Deletes"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:46
+#: includes/class-wpedpc-cleaner.php:151
+msgid "This post is not in the Trash any more."
+msgstr ""
+
+#: includes/class-wpedpc-cleaner.php:154
+msgid "This post was not moved to the Trash by Duplicate Posts."
+msgstr ""
+
+#: includes/class-wpedpc-cleaner.php:157
+msgid "You are not allowed to restore this post."
+msgstr ""
+
+#: includes/class-wpedpc-cleaner.php:164
+msgid "The post could not be restored."
+msgstr ""
+
+#: includes/class-wpedpc-finder.php:32
+msgid "The oldest post"
+msgstr ""
+
+#: includes/class-wpedpc-finder.php:33
+msgid "The newest post"
+msgstr ""
+
+#: includes/class-wpedpc-finder.php:34
+msgid "The most recently edited post"
+msgstr ""
+
+#: includes/class-wpedpc-finder.php:35
+msgid "The post with most comments"
+msgstr ""
+
+#: includes/class-wpedpc-finder.php:36
+msgid "The post with a featured image"
+msgstr ""
+
+#: includes/class-wpedpc-finder.php:64
+msgid "Duplicate posts"
+msgstr ""
+
+#: includes/class-wpedpc-finder.php:65
+msgid "Posts with the same title or content. One post of each group is kept."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:125
+msgid "Example:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:130
+msgid "Tip:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:136
+msgid "Start here"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:137
+msgid "This plugin finds posts that are repeated on your site and removes the extra copies. You keep one, the others go away."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:138
+msgid "You tell it what to look for with a “rule”. A rule is a short list of instructions, like a note you leave for the plugin: “look at my posts, find the ones with the same title, keep the oldest one and move the rest to the Trash”."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:139
+msgid "Your first clean-up in 4 steps"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:141
+msgid "Click “Add New Rule” at the top of this page."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:142
+msgid "Give it a name you will recognize, for example “Repeated news from feeds”. Leave the other options as they are: they are the safest ones."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:143
+msgid "Click “Scan”. Nothing is removed yet: you only see a list of what the rule found."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:144
+msgid "Look at the list. If it looks right, go to step 3 and click the clean-up button. The copies go to the Trash, so you can get them back."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:146
+msgid "You import news with a feed and the same story arrives three times. A rule that compares titles finds those three posts, keeps one and moves the other two to the Trash."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:151
+msgid "This list"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:152
+msgid "Each row is one rule. The columns tell you, at a glance, what each rule does:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:154
+msgid "Schedule:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:154
+msgid "the On/Off switch. On means the rule runs by itself at the times you chose. Off means it only runs when you start it."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:155
+msgid "Name:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:155
+msgid "click it to open the rule and change it."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:156
+msgid "Actions:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:156
+msgid "“Scan” checks the rule right here, under its row. “History” shows what the rule removed before."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:157
+msgid "Compares:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:157
+msgid "what makes two posts “the same” (title, content or both) and which copy is kept."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:158
+msgid "Looks in:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:158
+msgid "which kind of content the rule checks (posts, pages…) and in which state (published, draft…)."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:159
+msgid "Copies go to:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:159
+msgid "“Trash” (you can undo it) or “Deleted permanently” (red: it cannot be undone)."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:160
+msgid "Last run:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:160
+msgid "how the last clean-up went. Click the colored label to see what it removed."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:161
+msgid "Next run:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:161
+msgid "when the rule will run by itself, if its switch is On."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:163
+msgid "The boxes at the top add up every rule: how many copies were removed in the last 30 days, runs with errors, the next automatic run and how many rules are switched On."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:164
+msgid "To check several rules at once, tick their boxes, choose “Scan” in “Bulk actions” and click “Apply”."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:169
+msgid "Scan from the list"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:170
+msgid "The blue “Scan” button opens a small box under the rule. It tells you how many posts the rule would remove right now, without removing anything."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:171
+msgid "In that box you can:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:173
+#: includes/class-wpedpc-help.php:203
+msgid "Clean up:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:173
+msgid "the first button does what the rule says. If the rule deletes permanently, the button is red and you must type the number of posts to confirm."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:174
+msgid "See the list:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:174
+msgid "opens a window with every post that would go, so you can read it before deciding."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:175
+msgid "Review and choose in the editor:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:175
+msgid "opens the rule at step 2, where you can untick posts or choose another copy to keep."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:177
+msgid "The box says “3 copies would be removed from 2 groups. The copies go to the Trash.” You click “See the list”, check the titles, close the window and click “Move 3 copies to Trash”. A green check tells you it is done."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:178
+msgid "If you want to keep one of those posts, do not clean up from the list: use “Review and choose in the editor”. The list always removes everything the rule found."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:183
+msgid "Stay safe"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:184
+msgid "The plugin is careful, but these habits keep you out of trouble:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:186
+msgid "Use “Move to Trash”. If something goes wrong, you get the posts back from the Trash or from History. WordPress empties the Trash after 30 days."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:187
+msgid "Always look at the list (Scan) before cleaning up, above all the first time you use a rule."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:188
+msgid "Make a backup of your site before a big clean-up, above all with “Delete permanently”."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:189
+msgid "Protect the posts that must never go: in the rule (“Never touch these posts”) or for every rule in Settings."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:191
+msgid "The plugin never touches: your front page, your posts page, your privacy policy page, the posts you protect, posts already in the Trash, and the copy that is kept in each group."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:192
+msgid "Your “Contact” page has the same title as an old draft. Add “Contact” to the protected posts in Settings and no rule will ever remove it."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:197
+msgid "Words used here"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:199
+msgid "Rule:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:199
+msgid "your instructions: what to compare, where to look and what to do with the copies."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:200
+msgid "Copy (or duplicate):"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:200
+msgid "a post that is the same as another one, by title, by content or by both."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:201
+msgid "Group:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:201
+msgid "all the posts that are the same as each other. One stays, the rest are copies."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:202
+msgid "Scan:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:202
+msgid "look for copies and show them. It never removes anything."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:203
+msgid "remove the copies: to the Trash or permanently, as the rule says."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:204
+msgid "Run:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:204
+msgid "one clean-up, started by you (Manual) or by the schedule (Scheduled)."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:205
+msgid "Trash:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:205
+msgid "the WordPress recycle bin. Posts there can be restored."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:213
+msgid "The 3 steps"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:214
+msgid "A rule is made in three steps. You can go back to any step at any time with the numbers at the top."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:216
+msgid "1. What to compare:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:216
+msgid "you choose what makes two posts “the same”, where to look, which copy stays and what happens to the others. Click “Save” to keep the rule, or “Scan” to save it and see the results."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:217
+msgid "2. Review:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:217
+msgid "the list of what was found. Nothing has been removed yet. Here you can untick posts, keep a different copy or skip one."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:218
+msgid "3. Clean up:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:218
+msgid "a summary and the button that removes the selected posts right away."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:220
+msgid "If the rule has a schedule, you do not have to clean up now: “Save and close” saves the rule and goes back to the list, and the next automatic run does the work."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:221
+msgid "You create “Repeated news”, compare by title, click “Scan”, see 12 copies in 5 groups, untick one you want to keep, go to step 3 and click “Move 11 copies to Trash”."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:226
+msgid "First choose what the rule removes. Without add-ons, it removes duplicate posts. With WP Delete Post Copies PRO you can also choose “Old posts”, which removes posts older than a date."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:227
+#: includes/meta-boxes-campaign.php:765
+msgid "What counts as a duplicate"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:229
+msgid "Same title:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:229
+msgid "posts with exactly the same title, even if the text is different. The most common choice for feeds."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:230
+msgid "Same content:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:230
+msgid "posts with exactly the same text, even if the titles are different."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:231
+msgid "Same title and content:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:231
+msgid "only exact copies. The safest choice: it finds fewer posts, but never two different posts."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:233
+msgid "“Ignore capitalization and extra spaces” treats “Big News” and “big  news ” as the same title."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:234
+msgid "“Rain in Madrid” (Monday) and “Rain in Madrid” (Tuesday) with different text: “Same title” finds them, “Same title and content” does not."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:235
+#: includes/meta-boxes-campaign.php:709
+msgid "What to compare"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:239
+#: includes/meta-boxes-campaign.php:787
+msgid "Which copy stays"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:240
+msgid "In each group, one post stays and the others are removed. You choose which one stays:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:242
+msgid "The oldest post:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:242
+msgid "the first one published. Good to keep the original link that Google already knows."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:243
+msgid "The newest post:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:243
+msgid "the last one published."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:244
+msgid "The most recently edited post:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:244
+msgid "the one someone changed last, probably the most up to date."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:245
+msgid "The post with most comments:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:245
+msgid "so you do not lose the conversation."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:246
+msgid "The post with a featured image:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:246
+msgid "keeps the copy that has a picture."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:248
+msgid "Three copies of “Summer sale”: one from May with 8 comments, two from June without comments. With “The post with most comments”, the May post stays and the two June posts go."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:249
+msgid "In step 2 you can still choose another copy in any group with “Keep this one”."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:254
+#: includes/meta-boxes-campaign.php:757
+msgid "Where to look"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:256
+msgid "Post types:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:256
+msgid "posts, pages, products… The number next to each one is how many are published. Internal types are hidden behind “Show internal types” because you rarely need them."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:257
+msgid "Statuses:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:257
+msgid "published, drafts, scheduled, pending or private. Only posts in the ticked statuses are checked."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:258
+msgid "Categories:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:258
+msgid "“All categories” or only some. With “only some”, a post must be in one of them to be checked."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:259
+msgid "Never touch these posts:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:259
+msgid "type a title and pick the post. This rule will never remove it."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:261
+msgid "Your feeds only write in the “News” category. Choose “only some categories” and tick “News”: the rule will not look at the rest of your blog."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:266
+msgid "Trash or delete"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:268
+msgid "Move to Trash (recommended):"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:268
+msgid "the copies go to the WordPress Trash. You can restore them from there or from History for 30 days."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:269
+msgid "Delete permanently:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:269
+msgid "the copies, their comments and their custom fields are erased at once. There is no way back."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:271
+#: includes/meta-boxes-campaign.php:819
+msgid "Attached files"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:272
+msgid "Only with “Delete permanently” you can also delete the files (images, PDFs…) attached to the removed copies. A file that another post still uses is never deleted, and History tells you which files went and which stayed."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:273
+msgid "“Advanced” can also delete images found inside the text of the removed copies, only if they are in your uploads folder and nobody else uses them."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:274
+msgid "A copy has photo.jpg attached and the kept post uses logo.png, which the copy also shows. With “Delete files attached only to the removed posts”, photo.jpg is deleted and logo.png stays."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:279
+#: includes/meta-boxes-campaign.php:1063
+msgid "Run automatically"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:280
+msgid "Switch on “Run automatically” and choose when. The preview under the options shows, in words, when the next runs will be."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:282
+msgid "At regular intervals:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:282
+msgid "for example every 30 minutes or every 6 hours."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:283
+msgid "On certain days of the week:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:283
+msgid "tick the days and add up to 4 times. Example: Monday to Friday at 03:00."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:284
+msgid "Once a month:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:284
+msgid "a day of the month and a time. Example: day 1 at 02:30."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:285
+msgid "Advanced:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:285
+msgid "a cron expression, for people who know them. Example: “0 3 * * 1-5” means 03:00 from Monday to Friday."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:287
+msgid "Automatic runs follow the saved rule: what to compare, which copy stays and Trash or delete. They do not use the posts you untick in step 2. To keep a post forever, add it to “Never touch these posts”."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:288
+msgid "WordPress runs scheduled tasks when someone visits the site. On a site with very few visits, a run may start a little late."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:293
+#: includes/meta-boxes-campaign.php:858
+msgid "Step 2: Review"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:294
+msgid "Here you see every group of copies. Nothing is removed until step 3."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:296
+msgid "Checkbox of a group:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:296
+msgid "untick it to leave that whole group as it is."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:297
+msgid "Keep this one:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:297
+msgid "makes that post the one that stays in its group."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:298
+msgid "Skip:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:298
+msgid "leaves one copy alone this time."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:299
+msgid "View:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:299
+msgid "opens the post in a new tab, to compare."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:300
+msgid "Filter by title:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:300
+msgid "type a few words or a post ID to find a group quickly."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:301
+msgid "Save and close:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:301
+msgid "saves the rule and goes back to the list without cleaning up. If the rule runs on a schedule and you unticked posts, it offers to protect them so the automatic run keeps them."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:303
+msgid "In the group “Weekly menu” the rule keeps the oldest post, but you prefer the newest one because it has the new prices. Click “Keep this one” on the newest post."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:310
+msgid "Reading History"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:311
+msgid "Every clean-up of every rule is listed here, the newest first. Each line is one run."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:313
+msgid "When:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:313
+msgid "click the date to open the list of posts of that run."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:314
+msgid "Started by:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:314
+msgid "“Manual” if a person clicked the button, “Scheduled” if the rule ran by itself."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:315
+msgid "Result:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:315
+msgid "green “Completed”, gray “Nothing to clean up”, yellow “Stopped” or red with the number of errors."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:316
+msgid "Removed:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:316
+msgid "how many posts went to the Trash or were deleted, and how many attached files were deleted."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:317
+msgid "Took:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:317
+msgid "how long the run lasted."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:319
+msgid "Inside a run, each post shows its title, the post it was a copy of, the files deleted or kept with it, and its state today (In Trash, Restored, Deleted…)."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:320
+msgid "Use the filters at the top to see only one rule or only the runs with errors."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:325
+msgid "Undo a clean-up"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:326
+msgid "Posts that went to the Trash can come back. Open the run, find the post and click “Restore”. It goes back to the state it had before (published, draft…)."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:328
+msgid "“In Trash”: it can be restored."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:329
+msgid "“Restored”: it is back on your site."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:330
+msgid "“Deleted” or “Trash emptied”: it is gone for good. Only a backup of your site can bring it back."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:332
+msgid "Yesterday a rule moved 40 copies to the Trash and today you notice one of them was a different event with the same name. Open yesterday’s run, find it and click “Restore”. Then add it to “Never touch these posts” in that rule."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:337
+msgid "CSV report"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:338
+msgid "“Download CSV” saves the history as a spreadsheet file that opens in Excel, Google Sheets or LibreOffice. There is one for all the history (top of this page) and one per run (inside each run)."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:339
+msgid "Each line is one removed post: date, rule, who started it, post ID and title, the post that was kept, the result, its state today, and the files deleted or kept with it."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:340
+msgid "Your client asks what was removed last month. Download the CSV, filter by date in your spreadsheet and send it."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:347
+msgid "Protected posts"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:348
+msgid "“Posts no rule may touch” is a list of posts that no rule will ever remove, not even a scheduled one."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:350
+msgid "Click the box and type part of a title."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:351
+msgid "Pick the post from the list. You can add as many as you want."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:352
+msgid "Click “Save Changes”."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:354
+msgid "To take a post off the list, click the small × next to its name and save."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:355
+msgid "Your front page, your posts page and your privacy policy page are always protected, so you do not need to add them."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:356
+msgid "You have “Terms of service” and an old draft with the same title. Add “Terms of service” here and every rule will skip it."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:357
+msgid "To protect a post from only one rule, use “Never touch these posts” inside that rule instead."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:362
+msgid "Removing the plugin"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:363
+msgid "Deactivating the plugin never deletes anything: your rules and their history wait for you."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:364
+msgid "“Delete all rules, history and settings” only matters when you delete the plugin from the Plugins screen:"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:366
+msgid "Unticked (default): the plugin files are deleted, your rules and history stay in the database, ready if you install it again."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:367
+msgid "Ticked: the rules, the history and the settings of this plugin are deleted too. Your posts are not touched."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:369
+msgid "Saving this page with the box ticked does not delete anything by itself."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:374
+#: includes/settings/display-settings.php:23
+msgid "License"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:375
+msgid "This tab is for add-ons you bought, like WP Delete Post Copies PRO. The free plugin does not need a license."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:377
+msgid "Copy the license key from your purchase email or from your account on etruel.com."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:378
+msgid "Paste it in the field of the add-on and click to activate it."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:379
+msgid "With an active license you get updates of the add-on in the Plugins screen, like any other plugin."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:381
+msgid "Moving to a new site? Deactivate the license here first, then activate it on the new site."
+msgstr ""
+
+#: includes/class-wpedpc-help.php:391
+msgid "More help"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:392
+msgid "Plugin page"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:393
+msgid "Support forum"
+msgstr ""
+
+#: includes/class-wpedpc-help.php:394
+msgid "History of all rules"
+msgstr ""
+
+#. translators: %s: number of minutes.
+#: includes/class-wpedpc-schedule.php:68
+#: includes/class-wpedpc-schedule.php:306
 #, php-format
-msgid "No %2$s found"
+msgid "Every %s minute"
+msgid_plural "Every %s minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wpedpc-schedule.php:71
+#: includes/class-wpedpc-schedule.php:310
+msgid "Every hour"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:47
+#. translators: %s: number of hours.
+#: includes/class-wpedpc-schedule.php:74
+#: includes/class-wpedpc-schedule.php:313
 #, php-format
-msgid "No %2$s found in Trash"
+msgid "Every %s hour"
+msgid_plural "Every %s hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wpedpc-schedule.php:84
+msgid "minute"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:228
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:255
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:273
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:288
-msgid "No campaign ID has been supplied!"
+#: includes/class-wpedpc-schedule.php:85
+msgid "hour"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:179
-msgid "Now you can uninstall WP Delete Post Copies from plugins Page."
+#: includes/class-wpedpc-schedule.php:86
+msgid "day of the month"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:72
-msgid "OK"
+#: includes/class-wpedpc-schedule.php:87
+msgid "month"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:317
-msgid "Open post in new tab."
+#: includes/class-wpedpc-schedule.php:88
+msgid "day of the week"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/myplugins.php:17
-msgid "Or you can"
+#: includes/class-wpedpc-schedule.php:122
+msgid "A cron expression has 5 parts separated by spaces: minute, hour, day of the month, month and day of the week."
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/myplugins.php:26
-msgid "Other extensions and plugins"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:178
-msgid "Please select campaign(s) to Run."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:244
-msgid "Post Date"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:241
-msgid "Post ID"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/licenses-settings.php:119
-msgid "Premium Extensions"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:506
-msgid "Remain First Post ID."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:507
-msgid "Remain Last Post ID."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:60
-msgid "Removed"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:367
-msgid "Reset"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:278
-msgid "Reset Campaign"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:367
-msgid "Reset post count"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:368
-msgid "Run Now"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:368
-msgid "Run Now this campaign"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:167
-msgid "Run Selected Campaigns"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:89
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:177
-msgid "Running Campaign..."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:99
-msgid "Save Changes"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:397
-msgid "Schedule"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:45
+#. translators: 1: field name, e.g. "hour"; 2: what was typed.
+#: includes/class-wpedpc-schedule.php:137
 #, php-format
-msgid "Search %2$s"
+msgid "The %1$s part (“%2$s”) is not valid."
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:73
-msgid "seconds"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:159
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:173
-msgid "Security check."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/licenses-settings.php:142
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/myplugins.php:48
-msgid "See More"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:641
-msgid "Select all"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:578
-msgid "Select Post Status to include in deleted."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:541
-msgid "Select Post types to include in deleted."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/edel-post-copies.php:189
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/edel-post-copies.php:190
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/display-settings.php:22
-msgid "Settings"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:135
-msgid "Settings saved."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:271
-msgid "Show table of post copies"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:237
-msgid "Showing posts to delete"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:38
+#. translators: 1: field name, e.g. "hour"; 2: lowest value; 3: highest value.
+#: includes/class-wpedpc-schedule.php:159
 #, php-format
-msgctxt "singular wpedpcampaign post type name"
-msgid "%1$s"
+msgid "The %1$s must be between %2$d and %3$d."
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:126
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:29
-msgid "Something goes wrong.  The log was not deleted."
+#: includes/class-wpedpc-schedule.php:209
+msgid "This schedule never runs (for example, 31 February)."
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/ajax-actions.php:58
-msgid "Status"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/admin-footer.php:27
+#. translators: 1: "Every 6 hours"; 2: minute, e.g. 15.
+#: includes/class-wpedpc-schedule.php:317
 #, php-format
-msgid ""
-"Thank you for using <a href=\"%1$s\" target=\"_blank\">WP Delete Post "
-"Copies</a>! Please <a href=\"%2$s\" target=\"_blank\">rate us</a> on <a "
-"href=\"%2$s\" target=\"_blank\">WordPress.org</a>"
+msgid "%1$s, at minute %2$d"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/myplugins.php:10
-msgid "Thanks for test, use and enjoy this plugin."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:314
-msgid ""
-"The amount of posts queried every time. 0 delete ALL copies at once.(Not "
-"Recommended)"
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:615
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:68
-msgid "The number, in this case 1280, is the post ID."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:176
+#. translators: %s: number of runs.
+#: includes/class-wpedpc-schedule.php:331
 #, php-format
-msgid "There was %s errors when the campaigns were being deleted."
+msgid "%s time a day"
+msgid_plural "%s times a day"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wpedpc-schedule.php:338
+msgid "on weekdays"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:90
-msgid "This action can't be undo."
+#: includes/class-wpedpc-schedule.php:340
+msgid "on weekends"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/licenses-settings.php:164
-msgid ""
-"This is where you would enter the license keys for one of our premium "
-"plugins, should you activate one."
+#. translators: %s: list of weekdays.
+#: includes/class-wpedpc-schedule.php:347
+msgid "on %l"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:242
-msgid "Title"
+#. translators: %s: list of days of the month, e.g. "1 and 15".
+#: includes/class-wpedpc-schedule.php:353
+msgid "on day %l of the month"
+msgid_plural "on days %l of the month"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: "on day 1 of the month"; 2: "on Monday".
+#: includes/class-wpedpc-schedule.php:357
+#, php-format
+msgid "%1$s or %2$s"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:614
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:67
-msgid ""
-"To get Post IDs Go to Posts in your WordPress admin, and click the post you "
-"need the ID of. Then, if you look in the address bar of your browser, you'll "
-"see something like this:"
+#. translators: %s: list of months.
+#: includes/class-wpedpc-schedule.php:368
+msgid "in %l"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:330
-msgid "Total"
+#. translators: 1: "on Monday and Friday"; 2: list of times.
+#: includes/class-wpedpc-schedule.php:374
+#, php-format
+msgid "%1$s at %2$s"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:115
+#. translators: %s: list of times.
+#: includes/class-wpedpc-schedule.php:377
+#, php-format
+msgid "every day at %s"
+msgstr ""
+
+#. translators: 1: schedule text, e.g. "Every 6 hours"; 2: extra detail, e.g. "on Monday" or "in January".
+#: includes/class-wpedpc-schedule.php:381
+#: includes/class-wpedpc-schedule.php:385
+#, php-format
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: includes/class-wpedpc-schedule.php:515
+msgid "Choose how often the rule runs."
+msgstr ""
+
+#: includes/class-wpedpc-schedule.php:533
+msgid "Choose a day of the month between 1 and 28."
+msgstr ""
+
+#: includes/class-wpedpc-schedule.php:546
+msgid "Choose at least one day."
+msgstr ""
+
+#: includes/class-wpedpc-schedule.php:572
+msgid "Enter the times as hours and minutes, for example 03:00."
+msgstr ""
+
+#: includes/class-wpedpc-schedule.php:575
+msgid "All the times must use the same minutes, for example 09:30 and 18:30."
+msgstr ""
+
+#: includes/class-wpedpc-schedule.php:582
+msgid "Enter at least one time."
+msgstr ""
+
+#. translators: %d: maximum number of times.
+#: includes/class-wpedpc-schedule.php:586
+#, php-format
+msgid "Use at most %d times a day."
+msgstr ""
+
+#: includes/class-wpedpc-schedule.php:609
+msgid "Rules are checked every 5 minutes, so the shortest interval is 5 minutes."
+msgstr ""
+
+#: includes/class-wpedpc-select2.php:26
+msgid "Insufficient permissions"
+msgstr ""
+
+#. translators: %s: number of posts.
+#: includes/meta-boxes-campaign.php:146
+#, php-format
+msgid "Scanning %s posts…"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:147
+msgid "The scan could not finish."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:148
 msgid "Try again"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:83
-msgid "Uninstalling Options"
+#: includes/meta-boxes-campaign.php:149
+msgid "duplicate group"
+msgid_plural "duplicate groups"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/meta-boxes-campaign.php:150
+msgid "extra copy"
+msgid_plural "extra copies"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/meta-boxes-campaign.php:151
+msgid "attached file"
+msgid_plural "attached files"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/meta-boxes-campaign.php:152
+msgid "copy to remove"
+msgid_plural "copies to remove"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/meta-boxes-campaign.php:153
+#: includes/meta-boxes-campaign.php:154
+msgid "post to remove"
+msgid_plural "posts to remove"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/meta-boxes-campaign.php:155
+msgid "post kept"
+msgid_plural "posts kept"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/meta-boxes-campaign.php:156
+msgid "1 file"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/wpedpc_settings.php:85
-msgid "Uninstalling Plugin Delete Post Copies."
-msgstr ""
-
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:44
+#. translators: %s: number of files.
+#: includes/meta-boxes-campaign.php:158
 #, php-format
-msgid "View %1$s"
+msgid "%s files"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/run-campaign.php:318
-msgid "View Details."
+#. translators: 1: number of posts, 2: compared fields, 3: seconds.
+#: includes/meta-boxes-campaign.php:160
+#, php-format
+msgid "Scanned %1$s posts by %2$s in %3$s s."
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/plugins.php:54
+#: includes/meta-boxes-campaign.php:161
+msgid "title"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:162
+msgid "content"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:163
+msgid "title and content"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:164
+msgid "Scan again"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:165
+msgid "Select all"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:166
+msgid "Keep"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:167
+msgid "Remove"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:168
+msgid "Skipped"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:169
+msgid "Skip"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:170
+msgid "Undo skip"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:171
+msgid "Keep this one"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:172
+msgid "View"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:173
+msgid "Filter by title"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:174
+msgid "Expand all"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:175
+msgid "Collapse all"
+msgstr ""
+
+#. translators: %s: number of copies.
+#: includes/meta-boxes-campaign.php:177
+#, php-format
+msgid "%s copy"
+msgid_plural "%s copies"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: kept, 2: removed.
+#: includes/meta-boxes-campaign.php:179
+#, php-format
+msgid "keep %1$s, remove %2$s"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:180
+msgid "No duplicates found with these settings."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:181
+msgid "Try comparing by title only, or include more post types or statuses."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:182
+msgid "Change settings"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:183
+msgid "No groups match this filter."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:184
+msgid "copy selected"
+msgid_plural "copies selected"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/meta-boxes-campaign.php:185
+msgid "post selected"
+msgid_plural "posts selected"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of groups.
+#: includes/meta-boxes-campaign.php:187
+#, php-format
+msgid "from %s group"
+msgid_plural "from %s groups"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of copies.
+#: includes/meta-boxes-campaign.php:189
+#, php-format
+msgid "Clean up %s copy"
+msgid_plural "Clean up %s copies"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of posts.
+#: includes/meta-boxes-campaign.php:191
+#, php-format
+msgid "Clean up %s post"
+msgid_plural "Clean up %s posts"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of posts, 2: compared fields (not used), 3: seconds.
+#: includes/meta-boxes-campaign.php:193
+#, php-format
+msgid "Checked %1$s posts in %3$s s."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:194
+msgid "No posts match this rule."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:195
+msgid "Try another date, or include more post types, statuses or categories."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:196
+msgid "Posts selected by date (PRO)"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:197
+msgid "These posts come from “Delete by date”: there is no kept copy."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:198
+msgid "Only the first 5,000 groups are listed. The clean-up still covers all of them."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:199
+msgid "Page"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:200
+msgid "of"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:201
+msgid "Previous page"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:202
+msgid "Next page"
+msgstr ""
+
+#. translators: 1: done, 2: total.
+#: includes/meta-boxes-campaign.php:204
+#, php-format
+msgid "%1$s of %2$s"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:205
+msgid "Moving copies to the Trash…"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:206
+msgid "Deleting copies permanently…"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:207
+msgid "Stop"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:208
+msgid "Stopping after this batch…"
+msgstr ""
+
+#. translators: %s: number of copies.
+#: includes/meta-boxes-campaign.php:210
+#, php-format
+msgid "%s copy moved to Trash"
+msgid_plural "%s copies moved to Trash"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of posts.
+#: includes/meta-boxes-campaign.php:212
+#, php-format
+msgid "%s post moved to Trash"
+msgid_plural "%s posts moved to Trash"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of posts.
+#: includes/meta-boxes-campaign.php:214
+#, php-format
+msgid "%s post deleted permanently"
+msgid_plural "%s posts deleted permanently"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of posts.
+#: includes/meta-boxes-campaign.php:216
+#, php-format
+msgid "Stopped. %s post was removed before stopping."
+msgid_plural "Stopped. %s posts were removed before stopping."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of copies.
+#: includes/meta-boxes-campaign.php:218
+#, php-format
+msgid "%s copy deleted permanently"
+msgid_plural "%s copies deleted permanently"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of copies.
+#: includes/meta-boxes-campaign.php:220
+#, php-format
+msgid "Stopped. %s copy was removed before stopping."
+msgid_plural "Stopped. %s copies were removed before stopping."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of errors.
+#: includes/meta-boxes-campaign.php:222
+#: includes/meta-boxes-campaign.php:309
+#: includes/post-types.php:350
+#, php-format
+msgid "%s error"
+msgid_plural "%s errors"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of posts.
+#: includes/meta-boxes-campaign.php:224
+#, php-format
+msgid "%s post kept"
+msgid_plural "%s posts kept"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of seconds.
+#: includes/meta-boxes-campaign.php:226
+#, php-format
+msgid "took %s second"
+msgid_plural "took %s seconds"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/meta-boxes-campaign.php:227
+msgid "View Trash"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:228
+msgid "Download report (CSV)"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:229
+msgid "See history"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:230
+msgid "Delete copies permanently?"
+msgstr ""
+
+#. translators: %s: number of copies.
+#: includes/meta-boxes-campaign.php:232
+#, php-format
+msgid "%s post will be deleted with its comments and custom fields. This cannot be undone."
+msgid_plural "%s posts will be deleted with their comments and custom fields. This cannot be undone."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of files.
+#: includes/meta-boxes-campaign.php:234
+#, php-format
+msgid "Files used only by these copies will be deleted too: up to %s file."
+msgid_plural "Files used only by these copies will be deleted too: up to %s files."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number to type.
+#: includes/meta-boxes-campaign.php:236
+#, php-format
+msgid "Type %s to confirm"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:237
+#: includes/meta-boxes-campaign.php:902
+msgid "Cancel"
+msgstr ""
+
+#. translators: %s: number of copies.
+#: includes/meta-boxes-campaign.php:239
+#, php-format
+msgid "Delete %s copy permanently"
+msgid_plural "Delete %s copies permanently"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of copies.
+#: includes/meta-boxes-campaign.php:241
+#, php-format
+msgid "Move %s copy to Trash"
+msgid_plural "Move %s copies to Trash"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of posts.
+#: includes/meta-boxes-campaign.php:243
+#, php-format
+msgid "Move %s post to Trash"
+msgid_plural "Move %s posts to Trash"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of posts.
+#: includes/meta-boxes-campaign.php:245
+#, php-format
+msgid "Delete %s post permanently"
+msgid_plural "Delete %s posts permanently"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/meta-boxes-campaign.php:246
+msgid "Delete posts permanently?"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:247
+msgid "Unsaved changes"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:248
+#: includes/meta-boxes-campaign.php:849
+msgid "All changes saved"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:249
+#: includes/meta-boxes-campaign.php:880
+msgid "Save and close"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:250
+msgid "Back to Rules"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:252
+msgid "No duplicates to remove right now."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:253
+msgid "No posts to remove right now."
+msgstr ""
+
+#. translators: %s: number of copies.
+#: includes/meta-boxes-campaign.php:255
+#, php-format
+msgid "%s copy would be removed"
+msgid_plural "%s copies would be removed"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of posts.
+#: includes/meta-boxes-campaign.php:257
+#, php-format
+msgid "%s post would be removed"
+msgid_plural "%s posts would be removed"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/meta-boxes-campaign.php:258
+msgid "Checking what this rule would remove…"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:259
+msgid "See the list"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:260
+msgid "Review and choose in the editor"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:261
+msgid "Close"
+msgstr ""
+
+#. translators: %s: rule name.
+#: includes/meta-boxes-campaign.php:263
+#, php-format
+msgid "What “%s” would remove"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:264
+msgid "One line per group of duplicates: the post that stays and the copies that go."
+msgstr ""
+
+#. translators: 1: ID of the post kept, 2: IDs of the copies removed.
+#: includes/meta-boxes-campaign.php:266
+#, php-format
+msgid "Keeps #%1$s · removes %2$s"
+msgstr ""
+
+#. translators: %s: number of lines not shown.
+#: includes/meta-boxes-campaign.php:268
+#, php-format
+msgid "And %s more. The editor shows them all."
+msgstr ""
+
+#. translators: %s: rule name.
+#: includes/meta-boxes-campaign.php:270
+#, php-format
+msgid "Last run of “%s”"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:271
+msgid "Open the full history"
+msgstr ""
+
+#. translators: %s: number of posts.
+#: includes/meta-boxes-campaign.php:273
+#, php-format
+msgid "%s removed, just now"
+msgid_plural "%s removed, just now"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of files.
+#: includes/meta-boxes-campaign.php:275
+#, php-format
+msgid "%s file deleted"
+msgid_plural "%s files deleted"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of files.
+#: includes/meta-boxes-campaign.php:277
+#, php-format
+msgid "%s file kept (another post uses it)"
+msgid_plural "%s files kept (another post uses them)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/meta-boxes-campaign.php:278
+msgid "This rule also runs on its schedule. You do not have to clean up now: “Save and close” leaves the copies to the next automatic run."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:279
+msgid "This rule also runs on its schedule. You do not have to clean up now: “Save and close” leaves these posts to the next automatic run."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:280
+msgid "Automatic runs do not use the choices you made here"
+msgstr ""
+
+#. translators: %s: number of posts.
+#: includes/meta-boxes-campaign.php:282
+#, php-format
+msgid "You chose to keep %s post that the rule removes. The next automatic run would remove it."
+msgid_plural "You chose to keep %s posts that the rule removes. The next automatic run would remove them."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of posts.
+#: includes/meta-boxes-campaign.php:284
+#, php-format
+msgid "Add %s post to “Never touch these posts” so this rule always keeps it"
+msgid_plural "Add these %s posts to “Never touch these posts” so this rule always keeps them"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/meta-boxes-campaign.php:285
+msgid "The copies go to the Trash"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:286
+msgid "You can restore them from the Trash or from the History of this rule."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:287
+msgid "The copies are deleted permanently"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:288
+msgid "The posts go to the Trash"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:289
+msgid "The posts are deleted permanently"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:290
+msgid "Their comments and custom fields are deleted too. This cannot be undone."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:291
+msgid "Files attached only to them are deleted too."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:292
+msgid "Images found in their text are deleted too."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:293
+#: includes/meta-boxes-campaign.php:1174
+msgid "Next runs:"
+msgstr ""
+
+#. translators: %s: number of the time.
+#: includes/meta-boxes-campaign.php:295
+#: includes/meta-boxes-campaign.php:1118
+#, php-format
+msgid "Time %s"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:296
+msgid "The schedule is not valid. Fix it before saving."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:297
+msgid "A clean-up is running. If you leave, it stops after the current batch."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:298
+msgid "No runs yet. They appear here after the first clean-up."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:299
+msgid "When"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:300
+msgid "Started by"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:301
+msgid "Result"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:302
+msgid "Removed"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:303
+msgid "Took"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:304
+#: includes/meta-boxes-campaign.php:700
+#: includes/post-types.php:45
+#: includes/post-types.php:93
+msgid "Rule"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:310
+msgid "to Trash"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:311
+msgid "deleted"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:312
+msgid "In Trash"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:313
+msgid "Restore"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:314
+msgid "Restored"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:315
+msgid "Trash emptied"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:316
+msgid "Deleted"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:317
+msgid "Error"
+msgstr ""
+
+#. translators: %s: post ID.
+#: includes/meta-boxes-campaign.php:319
+#, php-format
+msgid "duplicate of #%s"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:320
+msgid "The list of posts is only kept for the last 30 runs."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:321
+msgid "The server did not answer. Check your connection and try again."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:322
+msgid "s"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:415
+#: includes/post-types.php:505
+#: includes/review-actions.php:53
+#: includes/review-actions.php:502
+msgid "You are not allowed to do this."
+msgstr ""
+
+#. translators: 1: rule name, 2: date and time of the next run.
+#: includes/meta-boxes-campaign.php:634
+#, php-format
+msgid "Rule “%1$s” saved. Next automatic run: %2$s."
+msgstr ""
+
+#. translators: %s: rule name.
+#: includes/meta-boxes-campaign.php:637
+#, php-format
+msgid "Rule “%s” saved. It runs only when you start it."
+msgstr ""
+
+#. translators: %s: date and time of the next run.
+#: includes/meta-boxes-campaign.php:653
+#, php-format
+msgid "Scheduled, next run %s"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:656
+#: includes/post-types.php:402
+msgid "Runs when you start it"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:692
+#: includes/post-types.php:44
+#: includes/post-types.php:50
+#: includes/post-types.php:94
+msgid "Rules"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:692
+#: includes/meta-boxes-campaign.php:694
+msgid "New rule"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:699
+msgid "Rule sections"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:708
+msgid "Steps"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:709
+msgid "What to remove"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:710
+msgid "Review"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:711
+msgid "Clean up"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:716
+msgid "Step 1: What to compare"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:718
+msgid "Rule name"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:720
+msgid "Only you see this name. Pick something that says what the rule cleans."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:724
+msgid "This rule was made with an add-on that is not active (for example, WP Delete Post Copies PRO), so it removes nothing for now. Activate the add-on to use it as it was. If you save it here, it becomes a duplicates rule."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:729
+msgid "What should this rule remove?"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:769
+msgid "Same title"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:769
+msgid "Posts with the same title, even if the text differs. The most common case with feeds."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:770
+msgid "Same content"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:770
+msgid "Posts with exactly the same text, even with different titles."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:771
+msgid "Same title and content"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:771
+msgid "Only exact copies. The safest choice."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:783
+msgid "Ignore capitalization and extra spaces"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:793
+msgid "You can still pick a different copy in any group when you review the results."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:797
+msgid "Never touch these posts"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:803
+msgid "What happens to the copies"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:803
+msgid "What happens to the removed posts"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:804
+msgid "Used when you clean up from step 3 and by the automatic runs of this rule."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:807
+msgid "Move to Trash"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:807
+msgid "Recommended"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:808
+msgid "You can restore them from the Trash or from the History of this rule. WordPress empties the Trash after 30 days."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:812
+msgid "Delete permanently"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:813
+msgid "The posts, their comments and custom fields are erased. This cannot be undone."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:822
+msgid "Keep files"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:823
+msgid "Images and documents stay in the Media Library."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:827
+msgid "Delete files attached only to the removed posts"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:828
+msgid "Only with “Delete permanently”. Files also used by a kept post are never deleted."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:832
+msgid "Advanced"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:833
+msgid "Also delete images found in the text of the removed posts"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:834
+msgid "Only with “Delete permanently”, only files inside your uploads folder, and only if no other post uses them."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:837
+msgid "Back to Clean up"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:844
+msgid "Delete by date (PRO)"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:849
+msgid "Not saved yet"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:851
+msgid "Save"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:852
+#: includes/post-types.php:389
+#: includes/post-types.php:564
+msgid "Scan"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:863
+msgid "Step 3: Clean up"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:866
+msgid "Ready to clean up"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:873
+msgid "Change"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:875
+msgid "The button below removes the selected posts right away. It does not wait for the automatic schedule and does not change it."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:878
+msgid "Back"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:881
+msgid "Clean up now"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:930
+msgid "Post types"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:935
+msgid "Show internal types"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:936
+msgid "Removing copies of these can break menus, templates or other plugins. Use them only if you know what they are."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:988
+msgid "Post status"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:989
+msgid "Published"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:990
+msgid "More statuses"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1006
+msgid "Categories"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1007
+msgid "All categories"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1008
+msgid "Only posts in these categories"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1030
+#: includes/settings/wpedpc_settings.php:33
+msgid "Search posts by title"
+msgstr ""
+
+#. translators: %s: link to the Settings screen.
+#: includes/meta-boxes-campaign.php:1040
+#, php-format
+msgid "These posts are never removed by this rule. Posts protected in %s are skipped by every rule, and so are the front page, the posts page and the privacy policy page."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1043
+msgid "Advanced: protect by ID"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1044
+msgid "Post IDs separated by commas"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1069
+msgid "Optional. Automatic runs skip the review step and do what you chose above for the removed posts."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1071
+msgid "The new schedule was not valid, so it was not saved. The rule keeps its previous schedule, shown below."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1075
+msgid "How often"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1077
+msgid "At regular intervals"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1078
+msgid "On certain days of the week"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1079
+msgid "Once a month"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1080
+msgid "Advanced: cron expression"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1083
+msgid "Interval"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1091
+msgid "on day"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1097
+msgid "of every month"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1101
+msgid "Days"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1108
+msgid "Every day"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1109
+msgid "Weekdays"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1110
+msgid "Weekends"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1114
+msgctxt "time of the day"
+msgid "At"
+msgstr ""
+
+#. translators: %s: number of the time.
+#: includes/meta-boxes-campaign.php:1119
+msgid "Remove this time"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1123
+msgid "+ Add a time"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1126
+msgid "Cron expression"
+msgstr ""
+
+#. translators: 1, 2: examples of cron expressions.
+#: includes/meta-boxes-campaign.php:1132
+#, php-format
+msgid "Five parts separated by spaces: minute, hour, day of the month, month and day of the week. For example, %1$s runs every Monday at 02:30 and %2$s runs on the 1st and 15th of every month at 06:00."
+msgstr ""
+
+#. translators: 1: time zone name; 2: link to Settings > General.
+#: includes/meta-boxes-campaign.php:1144
+#, php-format
+msgid "Times use the site time zone (%1$s). %2$s"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1146
+msgid "Change it"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1153
+msgid "Up to"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1155
+msgid "copies per run"
+msgstr ""
+
+#: includes/plugins.php:25
+msgid "General Settings"
+msgstr ""
+
+#: includes/plugins.php:54
 msgid "View more plugins by etruel"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:405
-msgid "Weekday:"
+#: includes/plugins.php:54
+msgid "etruel's Store"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:479
-msgid ""
-"Working as <a href=\"http://wikipedia.org/wiki/Cron\" target=\"_blank\">"
-"Cron</a> job schedule:"
+#: includes/post-types.php:46
+#: includes/post-types.php:47
+msgid "Add New Rule"
 msgstr ""
 
-#. Name of the plugin
-msgid "WP Delete Post Copies"
+#: includes/post-types.php:48
+msgid "Edit Rule"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/settings/licenses-settings.php:116
-msgid "WP Delete Post Copies Extensions"
+#: includes/post-types.php:49
+msgid "New Rule"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:49
-msgctxt "wpedpcampaign post type menu name"
-msgid "Deletes"
+#: includes/post-types.php:51
+msgid "View Rule"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/post-types.php:37
+#: includes/post-types.php:52
+msgid "Search Rules"
+msgstr ""
+
+#: includes/post-types.php:53
+msgid "No rules found"
+msgstr ""
+
+#: includes/post-types.php:54
+msgid "No rules found in Trash"
+msgstr ""
+
+#: includes/post-types.php:56
+msgid "Duplicate Posts"
+msgstr ""
+
+#: includes/post-types.php:129
+msgid "For example: News duplicates"
+msgstr ""
+
+#: includes/post-types.php:141
+msgid "Rule saved."
+msgstr ""
+
+#. translators: %s: number of rules.
+#: includes/post-types.php:156
 #, php-format
-msgctxt "wpedpcampaign post type name"
-msgid "%2$s"
+msgid "%s rule updated."
+msgid_plural "%s rules updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of rules.
+#: includes/post-types.php:158
+#, php-format
+msgid "%s rule not updated, somebody is editing it."
+msgid_plural "%s rules not updated, somebody is editing them."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of rules.
+#: includes/post-types.php:160
+#, php-format
+msgid "%s rule permanently deleted."
+msgid_plural "%s rules permanently deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of rules.
+#: includes/post-types.php:162
+#, php-format
+msgid "%s rule moved to the Trash."
+msgid_plural "%s rules moved to the Trash."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of rules.
+#: includes/post-types.php:164
+#, php-format
+msgid "%s rule restored from the Trash."
+msgid_plural "%s rules restored from the Trash."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/post-types.php:241
+msgid "Schedule"
 msgstr ""
 
-#: ../../../../../../Wordpress/GIT/etruel-del-post-copies/includes/meta-boxes-campaign.php:90
-msgid "You must Save Changes below before \"Go\""
+#: includes/post-types.php:242
+msgid "Name"
+msgstr ""
+
+#: includes/post-types.php:243
+msgid "Actions"
+msgstr ""
+
+#: includes/post-types.php:244
+msgid "Compares"
+msgstr ""
+
+#: includes/post-types.php:245
+msgid "Looks in"
+msgstr ""
+
+#: includes/post-types.php:246
+msgid "Copies go to"
+msgstr ""
+
+#: includes/post-types.php:247
+msgid "Last run"
+msgstr ""
+
+#: includes/post-types.php:248
+msgid "Next run"
+msgstr ""
+
+#: includes/post-types.php:274
+msgid "On"
+msgstr ""
+
+#: includes/post-types.php:274
+msgid "Off"
+msgstr ""
+
+#. translators: %s: rule name.
+#: includes/post-types.php:281
+#, php-format
+msgid "Run “%s” automatically"
+msgstr ""
+
+#: includes/post-types.php:291
+msgid "Add-on not active"
+msgstr ""
+
+#: includes/post-types.php:292
+msgid "Removes nothing until the add-on is active"
+msgstr ""
+
+#: includes/post-types.php:313
+msgid "Title and content"
+msgstr ""
+
+#: includes/post-types.php:313
+msgid "Content"
+msgstr ""
+
+#: includes/post-types.php:313
+#: includes/run-campaign.php:358
+msgid "Title"
+msgstr ""
+
+#. translators: %s: which copy is kept, e.g. "The oldest post".
+#: includes/post-types.php:318
+#, php-format
+msgid "Keeps: %s"
+msgstr ""
+
+#: includes/post-types.php:332
+msgid "some categories"
+msgstr ""
+
+#: includes/post-types.php:336
+msgid "Deleted permanently"
+msgstr ""
+
+#: includes/post-types.php:338
+msgid "Trash"
+msgstr ""
+
+#: includes/post-types.php:344
+msgid "Never"
+msgstr ""
+
+#. translators: 1: number of posts, 2: time ago.
+#: includes/post-types.php:366
+#, php-format
+msgid "%1$s removed, %2$s ago"
+msgstr ""
+
+#. translators: %s: cron expression.
+#: includes/post-types.php:418
+#, php-format
+msgid "Cron: %s"
+msgstr ""
+
+#: includes/post-types.php:462
+msgid "Copies removed, last 30 days"
+msgstr ""
+
+#: includes/post-types.php:463
+msgid "Runs with errors, last 30 days"
+msgstr ""
+
+#: includes/post-types.php:464
+msgid "Next scheduled run"
+msgstr ""
+
+#: includes/post-types.php:464
+msgid "None"
+msgstr ""
+
+#: includes/post-types.php:465
+msgid "Rules running automatically"
+msgstr ""
+
+#. translators: %s: number of rules.
+#: includes/post-types.php:468
+#, php-format
+msgid "of %s"
+msgstr ""
+
+#: includes/post-types.php:482
+msgid "No cleanup rules yet"
+msgstr ""
+
+#: includes/post-types.php:483
+msgid "Find posts with the same title or content and decide which copy to keep. Nothing is removed until you review the results."
+msgstr ""
+
+#: includes/post-types.php:487
+#: includes/post-types.php:511
+msgid "Quick scan"
+msgstr ""
+
+#: includes/post-types.php:488
+msgid "Checks published posts for the same title and keeps the oldest copy. You see the results first; copies go to the Trash."
+msgstr ""
+
+#: includes/post-types.php:489
+msgid "Run a quick scan"
+msgstr ""
+
+#: includes/post-types.php:492
+#: includes/post-types.php:494
+msgid "Create a rule"
+msgstr ""
+
+#: includes/post-types.php:493
+msgid "Choose the post types, what counts as a duplicate, which copy stays and whether it runs on a schedule."
+msgstr ""
+
+#: includes/post-types.php:576
+msgid "No rule ID has been supplied."
+msgstr ""
+
+#: includes/post-types.php:580
+#: includes/settings/wpedpc_settings.php:114
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: includes/post-types.php:583
+msgid "The supplied ID is not a rule."
+msgstr ""
+
+#: includes/post-types.php:598
+msgid "Automatic runs turned off for"
+msgstr ""
+
+#: includes/post-types.php:604
+msgid "Automatic runs turned on for"
+msgstr ""
+
+#: includes/post-types.php:607
+msgid "The schedule could not be changed. Reload the page and try again:"
+msgstr ""
+
+#: includes/post-types.php:620
+msgid "History cleared for"
+msgstr ""
+
+#: includes/post-types.php:665
+msgid "Edit"
+msgstr ""
+
+#: includes/post-types.php:667
+msgid "Clear history"
+msgstr ""
+
+#: includes/review-actions.php:50
+msgid "Your session expired. Reload the page and try again."
+msgstr ""
+
+#: includes/review-actions.php:65
+#: includes/review-actions.php:477
+msgid "This rule does not exist."
+msgstr ""
+
+#: includes/review-actions.php:89
+msgid "These results are too old. Scan again to clean up."
+msgstr ""
+
+#: includes/review-actions.php:231
+msgid "This rule was made with an add-on that is not active. It removes nothing until the add-on is active again."
+msgstr ""
+
+#: includes/review-actions.php:292
+msgid "Select at least one copy to clean up."
+msgstr ""
+
+#: includes/review-actions.php:342
+msgid "This clean-up was stopped or has expired."
+msgstr ""
+
+#: includes/review-actions.php:346
+msgid "This rule is running right now. Wait a moment and try again."
+msgstr ""
+
+#. translators: %s: post title.
+#: includes/review-actions.php:419
+#, php-format
+msgid "“%s” restored."
+msgstr ""
+
+#: includes/review-actions.php:456
+msgid "Scheduled"
+msgstr ""
+
+#: includes/review-actions.php:456
+msgid "Manual"
+msgstr ""
+
+#. translators: %d: post ID.
+#: includes/run-campaign.php:82
+#, php-format
+msgid "-- Post %d skipped: not found or protected."
+msgstr ""
+
+#. translators: %d: post ID.
+#: includes/run-campaign.php:107
+#, php-format
+msgid "-- Post %d skipped: it does not match the rule any more."
+msgstr ""
+
+#. translators: %d: post ID.
+#: includes/run-campaign.php:116
+#, php-format
+msgid "-- Post %d is already in the Trash."
+msgstr ""
+
+#. translators: %d: attachment ID.
+#: includes/run-campaign.php:129
+#, php-format
+msgid "-- Attachment %d kept: another post uses it."
+msgstr ""
+
+#. translators: %d: attachment ID.
+#: includes/run-campaign.php:135
+#, php-format
+msgid "-- Attachment %d deleted."
+msgstr ""
+
+#: includes/run-campaign.php:143
+msgid "-- Media kept: the post goes to the Trash, so its files are not touched."
+msgstr ""
+
+#. translators: %s: image URL.
+#: includes/run-campaign.php:192
+#, php-format
+msgid "-- Image %s kept: it is not in the uploads folder."
+msgstr ""
+
+#. translators: %s: image URL.
+#: includes/run-campaign.php:200
+#, php-format
+msgid "-- Image %s kept: file not found in the uploads folder."
+msgstr ""
+
+#. translators: %s: image URL.
+#: includes/run-campaign.php:214
+#: includes/run-campaign.php:228
+#, php-format
+msgid "-- Image %s kept: another post uses it."
+msgstr ""
+
+#. translators: 1: image URL, 2: attachment ID.
+#: includes/run-campaign.php:220
+#, php-format
+msgid "-- Image %1$s deleted (attachment %2$d)."
+msgstr ""
+
+#. translators: %s: file path inside the uploads folder.
+#: includes/run-campaign.php:234
+#, php-format
+msgid "-- Image file %s deleted."
+msgstr ""
+
+#: includes/run-campaign.php:259
+msgid "Logs of campaign deleted"
+msgstr ""
+
+#: includes/run-campaign.php:261
+msgid "Something goes wrong.  The log was not deleted."
+msgstr ""
+
+#: includes/run-campaign.php:289
+msgid "The supplied ID is not a campaign."
+msgstr ""
+
+#: includes/run-campaign.php:303
+msgid "This campaign is already running."
+msgstr ""
+
+#: includes/run-campaign.php:326
+msgid "Deleting:"
+msgstr ""
+
+#: includes/run-campaign.php:353
+msgid "Showing posts to delete"
+msgstr ""
+
+#: includes/run-campaign.php:357
+msgid "Post ID"
+msgstr ""
+
+#: includes/run-campaign.php:359
+msgid "Category"
+msgstr ""
+
+#: includes/run-campaign.php:360
+msgid "Post Date"
+msgstr ""
+
+#: includes/run-campaign.php:362
+msgid "Correct Post ID"
+msgstr ""
+
+#: includes/run-campaign.php:363
+msgid "Correct Post Date"
+msgstr ""
+
+#: includes/run-campaign.php:396
+msgid "Attached Media"
+msgstr ""
+
+#: includes/run-campaign.php:405
+msgid "Img in content"
+msgstr ""
+
+#: includes/run-campaign.php:406
+msgid "(in uploads: may be deleted if no other post uses it)"
+msgstr ""
+
+#: includes/run-campaign.php:406
+msgid "(outside uploads: never deleted)"
+msgstr ""
+
+#: includes/run-campaign.php:418
+msgid "Meta key"
+msgstr ""
+
+#: includes/run-campaign.php:425
+msgid "Open post in new tab."
+msgstr ""
+
+#: includes/run-campaign.php:426
+msgid "View Details."
+msgstr ""
+
+#: includes/run-campaign.php:438
+msgid "Total"
+msgstr ""
+
+#. translators: 1: post ID, 2: post URL.
+#: includes/run-campaign.php:485
+#, php-format
+msgid "!! Problem deleting post %1$s - %2$s !!"
+msgstr ""
+
+#. translators: 1: post title, 2: post ID.
+#: includes/run-campaign.php:489
+#, php-format
+msgid "\"%1$s\" (ID #%2$s) deleted."
+msgstr ""
+
+#: includes/run-campaign.php:512
+msgid "deleted posts copies!"
+msgstr ""
+
+#: includes/run-campaign.php:515
+msgid "Posts copies!"
+msgstr ""
+
+#: includes/run-campaign.php:515
+msgid "Go to Campaign Results to see the list."
+msgstr ""
+
+#: includes/run-campaign.php:518
+msgid "posts copies!"
+msgstr ""
+
+#: includes/settings/licenses-settings.php:21
+msgid "Add-on for WP Delete Post Copies that also deletes posts by date: posts older than a given date, or older than a number of months."
+msgstr ""
+
+#: includes/settings/licenses-settings.php:93
+msgid "WP Delete Post Copies Professional Addon"
+msgstr ""
+
+#: includes/settings/licenses-settings.php:107
+msgid "Enter the license key to receive updates."
+msgstr ""
+
+#: includes/settings/licenses-settings.php:110
+msgid "See More"
+msgstr ""
+
+#: includes/settings/licenses-settings.php:113
+msgid "Get this extension"
+msgstr ""
+
+#: includes/settings/licenses-settings.php:125
+msgid "This is where you would enter the license keys for one of our premium plugins, should you activate one."
+msgstr ""
+
+#: includes/settings/wpedpc_settings.php:29
+msgid "Posts no rule may touch"
+msgstr ""
+
+#: includes/settings/wpedpc_settings.php:30
+msgid "Use this for pages and posts that must never be removed, like your home page or legal notices."
+msgstr ""
+
+#. translators: %s: list of pages.
+#: includes/settings/wpedpc_settings.php:52
+#, php-format
+msgid "Always protected, without adding them here: %s (front page, posts page, privacy policy and shop pages)."
+msgstr ""
+
+#: includes/settings/wpedpc_settings.php:54
+msgid "The front page, the posts page and the privacy policy page are always protected, once they are set in Settings › Reading and Settings › Privacy."
+msgstr ""
+
+#: includes/settings/wpedpc_settings.php:67
+msgid "When the plugin is deleted"
+msgstr ""
+
+#: includes/settings/wpedpc_settings.php:68
+msgid "Deactivating the plugin always keeps your rules and history."
+msgstr ""
+
+#: includes/settings/wpedpc_settings.php:73
+msgid "Delete all rules, history and settings"
+msgstr ""
+
+#: includes/settings/wpedpc_settings.php:75
+msgid "Takes effect only when you delete the plugin from the Plugins screen. Nothing is removed when you save this page."
+msgstr ""
+
+#: includes/settings/wpedpc_settings.php:82
+msgid "Save Changes"
+msgstr ""
+
+#: includes/settings/wpedpc_settings.php:86
+msgid "PRO add-on"
+msgstr ""
+
+#: includes/settings/wpedpc_settings.php:88
+msgid "Delete posts by date"
+msgstr ""
+
+#: includes/settings/wpedpc_settings.php:89
+msgid "The PRO add-on adds a “Delete by date” section to every rule: remove posts older than a date or keep only the last few months."
+msgstr ""
+
+#: includes/settings/wpedpc_settings.php:91
+msgid "Learn more"
+msgstr ""
+
+#. translators: %s: link to the reviews page.
+#: includes/settings/wpedpc_settings.php:98
+#, php-format
+msgid "Does this plugin help you? %s"
+msgstr ""
+
+#: includes/settings/wpedpc_settings.php:99
+msgid "Leave a review on WordPress.org"
+msgstr ""
+
+#: includes/settings/wpedpc_settings.php:119
+msgid "The link has expired. Go back, reload the page and try again."
+msgstr ""
+
+#: includes/settings/wpedpc_settings.php:133
+#: includes/settings/wpedpc_settings.php:138
+msgid "Settings saved."
 msgstr ""

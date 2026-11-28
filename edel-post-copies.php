@@ -5,7 +5,9 @@
  * Description: Delete duplicate posts by title or content, including attachments, with powerful filters. Supports manual and scheduled cleanups.
  * Author: Etruel Developments LLC
  * Author URI: https://etruel.com 
- * Version: 6.0.4
+ * Version: 7.0.0
+ * Requires at least: 6.2
+ * Requires PHP: 7.4
  * Text Domain: etruel-del-post-copies
  * Domain Path: languages
  *
@@ -18,9 +20,8 @@ if (!defined('ABSPATH'))
 	exit;
 // Plugin version
 if (!defined('WPEDPC_VERSION'))
-	define('WPEDPC_VERSION', '6.0.4');
+	define('WPEDPC_VERSION', '7.0.0');
 
-//require_once 'includes/cron-functions.php';
 
 if (!class_exists('edel_post_copies')) :
 
@@ -31,7 +32,7 @@ if (!class_exists('edel_post_copies')) :
 	class edel_post_copies {
 
 		private static $instance   = null;
-		public static $prorequired = '3.1';
+		public static $prorequired = '4.0';
 
 		public static function get_instance() {
 			if (is_null(self::$instance)) {
@@ -96,17 +97,19 @@ if (!class_exists('edel_post_copies')) :
 			}
 			require_once WPEDPC_PLUGIN_DIR . 'includes/settings/display-settings.php';
 			require_once WPEDPC_PLUGIN_DIR . 'includes/class-wpedpc-campaign.php';
+			require_once WPEDPC_PLUGIN_DIR . 'includes/class-wpedpc-schedule.php';
 			require_once WPEDPC_PLUGIN_DIR . 'includes/run-campaign.php';
 			do_action('wpedpc_include_files');
 
 			if (is_admin()) {
 				require_once WPEDPC_PLUGIN_DIR . 'includes/admin-actions.php';
-				require_once WPEDPC_PLUGIN_DIR . 'includes/ajax-actions.php';
+				require_once WPEDPC_PLUGIN_DIR . 'includes/review-actions.php';
 				require_once WPEDPC_PLUGIN_DIR . 'includes/notices.php';
 				require_once WPEDPC_PLUGIN_DIR . 'includes/admin-footer.php';
 				require_once WPEDPC_PLUGIN_DIR . 'includes/plugins.php';
 				require_once WPEDPC_PLUGIN_DIR . 'includes/meta-boxes-campaign.php';
 				require_once WPEDPC_PLUGIN_DIR . 'includes/class-wpedpc-select2.php';
+				require_once WPEDPC_PLUGIN_DIR . 'includes/class-wpedpc-help.php';
 				$wpedpc_options = wpedpc_get_settings();
 				require_once WPEDPC_PLUGIN_DIR . 'includes/settings/wpedpc_settings.php';
 				require_once WPEDPC_PLUGIN_DIR . 'includes/settings/licenses-settings.php';
@@ -154,6 +157,15 @@ if (!class_exists('edel_post_copies')) :
 
 		public function add_submenu_page() {
 			global $edpc_opt_page;
+			$history = add_submenu_page(
+					'edit.php?post_type=wpedpcampaign',
+					__('History', 'etruel-del-post-copies'),
+					__('History', 'etruel-del-post-copies'),
+					'manage_options',
+					'wpedpc_history',
+					array($this, 'history_page')
+			);
+			add_action('admin_print_styles-' . $history, array('meta_boxes_campaign', 'assets'));
 			$edpc_opt_page = add_submenu_page(
 					'edit.php?post_type=wpedpcampaign',
 					__('Settings', 'etruel-del-post-copies'),
@@ -167,7 +179,7 @@ if (!class_exists('edel_post_copies')) :
 
 		function wpedpc_cron_recurrence($schedules) {
 			$schedules['wpedpc_interval'] = array(
-				'display'  => __('Every Five Minutes', 'textdomain'),
+				'display'  => __('Every Five Minutes', 'etruel-del-post-copies'),
 				'interval' => 300,
 			);
 			return $schedules;
@@ -176,7 +188,8 @@ if (!class_exists('edel_post_copies')) :
 		function wpedpc_custom_cron() {
 
 			if (!wp_next_scheduled('wpedpc_func_event')) {
-				wp_schedule_event(current_time('timestamp'), 'wpedpc_interval', 'wpedpc_func_event');
+				// WP-Cron expects a real UTC timestamp.
+				wp_schedule_event(time(), 'wpedpc_interval', 'wpedpc_func_event');
 			}
 		}
 
@@ -187,144 +200,65 @@ if (!class_exists('edel_post_copies')) :
 			foreach ($campaigns as $post) {
 				$campaign = new WPEDPC_Campaign($post->ID);
 				if ($campaign->active) {
-					if ($campaign->schedule <= current_time('timestamp')) {
+					if ($campaign->schedule <= time()) {
 						$response = apply_filters('wpedpc_run_campaign', $post->ID, 'WPdpc_auto');
 					}
 				}
 			}
 		}
 
+		/**
+		 * Next run of a cron expression (site time zone), as a real Unix timestamp.
+		 * Kept for compatibility: the work is done by WPEDPC_Schedule.
+		 *
+		 * @param string $cronstring Cron expression.
+		 * @return int|false
+		 */
 		static function wpedpc_cron_next($cronstring) {
-			list($cronstr['minutes'], $cronstr['hours'], $cronstr['mday'], $cronstr['mon'], $cronstr['wday']) = explode(' ', $cronstring, 5);
-			//make arrys form string
-			foreach ($cronstr as $key => $value) {
-				if (strstr($value, ','))
-					$cronarray[$key] = explode(',', $value);
-				else
-					$cronarray[$key] = array(0 => $value);
-			}
-			//make arrys complete with ranges and steps
-			foreach ($cronarray as $cronarraykey => $cronarrayvalue) {
-				$cron[$cronarraykey] = array();
-				foreach ($cronarrayvalue as $key => $value) {
-					//steps
-					$step  = 1;
-					if (strstr($value, '/'))
-						list($value, $step) = explode('/', $value, 2);
-					//replase weekeday 7 with 0 for sundays
-					if ($cronarraykey == 'wday')
-						$value = str_replace('7', '0', $value);
-					//ranges
-					if (strstr($value, '-')) {
-						list($first, $last) = explode('-', $value, 2);
-						if (!is_numeric($first) or !is_numeric($last) or $last > 60 or $first > 60) //check
-							return false;
-						if ($cronarraykey == 'minutes' and $step < 5)  //set step ninmum to 5 min.
-							$step = 5;
-						$range = array();
-						for ($i = $first; $i <= $last; $i = $i + $step)
-							$range[] = $i;
-						$cron[$cronarraykey] = array_merge($cron[$cronarraykey], $range);
-					} elseif ($value == '*') {
-						$range = array();
-						if ($cronarraykey == 'minutes') {
-							if ($step < 5) //set step ninmum to 5 min.
-								$step = 5;
-							for ($i = 0; $i <= 59; $i = $i + $step)
-								$range[] = $i;
-						}
-						if ($cronarraykey == 'hours') {
-							for ($i = 0; $i <= 23; $i = $i + $step)
-								$range[] = $i;
-						}
-						if ($cronarraykey == 'mday') {
-							for ($i = $step; $i <= 31; $i = $i + $step)
-								$range[] = $i;
-						}
-						if ($cronarraykey == 'mon') {
-							for ($i = $step; $i <= 12; $i = $i + $step)
-								$range[] = $i;
-						}
-						if ($cronarraykey == 'wday') {
-							for ($i = 0; $i <= 6; $i = $i + $step)
-								$range[] = $i;
-						}
-						$cron[$cronarraykey] = array_merge($cron[$cronarraykey], $range);
-					} else {
-						//Month names
-						if (strtolower($value) == 'jan')
-							$value				 = 1;
-						if (strtolower($value) == 'feb')
-							$value				 = 2;
-						if (strtolower($value) == 'mar')
-							$value				 = 3;
-						if (strtolower($value) == 'apr')
-							$value				 = 4;
-						if (strtolower($value) == 'may')
-							$value				 = 5;
-						if (strtolower($value) == 'jun')
-							$value				 = 6;
-						if (strtolower($value) == 'jul')
-							$value				 = 7;
-						if (strtolower($value) == 'aug')
-							$value				 = 8;
-						if (strtolower($value) == 'sep')
-							$value				 = 9;
-						if (strtolower($value) == 'oct')
-							$value				 = 10;
-						if (strtolower($value) == 'nov')
-							$value				 = 11;
-						if (strtolower($value) == 'dec')
-							$value				 = 12;
-						//Week Day names
-						if (strtolower($value) == 'sun')
-							$value				 = 0;
-						if (strtolower($value) == 'sat')
-							$value				 = 6;
-						if (strtolower($value) == 'mon')
-							$value				 = 1;
-						if (strtolower($value) == 'tue')
-							$value				 = 2;
-						if (strtolower($value) == 'wed')
-							$value				 = 3;
-						if (strtolower($value) == 'thu')
-							$value				 = 4;
-						if (strtolower($value) == 'fri')
-							$value				 = 5;
-						if (!is_numeric($value) or $value > 60) //check
-							return false;
-						$cron[$cronarraykey] = array_merge($cron[$cronarraykey], array(0 => $value));
-					}
-				}
-			}
-
-			//calc next timestamp
-			$currenttime = current_time('timestamp');
-			foreach (array(date('Y'), date('Y') + 1) as $year) {
-				foreach ($cron['mon'] as $mon) {
-					foreach ($cron['mday'] as $mday) {
-						foreach ($cron['hours'] as $hours) {
-							foreach ($cron['minutes'] as $minutes) {
-								$timestamp = mktime($hours, $minutes, 0, $mon, $mday, $year);
-								if (in_array(date('w', $timestamp), $cron['wday']) and $timestamp > $currenttime) {
-									return $timestamp;
-								}
-							}
-						}
-					}
-				}
-			}
-			return false;
+			return WPEDPC_Schedule::next($cronstring);
 		}
 
 		public function admin_css() {
-			global $pagenow, $typenow;
-			global $edpc_opt_page;
-			$active_tab = isset($_GET['tab']) && array_key_exists($_GET['tab'], wpedpc_get_settings_tabs()) ? $_GET['tab'] : 'settings';
+			$active_tab = isset($_GET['tab']) && array_key_exists($_GET['tab'], wpedpc_get_settings_tabs()) ? sanitize_key($_GET['tab']) : 'settings'; // phpcs:ignore WordPress.Security.NonceVerification
 			if ($active_tab == 'licenses') {
 				wp_enqueue_script('jquery-ui-tabs');
 				wp_enqueue_style('jquery-style', WPEDPC_PLUGIN_URL . 'includes/css/tabs-style.css');
+			} else {
+				meta_boxes_campaign::assets();
 			}
+		}
+
+		/**
+		 * History of every rule (F4): runs, the posts each one removed, Restore and CSV.
+		 */
+		public function history_page() {
+			$rules = get_posts(array('post_type' => 'wpedpcampaign', 'post_status' => array('publish', 'draft', 'private'), 'numberposts' => -1, 'orderby' => 'title', 'order' => 'ASC'));
+			?>
+			<div class="wrap">
+				<h1 class="wp-heading-inline"><?php esc_html_e('History', 'etruel-del-post-copies'); ?></h1>
+				<a class="page-title-action" href="<?php echo esc_url(WPEDPC_Review_Actions::csv_url(0)); ?>"><?php esc_html_e('Download CSV', 'etruel-del-post-copies'); ?></a>
+				<hr class="wp-header-end">
+				<p><?php esc_html_e('Every run of every rule. Copies still in the Trash can be restored from here.', 'etruel-del-post-copies'); ?></p>
+				<div class="wpedpc-history-filters">
+					<label for="wpedpc-hf-rule" class="screen-reader-text"><?php esc_html_e('Filter by rule', 'etruel-del-post-copies'); ?></label>
+					<select id="wpedpc-hf-rule">
+						<option value=""><?php esc_html_e('All rules', 'etruel-del-post-copies'); ?></option>
+						<?php foreach ($rules as $rule) : ?>
+							<option value="<?php echo (int) $rule->ID; ?>"><?php echo esc_html($rule->post_title); ?></option>
+						<?php endforeach; ?>
+					</select>
+					<label for="wpedpc-hf-result" class="screen-reader-text"><?php esc_html_e('Filter by result', 'etruel-del-post-copies'); ?></label>
+					<select id="wpedpc-hf-result">
+						<option value=""><?php esc_html_e('All results', 'etruel-del-post-copies'); ?></option>
+						<option value="ok"><?php esc_html_e('Completed', 'etruel-del-post-copies'); ?></option>
+						<option value="empty"><?php esc_html_e('Nothing to clean up', 'etruel-del-post-copies'); ?></option>
+						<option value="stopped"><?php esc_html_e('Stopped', 'etruel-del-post-copies'); ?></option>
+						<option value="error"><?php esc_html_e('With errors', 'etruel-del-post-copies'); ?></option>
+					</select>
+				</div>
+				<div id="wpedpc-global-history" aria-live="polite"></div>
+			</div>
+			<?php
 		}
 
 		static function wpedpc_env_checks($checks) {
@@ -333,12 +267,12 @@ if (!class_exists('edel_post_copies')) :
 			if (!is_admin()) {
 				return false;
 			}
-			if (version_compare($wp_version, '3.1', '<')) { // check WP Version
-				$message .= __('- WordPress 3.1 or higher needed!', 'etruel-del-post-copies') . '<br />';
+			if (version_compare($wp_version, '6.2', '<')) { // check WP Version
+				$message .= __('- WordPress 6.2 or higher needed!', 'etruel-del-post-copies') . '<br />';
 				$checks	 = false;
 			}
-			if (version_compare(phpversion(), '7.0', '<')) { // check PHP Version
-				$message .= __('- PHP 7.0 or higher needed!', 'etruel-del-post-copies') . '<br />';
+			if (version_compare(phpversion(), '7.4', '<')) { // check PHP Version
+				$message .= __('- PHP 7.4 or higher needed!', 'etruel-del-post-copies') . '<br />';
 				$checks	 = false;
 			}
 			//put massage if one

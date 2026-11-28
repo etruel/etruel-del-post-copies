@@ -79,11 +79,73 @@ register_activation_hook( WPEDPC_PLUGIN_FILE, 'wpedpc_install' );
  * @return void
  */
 function wpedpc_deactivate() {
-	wp_clear_scheduled_hook('wpedpc_cron_callback');
+	// The real event is wpedpc_func_event; it is scheduled again on init after reactivation (B13).
+	wp_clear_scheduled_hook('wpedpc_func_event');
+	wp_clear_scheduled_hook('wpedpc_cron_callback'); // Old hook name, kept for old installs.
 	// NO borro opciones ni campañas
 }
 register_deactivation_hook( WPEDPC_PLUGIN_FILE, 'wpedpc_deactivate' );
 
+
+
+/**
+ * One-time data upgrades, tracked in the wpedpc_db_upgrade option.
+ *
+ * 1: remove the old 'doingcron' meta. The run lock is now a transient
+ *    (wpedpc_lock_<ID>), and a stale meta used to block campaigns forever.
+ * 2: times are now real UTC timestamps (they were "local time as if UTC",
+ *    from current_time('timestamp')): recalculate each campaign 'schedule'
+ *    and shift the 'started' time of the stored logs by the site offset.
+ *
+ * @return void
+ */
+function wpedpc_maybe_upgrade_data() {
+	$done = (int) get_option( 'wpedpc_db_upgrade', 0 );
+	if ( $done >= 2 ) {
+		return;
+	}
+	// add_option() is an INSERT on a unique key: only one concurrent request gets it.
+	if ( ! add_option( 'wpedpc_upgrade_lock', time(), '', 'no' ) ) {
+		if ( (int) get_option( 'wpedpc_upgrade_lock' ) > time() - 5 * MINUTE_IN_SECONDS ) {
+			return; // Another request is upgrading.
+		}
+		update_option( 'wpedpc_upgrade_lock', time(), 'no' ); // Stale lock: take it over.
+	}
+	wp_cache_delete( 'wpedpc_db_upgrade', 'options' );
+	wp_cache_delete( 'alloptions', 'options' );
+	$done = (int) get_option( 'wpedpc_db_upgrade', 0 ); // Re-read: it may have just finished.
+	if ( $done >= 2 ) {
+		delete_option( 'wpedpc_upgrade_lock' );
+		return;
+	}
+	if ( $done < 1 ) {
+		delete_post_meta_by_key( 'doingcron' );
+		update_option( 'wpedpc_db_upgrade', 1 );
+	}
+	if ( $done < 2 ) {
+		$offset    = (int) round( (float) get_option( 'gmt_offset', 0 ) * HOUR_IN_SECONDS );
+		$campaigns = get_posts( array( 'post_type' => 'wpedpcampaign', 'post_status' => 'any', 'numberposts' => -1, 'fields' => 'ids' ) );
+		foreach ( $campaigns as $campaign_id ) {
+			$period = get_post_meta( $campaign_id, 'period', true );
+			$next   = edel_post_copies::wpedpc_cron_next( ! empty( $period ) ? $period : '0 3 * * *' );
+			if ( $next ) {
+				update_post_meta( $campaign_id, 'schedule', $next );
+			}
+			$logs = get_post_meta( $campaign_id, 'logs', true );
+			if ( $offset && is_array( $logs ) ) {
+				foreach ( $logs as $i => $log ) {
+					if ( isset( $log['started'] ) ) {
+						$logs[ $i ]['started'] = (int) $log['started'] - $offset;
+					}
+				}
+				update_post_meta( $campaign_id, 'logs', $logs );
+			}
+		}
+		update_option( 'wpedpc_db_upgrade', 2 );
+	}
+	delete_option( 'wpedpc_upgrade_lock' );
+}
+add_action( 'init', 'wpedpc_maybe_upgrade_data', 20 );
 
 
 /**

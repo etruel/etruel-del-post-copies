@@ -26,7 +26,7 @@ function wpedpc_show_notices() {
 				$class = ($mess['error']) ? "notice notice-error" : "notice notice-success";
 				$class .= ($mess['is-dismissible']) ? " is-dismissible" : "";
 				$class .= ($mess['below-h2']) ? " below-h2" : "";
-				$wpedpc_admin_message .= '<div id="message" class="'.$class.'"><p>'.$mess['text'].'</p></div>';
+				$wpedpc_admin_message .= '<div class="'.esc_attr($class).'"><p>'.wp_kses_post($mess['text']).'</p></div>';
 				unset( $notice[$key] );
 			}
 		}

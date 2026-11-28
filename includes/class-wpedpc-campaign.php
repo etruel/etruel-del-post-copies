@@ -40,6 +40,8 @@ add_filter( 'wpedpc_is_campaign_active','wpedpc_is_campaign_active', 10, 1 );
 
 
 
+// The class stores every post meta of the rule as a property (E9, PHP 8.2+).
+#[\AllowDynamicProperties]
 class WPEDPC_Campaign {
 
 	public $ID = 0;
@@ -56,6 +58,9 @@ class WPEDPC_Campaign {
 	public $cpostypes;
 	public $cposstatuses;
 	public $minmax;
+	public $keeprule = '';
+	public $rule_type = '';
+	public $normalize = 0;
 	public $excluded_ids = '';
         public $excluded_posts = array();
 	public $schedule;
@@ -225,10 +230,15 @@ class WPEDPC_Campaign {
 				}
 				return $this->$key;
 			});
+			// The default value is a function that reads the meta: call it (it was returned as is).
+			if ( $result instanceof Closure ) {
+				$result = $result();
+			}
 			
 			if(!empty($result)){
 				return $result;
 			}else{
+				/* translators: %s: property name. */
 				return new WP_Error( 'wpedpc-wpedpcampaign-invalid-property', sprintf( __( 'Can\'t get property %s', 'etruel-del-post-copies' ), $key ) );
 			}
 		}
