@@ -38,18 +38,21 @@ function wpedpc_uninstall_site_data() {
 		wp_delete_post( (int) $campaign_id, true );
 	}
 
-	foreach ( array( 'wpedpc_settings', 'wpedpc_notices', 'wpedpc_version', 'wpedpc_version_upgraded_from', 'wpedpc_db_upgrade', 'wpedpc_upgrade_lock' ) as $option ) {
+	foreach ( array( 'wpedpc_settings', 'wpedpc_notices', 'wpedpc_version', 'wpedpc_version_upgraded_from', 'wpedpc_db_upgrade', 'wpedpc_upgrade_lock', 'wpedpc_paused_rules' ) as $option ) {
 		delete_option( $option );
 	}
 
-	// Run locks, scans and clean-up jobs (transients wpedpc_lock_*, wpedpc_scan_*, wpedpc_job_*).
-	foreach ( array( 'wpedpc_lock_', 'wpedpc_scan_', 'wpedpc_job_' ) as $prefix ) {
+	// Run locks, scans and clean-up jobs (transients wpedpc_lock_*, wpedpc_scan_*, wpedpc_job_*, wpedpc_media_*).
+	foreach ( array( 'wpedpc_lock_', 'wpedpc_scan_', 'wpedpc_job_', 'wpedpc_media_' ) as $prefix ) {
 		$wpdb->query( $wpdb->prepare(
 			"DELETE FROM {$wpdb->options} WHERE option_name LIKE %s OR option_name LIKE %s",
 			$wpdb->esc_like( '_transient_' . $prefix ) . '%',
 			$wpdb->esc_like( '_transient_timeout_' . $prefix ) . '%'
 		) );
 	}
+
+	// Lists of posts of the history.
+	$wpdb->query( $wpdb->prepare( "DELETE FROM {$wpdb->options} WHERE option_name LIKE %s", $wpdb->esc_like( 'wpedpc_items_' ) . '%' ) );
 
 	// Marks left on posts moved to the Trash (used by History to offer "Restore").
 	$wpdb->query( "DELETE FROM {$wpdb->postmeta} WHERE meta_key IN ( '_wpedpc_removed_by', '_wpedpc_kept_id' )" );

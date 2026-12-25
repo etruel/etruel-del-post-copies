@@ -88,6 +88,9 @@ register_deactivation_hook( WPEDPC_PLUGIN_FILE, 'wpedpc_deactivate' );
 
 
 
+// Last step of wpedpc_maybe_upgrade_data().
+define( 'WPEDPC_DB_UPGRADE', 3 );
+
 /**
  * One-time data upgrades, tracked in the wpedpc_db_upgrade option.
  *
@@ -96,12 +99,13 @@ register_deactivation_hook( WPEDPC_PLUGIN_FILE, 'wpedpc_deactivate' );
  * 2: times are now real UTC timestamps (they were "local time as if UTC",
  *    from current_time('timestamp')): recalculate each campaign 'schedule'
  *    and shift the 'started' time of the stored logs by the site offset.
+ * 3: pause the scheduled rules until an administrator reviews them.
  *
  * @return void
  */
 function wpedpc_maybe_upgrade_data() {
 	$done = (int) get_option( 'wpedpc_db_upgrade', 0 );
-	if ( $done >= 2 ) {
+	if ( $done >= WPEDPC_DB_UPGRADE ) {
 		return;
 	}
 	// add_option() is an INSERT on a unique key: only one concurrent request gets it.
@@ -114,7 +118,7 @@ function wpedpc_maybe_upgrade_data() {
 	wp_cache_delete( 'wpedpc_db_upgrade', 'options' );
 	wp_cache_delete( 'alloptions', 'options' );
 	$done = (int) get_option( 'wpedpc_db_upgrade', 0 ); // Re-read: it may have just finished.
-	if ( $done >= 2 ) {
+	if ( $done >= WPEDPC_DB_UPGRADE ) {
 		delete_option( 'wpedpc_upgrade_lock' );
 		return;
 	}
@@ -142,6 +146,10 @@ function wpedpc_maybe_upgrade_data() {
 			}
 		}
 		update_option( 'wpedpc_db_upgrade', 2 );
+	}
+	if ( $done < 3 ) {
+		WPEDPC_Paused_Rules::pause_all();
+		update_option( 'wpedpc_db_upgrade', 3 );
 	}
 	delete_option( 'wpedpc_upgrade_lock' );
 }

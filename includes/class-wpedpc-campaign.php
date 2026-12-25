@@ -260,7 +260,7 @@ class WPEDPC_Campaign {
 		$defaults = array(
 			'post_type'   => 'wpedpcampaign',
 			'post_status' => 'draft',
-			'post_title'  => __( 'New Campaign of Deletes', 'etruel-del-post-copies' )
+			'post_title'  => __( 'New Rule', 'etruel-del-post-copies' )
 		);
 
 		$args = wp_parse_args( $data, $defaults );

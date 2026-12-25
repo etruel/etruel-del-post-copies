@@ -20,9 +20,12 @@
 	function num(n) {
 		return (Number(n) || 0).toLocaleString();
 	}
-	/* Texts with a count come as [singular, plural] (see strings() in PHP). */
+	// Plural form of each number, as the language of the plugin counts (see plural_map() in PHP).
+	var plurals = String(cfg.plurals || '1,0,1').split(',');
 	function pl(text, n) {
-		return Array.isArray(text) ? text[Number(n) === 1 ? 0 : 1] : text;
+		if (!text || typeof text !== 'object') { return text; }
+		n = Math.abs(Number(n)) || 0;
+		return text[plurals[n < 200 ? n : 100 + n % 100]] || text[0];
 	}
 	function fmtn(text, n) {
 		return fmt(pl(text, n), num(n));
@@ -116,7 +119,7 @@
 				var parts = [];
 				$.each(runs, function (i, run) {
 					var id = 'wpedpc-run-' + run.campaign_id + '-' + run.index;
-					var canOpen = run.items.length > 0 || !run.has_items;
+					var canOpen = run.listed > 0 || !run.has_items;
 					var whenCell = canOpen
 						? el('button', { type: 'button', 'class': 'wpedpc-disclosure', 'aria-expanded': 'false', 'aria-controls': id, text: run.when })
 						: el('span', { 'class': 'wpedpc-disclosure-pad', text: run.when });
@@ -129,27 +132,39 @@
 					cells.push(el('td', { text: run.took + ' ' + t.seconds }));
 					parts.push(el('tbody', { 'class': 'wpedpc-run' + (i % 2 ? '' : ' is-odd') }, [el('tr', { 'class': 'wpedpc-run-row' }, cells)]));
 
-					var span = head.length - 3; // Columns before "Result".
 					var rows = [];
 					if (!run.has_items) {
 						rows.push(el('tr', { 'class': 'wpedpc-run-item' }, [el('td', { colspan: head.length, 'class': 'wpedpc-item-title', text: t.noItems })]));
 					}
-					$.each(run.items, function (_, item) {
+					parts.push(el('tbody', { 'class': 'wpedpc-run-detail', id: id, hidden: true, 'data-campaign': run.campaign_id, 'data-run': run.listed ? run.index : null }, rows));
+				});
+				var $thead = el('thead', {}, [el('tr', {}, $.map(head, function (h) { return el('th', { scope: 'col', text: h }); }))]);
+				$box.append(el('div', { 'class': 'wpedpc-history-scroll' }, [el('table', { 'class': 'widefat wpedpc-history-table' }, [$thead].concat(parts))]));
+			},
+		// The posts of a run, asked for the first time it is opened.
+		loadItems: function ($detail) {
+			var campaign = $detail.data('campaign'), run = $detail.data('run');
+			if (!run || $detail.data('loaded')) { return; }
+			$detail.data('loaded', true);
+			var columns = $detail.closest('table').find('thead th').length, span = columns - 3; // Columns before "Result".
+			$detail.append(el('tr', { 'class': 'wpedpc-run-item' }, [el('td', { colspan: columns, text: '…' })]));
+			ajax('wpedpc_history', { campaign_ID: campaign, run: run }).done(function (r) {
+				if (!r || !r.success) { $detail.data('loaded', false).empty().append(el('tr', {}, [el('td', { colspan: columns }, [notice('error', t.requestFailed)])])); return; }
+				var rows = [];
+				$.each(r.data.items, function (_, item) {
 						rows.push(el('tr', { 'class': 'wpedpc-run-item wpedpc-item' }, [
 							el('td', { colspan: span, 'class': 'wpedpc-item-title' }, [el('span', { 'class': 'wpedpc-muted', text: '#' + item.id + ' ' }), document.createTextNode(item.title), item.kept ? el('span', { 'class': 'wpedpc-muted', text: ' ' + fmt(t.duplicateOf, item.kept) }) : null, History.filesLine(item)]),
 							el('td', { 'class': 'wpedpc-item-state' }, History.stateCell(item)),
 							el('td', { colspan: 2, 'class': 'wpedpc-item-action' }, [item.state === 'trash' ? el('button', { type: 'button', 'class': 'button button-small wpedpc-restore', 'data-id': item.id, text: t.restore }) : null])
 						]));
 					});
-					var csv = String(cfg.csvRunUrl || '').replace(/campaign=\d+/, 'campaign=' + run.campaign_id).replace(/run=\d+/, 'run=' + run.index);
-					if (run.items.length && csv) {
-						rows.push(el('tr', { 'class': 'wpedpc-run-item wpedpc-run-foot' }, [el('td', { colspan: head.length }, [el('a', { href: csv, text: t.csv })])]));
+					var csv = String(cfg.csvRunUrl || '').replace(/campaign=\d+/, 'campaign=' + campaign).replace(/run=\d+/, 'run=' + run);
+					if (rows.length && csv) {
+						rows.push(el('tr', { 'class': 'wpedpc-run-item wpedpc-run-foot' }, [el('td', { colspan: columns }, [el('a', { href: csv, text: t.csv })])]));
 					}
-					parts.push(el('tbody', { 'class': 'wpedpc-run-detail', id: id, hidden: true }, rows));
-				});
-				var $thead = el('thead', {}, [el('tr', {}, $.map(head, function (h) { return el('th', { scope: 'col', text: h }); }))]);
-				$box.append(el('table', { 'class': 'widefat wpedpc-history-table' }, [$thead].concat(parts)));
-			},
+				$detail.empty().append(rows);
+			}).fail(function (xhr) { $detail.data('loaded', false).empty().append(el('tr', {}, [el('td', { colspan: columns }, [notice('error', errorText(xhr))])])); });
+		},
 		load: function ($box, campaignId, withRule) {
 			$box.empty().append(el('p', { 'class': 'wpedpc-loading', text: '…' }));
 			ajax('wpedpc_history', { campaign_ID: campaignId }).done(function (r) {
@@ -168,7 +183,8 @@
 			$(document).on('click', '.wpedpc-disclosure', function () {
 				var open = $(this).attr('aria-expanded') !== 'true';
 				$(this).attr('aria-expanded', open ? 'true' : 'false');
-				$('#' + $(this).attr('aria-controls')).prop('hidden', !open);
+				var $detail = $('#' + $(this).attr('aria-controls')).prop('hidden', !open);
+				if (open) { History.loadItems($detail); }
 			});
 			$(document).on('click', '.wpedpc-restore', function () {
 				var $b = $(this), id = $b.data('id');
@@ -391,6 +407,13 @@
 				speak(t.schedInvalid + ' ' + $('#wpedpc-sched-preview').text());
 				return;
 			}
+			// The browser refuses to save, without a word, while a hidden field is out of range.
+			var step1 = false;
+			$('#post').find('input[type="number"], input[type="date"]').not(':visible').each(function () {
+				if (this.validity.valid) { return; }
+				if ($(this).closest('[hidden]').is('.wpedpc-step')) { step1 = true; } else { this.value = this.defaultValue; }
+			});
+			if (step1) { this.goStep(1); }
 			$('#wpedpc_next').val(next);
 			var $publish = $('#publish');
 			if ($publish.length) { $publish.trigger('click'); } else { $('#post').trigger('submit'); }
@@ -929,7 +952,7 @@
 				var pct = d.total ? Math.round(d.done / d.total * 100) : 100;
 				self.$run.find('.wpedpc-progress').attr('aria-valuenow', d.done);
 				self.$run.find('.wpedpc-progress-bar').css('width', pct + '%');
-				self.$run.find('.wpedpc-progress-count').text(fmt(t.progress, num(d.done), num(d.total)));
+				self.$run.find('.wpedpc-progress-count').text(d.checking ? t.checkingFiles : fmt(t.progress, num(d.done), num(d.total)));
 				var $recent = self.$run.find('.wpedpc-recent');
 				$.each(d.items, function (_, item) {
 					$recent.prepend(el('li', { text: (item.result === 'error' ? '✕ ' : '✓ ') + item.title }));
@@ -968,7 +991,7 @@
 					el('span', { 'class': 'wpedpc-done-icon', 'aria-hidden': 'true', text: res.errors ? '!' : '✓' }),
 					el('div', {}, [
 						el('h3', { text: headline }),
-						el('p', { text: [fmtn(t.errorsN, res.errors), fmtn(t.keptN, res.kept)].concat(res.files ? [fmtn(t.filesDeletedN, res.files)] : []).concat([fmtn(t.tookN, secs)]).join(' · ') }),
+						el('p', { text: [fmtn(t.errorsN, res.errors)].concat(res.kept ? [fmtn(t.keptN, res.kept)] : []).concat(res.files ? [fmtn(t.filesDeletedN, res.files)] : []).concat([fmtn(t.tookN, secs)]).join(' · ') }),
 						el('p', { 'class': 'wpedpc-done-actions' }, buttons)
 					])
 				])
@@ -1230,7 +1253,7 @@
 					$.each(b.items, function (_, item) { res.files += item.files_deleted || 0; });
 					$bar.css('width', (b.total ? Math.round(b.done / b.total * 100) : 100) + '%');
 					$progress.attr('aria-valuenow', b.done);
-					$count.text(fmt(t.progress, num(b.done), num(b.total)));
+					$count.text(b.checking ? t.checkingFiles : fmt(t.progress, num(b.done), num(b.total)));
 					if (b.finished) { self.later(res.started, function () { release(); self.finish(rule, $box, $row, res, trash, dup); }); } else { batch(); }
 				}).fail(function (xhr) {
 					var r = xhr.responseJSON;
@@ -1281,6 +1304,8 @@
 			ajax('wpedpc_history', { campaign_ID: id }).done(function (r) {
 				if (!r || !r.success || !r.data.runs.length) { window.location.href = 'post.php?post=' + id + '&action=edit#history'; return; }
 				var run = r.data.runs[0], max = 100;
+				ajax('wpedpc_history', { campaign_ID: id, run: run.index }).done(function (r2) {
+				run.items = r2 && r2.success ? r2.data.items : [];
 				var $ul = el('ul', { 'class': 'wpedpc-items' });
 				if (!run.has_items) { $ul.append(el('li', { text: t.noItems })); }
 				$.each(run.items.slice(0, max), function (_, item) {
@@ -1297,6 +1322,7 @@
 					$ul,
 					run.items.length > max ? el('p', { 'class': 'wpedpc-sub', text: fmt(t.andMore, num(run.items.length - max)) }) : null
 				], buttons, opener, false).addClass('is-wide');
+				}).fail(function () { window.location.href = 'post.php?post=' + id + '&action=edit#history'; });
 			}).fail(function () { window.location.href = 'post.php?post=' + id + '&action=edit#history'; });
 		}
 	};

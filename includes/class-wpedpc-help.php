@@ -213,9 +213,9 @@ class WPEDPC_Help {
 		return self::tab( 'steps', __( 'The 3 steps', 'etruel-del-post-copies' ),
 			self::p( __( 'A rule is made in three steps. You can go back to any step at any time with the numbers at the top.', 'etruel-del-post-copies' ) )
 			. self::items( array(
-				self::li( __( '1. What to compare:', 'etruel-del-post-copies' ), __( 'you choose what makes two posts “the same”, where to look, which copy stays and what happens to the others. Click “Save” to keep the rule, or “Scan” to save it and see the results.', 'etruel-del-post-copies' ) ),
-				self::li( __( '2. Review:', 'etruel-del-post-copies' ), __( 'the list of what was found. Nothing has been removed yet. Here you can untick posts, keep a different copy or skip one.', 'etruel-del-post-copies' ) ),
-				self::li( __( '3. Clean up:', 'etruel-del-post-copies' ), __( 'a summary and the button that removes the selected posts right away.', 'etruel-del-post-copies' ) ),
+				self::li( __( 'What to compare:', 'etruel-del-post-copies' ), __( 'you choose what makes two posts “the same”, where to look, which copy stays and what happens to the others. Click “Save” to keep the rule, or “Scan” to save it and see the results.', 'etruel-del-post-copies' ) ),
+				self::li( __( 'Review:', 'etruel-del-post-copies' ), __( 'the list of what was found. Nothing has been removed yet. Here you can untick posts, keep a different copy or skip one.', 'etruel-del-post-copies' ) ),
+				self::li( __( 'Clean up:', 'etruel-del-post-copies' ), __( 'a summary and the button that removes the selected posts right away.', 'etruel-del-post-copies' ) ),
 			), true )
 			. self::p( __( 'If the rule has a schedule, you do not have to clean up now: “Save and close” saves the rule and goes back to the list, and the next automatic run does the work.', 'etruel-del-post-copies' ) )
 			. self::example( __( 'You create “Repeated news”, compare by title, click “Scan”, see 12 copies in 5 groups, untick one you want to keep, go to step 3 and click “Move 11 copies to Trash”.', 'etruel-del-post-copies' ) )

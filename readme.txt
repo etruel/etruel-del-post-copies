@@ -3,7 +3,7 @@ Contributors: etruel, khaztiel, gerarjos14, vanbom
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=VTNR4BH8XPDR6  
 Tags: posts, duplicates, delete, duplicated posts, remove copies  
 Requires at least: 6.2  
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 7.0.0
 License: GPLv2 or later  
@@ -97,16 +97,22 @@ You can either install it automatically from the WordPress admin, or do it manua
 
 = 7.0.0 =
 
-* **New interface:** "Duplicate Posts" menu with Rules (previously Campaigns), a 3-step rule editor (What to compare, Review, Clean up), a History page and a simpler Settings page.
-* **Review before removing:** manual clean-ups always show the duplicate groups first and only remove the posts you saw.
-* **Better detection:** duplicates are found with SQL, so they are found on sites of any size. The posts-per-run limit now counts copies, not posts read.
-* **Choose which copy stays:** oldest, newest, most recently edited, most comments or with a featured image. Option to ignore capitalization and extra spaces.
-* **Safer by default:** Move to Trash is the default; files are never deleted in Trash mode; deleting permanently asks for confirmation.
-* **Batches with progress and Stop**, history of every post removed, **Restore** and **CSV report**.
-* **Simple schedule** without cron knowledge: at regular intervals (5 minutes to 12 hours), on chosen days of the week at up to 4 times, or once a month. A plain-language summary and the next 3 runs are shown while you edit. Cron expressions stay available as an advanced option, checked as you type. New rules do not run automatically until you turn it on.
-* **Security:** closed public AJAX endpoints, nonces and capability checks everywhere, file deletion limited to the uploads folder, escaped output and sanitized input.
-* **Fixes:** scheduled rules that stopped running, "Deactivate" that did not deactivate, running a rule turning its schedule on, Run Now errors, posts repeated in several categories, empty titles counted as duplicates, uninstall option deleting data on save, and more.
-* Requires WordPress 6.2 and PHP 7.4 or later.
+* **New interface:** a "Duplicate Posts" menu with Rules (the new name of Campaigns), a rule editor in 3 steps (What to compare, Review, Clean up), a History page and a simpler Settings page.
+* **Review before removing:** manual clean-ups show the duplicate groups first and only remove the posts you saw.
+* **Made for very large sites:** the whole site is searched in a single database read that brings back only the posts of that run. Searches and runs have a time limit, and what is left waits for the next run.
+* **The posts-per-run limit counts copies**, up to 1,000 per run, so every run moves forward.
+* **Choose which copy stays:** oldest, newest, most recently edited, most comments or with a featured image. Option to ignore capitalization and extra spaces, in any language.
+* **Move to Trash for every post type**, products and custom types included, and it is the default. Files are only deleted with permanent deletion, which asks for confirmation.
+* **Shared images stay:** a file is kept while another post uses it as featured image, in its content, in a gallery, in a product gallery, in a custom field or in a page builder. The site logo, the site icon and category images are kept too.
+* **Thousands of files checked at once:** the whole site is read a single time per clean-up to know which files are in use. On very large sites the reading goes on in the next turn from where it was.
+* **Progress and Stop** in manual clean-ups, a **history** of the posts each run removed, saved while the run advances, with **Restore** and a **CSV report**. The list of each run loads when you open it, so the history stays light.
+* **Simple schedule:** at regular intervals (5 minutes to 12 hours), on chosen days of the week at up to 4 times, or once a month, with the next 3 runs on screen. Cron expressions stay available as an advanced option. New rules run automatically only when you turn it on.
+* **You decide when automatic clean-ups start again:** after updating from 6.x, scheduled rules wait paused. A notice links to each one, so you can review what it would remove and turn them all on with one click.
+* **Always protected:** the front page, the posts page, the privacy policy page and every post you choose, checked again right before each post is removed.
+* **Stronger security:** every action checks the user and the request, and file deletion stays inside the uploads folder.
+* **Updates in order:** the PRO add-on waits until this plugin is up to date, and its row says so.
+* **In your language:** every screen, the help included, in 17 languages: Arabic, Chinese, Dutch, French, German, Greek, Italian, Japanese, Persian, Polish, Portuguese (Brazil), Romanian, Russian, Slovak, Spanish (12 countries), Turkish and Vietnamese.
+* Compatible with WordPress 7.2. Requires WordPress 6.2 and PHP 7.4 or later.
 
 = 6.0.4 Mar 24, 2026 =
 
@@ -239,4 +245,4 @@ You can either install it automatically from the WordPress admin, or do it manua
 Just click for delete.	
 
 == Upgrade Notice ==
-6.0.3 Fixes vulnerabilities. Must update version.
+7.0.0 New interface and searches made for very large sites. Scheduled rules wait paused after updating: review them and turn them on from the notice. With the PRO add-on, update this plugin first and then PRO to 4.0.

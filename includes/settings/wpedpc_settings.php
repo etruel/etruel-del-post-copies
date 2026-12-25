@@ -86,7 +86,7 @@ function wpedpc_settings() {
 		<aside class="wpedpc-pro-card" aria-label="<?php esc_attr_e( 'PRO add-on', 'etruel-del-post-copies' ); ?>">
 			<div>
 				<h2><?php esc_html_e( 'Delete posts by date', 'etruel-del-post-copies' ); ?></h2>
-				<p><?php esc_html_e( 'The PRO add-on adds a “Delete by date” section to every rule: remove posts older than a date or keep only the last few months.', 'etruel-del-post-copies' ); ?></p>
+				<p><?php esc_html_e( 'The PRO add-on adds rules for old posts: remove what was published or last edited before a date, or keep only the last few months.', 'etruel-del-post-copies' ); ?></p>
 			</div>
 			<a class="button" href="https://etruel.com/downloads/etruel-del-post-copies-pro/" target="_blank" rel="noopener"><?php esc_html_e( 'Learn more', 'etruel-del-post-copies' ); ?></a>
 		</aside>

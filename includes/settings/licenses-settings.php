@@ -18,7 +18,7 @@ function wpedpc_extensions() {
 			'buynowURI' => 'https://etruel.com/checkout?edd_action=add_to_cart&download_id=34&edd_options[price_id]=2',
 			'title' => 'WP Delete Post Copies PRO',
 			'banner' => WPEDPC_PLUGIN_URL .'includes/images/wp-delete-post-copies-pro-772x250.jpg',
-			'desc' => __('Add-on for WP Delete Post Copies that also deletes posts by date: posts older than a given date, or older than a number of months.', 'etruel-del-post-copies'),
+			'desc' => __('Add-on for WP Delete Post Copies that also removes old posts: everything before a date, or older than a number of days, weeks, months or years.', 'etruel-del-post-copies'),
 
 			'installed' => false,
 		)
@@ -90,13 +90,13 @@ function wpedpc_licenses() {
 								$utm = '#utm_source=etruel-del-post-copies-config&utm_medium=banner&utm_campaign=extension-page-banners';
 								?>
 								<div class="postbox dpc-license-box">
-									<h2 id="wpedpc-title"><?php _e('WP Delete Post Copies Professional Addon', 'etruel-del-post-copies'); ?></h2>
+									<h2 id="wpedpc-title"><?php _e('WP Delete Post Copies PRO', 'etruel-del-post-copies'); ?></h2>
 									<img loading="lazy" class="aligncenter" style="width: 100%;" src="<?php echo esc_url( $extension->banner ); ?>" alt="Banner Delete Post Copies PRO">
 									<div class="inside" style="margin: 0;">
 										<div class="extension <?php echo esc_attr($id); ?>">
 											<h4 class="extension-title">
 												<a target="_blank" href="<?php echo esc_url($extension->url . $utm); ?>">
-												<?php echo esc_html($extension->title); ?> <?php if ($extension->installed) : ?>(Installed)<?php endif; ?>
+												<?php echo esc_html($extension->title); ?> <?php if ($extension->installed) : ?>(<?php esc_html_e( 'Installed', 'etruel-del-post-copies' ); ?>)<?php endif; ?>
 												</a>
 											</h4>
 
@@ -107,7 +107,7 @@ function wpedpc_licenses() {
 													<p class="description" style="margin-bottom: 0;"><?php _e('Enter the license key to receive updates.', 'etruel-del-post-copies'); ?></p>
 												<?php else : ?>
 													<a target="_blank" href="<?php echo esc_url($extension->url . $utm); ?>" class="button button-secondary">
-														<?php _e('See More', 'etruel-del-post-copies'); ?>
+														<?php _e('Learn more', 'etruel-del-post-copies'); ?>
 													</a>
 													<a target="_blank" href="<?php echo esc_url($extension->buynowURI . $utm); ?>" class="button button-primary">
 														<?php _e('Get this extension', 'etruel-del-post-copies'); ?>
@@ -122,7 +122,7 @@ function wpedpc_licenses() {
 													 */
 													settings_errors();
 													if (!has_action('wpedpc_licenses_forms')) {
-														echo '<div class="msg extension-message"><p>', esc_html__('This is where you would enter the license keys for one of our premium plugins, should you activate one.', 'etruel-del-post-copies'), '</p></div>';
+														echo '<div class="msg extension-message"><p>', esc_html__('The license key of an add-on goes here, once the add-on is active.', 'etruel-del-post-copies'), '</p></div>';
 													} else {
 														do_action('wpedpc_licenses_forms');
 													}

@@ -32,7 +32,8 @@
 .wpedpc-tabs { margin-top: 14px; }
 
 .wpedpc-chip { display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px; border-radius: 12px; border: 1px solid var(--wpedpc-soft); background: #f6f7f7; color: #3c434a; font-size: 12px; line-height: 18px; white-space: nowrap; }
-.wpedpc-chip::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.wp-list-table .wpedpc-chip { white-space: normal; }
+.wpedpc-chip::before { content: ""; flex: none; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
 .wpedpc-chip.is-scheduled { background: #f0f6fc; color: var(--wpedpc-blue-dark); border-color: #c5d9ed; }
 .wpedpc-chip.is-ok { background: var(--wpedpc-green-bg); color: #007017; border-color: #b8e6bf; }
 .wpedpc-chip.is-warn { background: var(--wpedpc-amber-bg); color: #8a6100; border-color: #f2d675; }
@@ -270,6 +271,7 @@
 .wpedpc-modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 20px; }
 
 /* ---------- History ---------- */
+.wpedpc-history-scroll { overflow-x: auto; }
 .wpedpc-history-table th, .wpedpc-history-table td { vertical-align: middle; }
 .wpedpc-history-table .wpedpc-run.is-odd > tr > td { background: #f6f7f7; }
 .wpedpc-history-table .wpedpc-run-detail > tr > td { background: #fbfbfc; border-top: 1px solid #f0f0f1; padding-top: 6px; padding-bottom: 6px; }

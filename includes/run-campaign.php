@@ -5,58 +5,6 @@ if (!defined('ABSPATH'))
 	exit;
 
 /**
- * Tells whether a URL fragment (an uploads-relative path) appears in the content
- * of any other live post.
- *
- * @param string $needle          Uploads-relative path, e.g. 2026/11/photo (no extension).
- * @param int    $exclude_post_id The copy being deleted.
- * @return bool
- */
-function wpedpc_upload_path_in_use( $needle, $exclude_post_id ) {
-	global $wpdb;
-	if ( '' === $needle ) {
-		return true; // Unknown: be safe and keep the file.
-	}
-	$found = $wpdb->get_var( $wpdb->prepare(
-		"SELECT ID FROM {$wpdb->posts}
-		WHERE post_content LIKE %s AND ID <> %d
-		AND post_type NOT IN ( 'revision', 'attachment' )
-		AND post_status NOT IN ( 'trash', 'auto-draft', 'inherit' )
-		LIMIT 1",
-		'%' . $wpdb->esc_like( $needle ) . '%',
-		$exclude_post_id
-	) );
-	return ! empty( $found );
-}
-
-/**
- * Tells whether an attachment is still used by another post: as its featured
- * image or referenced in its content (any size of the image).
- *
- * @param int $attachment_id   Attachment ID.
- * @param int $exclude_post_id The copy being deleted.
- * @return bool
- */
-function wpedpc_attachment_in_use( $attachment_id, $exclude_post_id ) {
-	global $wpdb;
-	$thumb_of = $wpdb->get_var( $wpdb->prepare(
-		"SELECT post_id FROM {$wpdb->postmeta} WHERE meta_key = '_thumbnail_id' AND meta_value = %s AND post_id <> %d LIMIT 1",
-		(string) $attachment_id,
-		$exclude_post_id
-	) );
-	if ( $thumb_of ) {
-		return true;
-	}
-	$file = get_post_meta( $attachment_id, '_wp_attached_file', true ); // e.g. 2026/11/photo.jpg
-	if ( empty( $file ) ) {
-		return false;
-	}
-	// Without extension, so sized variants (photo-300x200.jpg) also match.
-	$base = preg_replace( '/\.[^.\/]+$/', '', $file );
-	return wpedpc_upload_path_in_use( $base, $exclude_post_id );
-}
-
-/**
  * Deletes (or trashes) one post copy and, only when deleting permanently, its
  * media: attached files and images in content. Files are only removed when
  * they are inside the uploads folder and no other post uses them.
@@ -117,13 +65,22 @@ function wpedpc_delete_post_copy( $post_id, $campaign, $ok_id = '' ) {
 		return $result;
 	}
 
+	if ( ! $force && ! EMPTY_TRASH_DAYS ) {
+		// With the Trash turned off, WordPress would delete the post for good.
+		$result['skipped']    = true;
+		/* translators: %d: post ID. */
+		$result['messages'][] = sprintf( esc_html__( '-- Post %d skipped: the Trash is turned off on this site.', 'etruel-del-post-copies' ), $post_id );
+		return $result;
+	}
+
 	if ( $force ) {
+		$media = WPEDPC_Media_Usage::needed( $campaign ) ? WPEDPC_Media_Usage::for_post( $post_id, $campaign ) : null;
 		if ( ! empty( $campaign->deletemedia ) ) {
 			$attachments = get_children( array( 'post_parent' => $post_id, 'post_type' => 'attachment', 'fields' => 'ids' ) );
 			foreach ( (array) $attachments as $attachment_id ) {
 				$attachment_id = is_object( $attachment_id ) ? $attachment_id->ID : (int) $attachment_id;
 				$file_name     = wpedpc_attachment_name( $attachment_id );
-				if ( wpedpc_attachment_in_use( $attachment_id, $post_id ) ) {
+				if ( $media->attachment_in_use( $attachment_id, $post_id ) ) {
 					$result['files']['kept'][] = $file_name;
 					/* translators: %d: attachment ID. */
 					$result['messages'][] = sprintf( esc_html__( '-- Attachment %d kept: another post uses it.', 'etruel-del-post-copies' ), $attachment_id );
@@ -137,15 +94,15 @@ function wpedpc_delete_post_copy( $post_id, $campaign, $ok_id = '' ) {
 			}
 		}
 		if ( ! empty( $campaign->delimgcontent ) ) {
-			$result['messages'] = array_merge( $result['messages'], wpedpc_delete_content_images( $post, $result['files'] ) );
+			$result['messages'] = array_merge( $result['messages'], wpedpc_delete_content_images( $post, $media, $result['files'] ) );
 		}
 	} elseif ( ! empty( $campaign->deletemedia ) || ! empty( $campaign->delimgcontent ) ) {
 		$result['messages'][] = esc_html__( '-- Media kept: the post goes to the Trash, so its files are not touched.', 'etruel-del-post-copies' );
 	}
 
-	// wp_delete_post() removes the post meta itself when deleting permanently; in
-	// Trash mode the meta must stay (WordPress stores _wp_trash_meta_* there).
-	$result['deleted'] = (bool) wp_delete_post( $post_id, $force );
+	// wp_delete_post() only knows the Trash for posts and pages; wp_trash_post()
+	// takes any post type. The meta stays there (WordPress stores _wp_trash_meta_*).
+	$result['deleted'] = (bool) ( $force ? wp_delete_post( $post_id, true ) : wp_trash_post( $post_id ) );
 	return $result;
 }
 
@@ -161,59 +118,79 @@ function wpedpc_attachment_name( $attachment_id ) {
 }
 
 /**
- * Deletes the images found in the content of a post copy, only if they live in
- * the uploads folder and no other post references them.
+ * Images found in the content of a post, with their file inside the uploads folder.
  *
- * @param WP_Post    $post  The copy.
- * @param array|null $files Optional. Gets the names of the deleted ('deleted') and kept ('kept') files.
- * @return string[] HTML-escaped messages.
+ * @param WP_Post $post Post.
+ * @return array[] { src: string, path: string (inside uploads, '' if it is not there), file: string ('' if it does not exist) }
  */
-function wpedpc_delete_content_images( $post, &$files = null ) {
-	if ( ! is_array( $files ) ) {
-		$files = array( 'deleted' => array(), 'kept' => array() );
-	}
-	$messages = array();
-	$images   = array_values( array_unique( (array) apply_filters( 'wpedpc_parseImages', array(), $post->post_content ) ) );
+function wpedpc_content_images( $post ) {
+	$images = array_values( array_unique( (array) apply_filters( 'wpedpc_parseImages', array(), $post->post_content ) ) );
 	if ( empty( $images ) ) {
-		return $messages;
+		return array();
 	}
+	$list     = array();
 	$uploads  = wp_get_upload_dir();
 	$base_dir = realpath( $uploads['basedir'] );
 	$base_url = preg_replace( '#^https?:#i', '', untrailingslashit( $uploads['baseurl'] ) ) . '/';
 	$perma    = get_permalink( $post->ID );
-
 	foreach ( $images as $src ) {
-		$src = html_entity_decode( trim( $src ) );
-		$url = $perma ? apply_filters( 'wpedpc_getRelativeUrl', $perma, $src ) : $src;
-		$url = strtok( $url, '?#' );
-		$url_noscheme = preg_replace( '#^https?:#i', '', $url );
-		if ( ! $base_dir || 0 !== strpos( $url_noscheme, $base_url ) ) {
+		$src          = html_entity_decode( trim( $src ) );
+		$url          = $perma ? apply_filters( 'wpedpc_getRelativeUrl', $perma, $src ) : $src;
+		$url_noscheme = preg_replace( '#^https?:#i', '', (string) strtok( $url, '?#' ) );
+		$image        = array( 'src' => $src, 'path' => '', 'file' => '' );
+		if ( $base_dir && 0 === strpos( $url_noscheme, $base_url ) ) {
+			$image['path'] = rawurldecode( substr( $url_noscheme, strlen( $base_url ) ) );
+			$real          = realpath( $base_dir . DIRECTORY_SEPARATOR . $image['path'] );
+			// Hard barrier: the resolved file must be inside uploads (no ../ escapes).
+			if ( $real && is_file( $real ) && 0 === strpos( $real, $base_dir . DIRECTORY_SEPARATOR ) ) {
+				$image['file'] = $real;
+			}
+		}
+		$list[] = $image;
+	}
+	return $list;
+}
+
+/**
+ * Deletes the images found in the content of a post copy, only if they live in
+ * the uploads folder and no other post references them.
+ *
+ * @param WP_Post            $post  The copy.
+ * @param WPEDPC_Media_Usage $media Who uses each file.
+ * @param array|null         $files Optional. Gets the names of the deleted ('deleted') and kept ('kept') files.
+ * @return string[] HTML-escaped messages.
+ */
+function wpedpc_delete_content_images( $post, $media, &$files = null ) {
+	if ( ! is_array( $files ) ) {
+		$files = array( 'deleted' => array(), 'kept' => array() );
+	}
+	$messages = array();
+	foreach ( wpedpc_content_images( $post ) as $image ) {
+		$src = $image['src'];
+		if ( '' === $image['path'] ) {
 			/* translators: %s: image URL. */
 			$messages[] = sprintf( esc_html__( '-- Image %s kept: it is not in the uploads folder.', 'etruel-del-post-copies' ), esc_html( $src ) );
 			continue;
 		}
-		$relative = rawurldecode( substr( $url_noscheme, strlen( $base_url ) ) );
-		$real     = realpath( $base_dir . DIRECTORY_SEPARATOR . $relative );
-		// Hard barrier: the resolved file must be inside uploads (no ../ escapes).
-		if ( ! $real || ! is_file( $real ) || 0 !== strpos( $real, $base_dir . DIRECTORY_SEPARATOR ) ) {
+		if ( '' === $image['file'] ) {
 			/* translators: %s: image URL. */
 			$messages[] = sprintf( esc_html__( '-- Image %s kept: file not found in the uploads folder.', 'etruel-del-post-copies' ), esc_html( $src ) );
 			continue;
 		}
 
 		// Prefer the attachment (deletes all sizes and its database row).
-		$attachment_id = attachment_url_to_postid( $uploads['baseurl'] . '/' . $relative );
-		if ( ! $attachment_id ) {
-			$attachment_id = attachment_url_to_postid( $uploads['baseurl'] . '/' . preg_replace( '/-\d+x\d+(\.[^.\/]+)$/', '$1', $relative ) );
+		$attachment_id = $media->attachment_of( $image['path'] );
+		if ( $attachment_id && ! get_post( $attachment_id ) ) {
+			continue; // Deleted with another image of this clean-up.
+		}
+		$file_name = $attachment_id ? wpedpc_attachment_name( $attachment_id ) : wp_basename( $image['path'] );
+		if ( $attachment_id ? $media->attachment_in_use( $attachment_id, $post->ID ) : $media->path_in_use( $image['path'], $post->ID ) ) {
+			$files['kept'][] = $file_name;
+			/* translators: %s: image URL. */
+			$messages[] = sprintf( esc_html__( '-- Image %s kept: another post uses it.', 'etruel-del-post-copies' ), esc_html( $src ) );
+			continue;
 		}
 		if ( $attachment_id ) {
-			$file_name = wpedpc_attachment_name( $attachment_id );
-			if ( wpedpc_attachment_in_use( $attachment_id, $post->ID ) ) {
-				$files['kept'][] = $file_name;
-				/* translators: %s: image URL. */
-				$messages[] = sprintf( esc_html__( '-- Image %s kept: another post uses it.', 'etruel-del-post-copies' ), esc_html( $src ) );
-				continue;
-			}
 			if ( wp_delete_attachment( $attachment_id, true ) ) {
 				$files['deleted'][] = $file_name;
 				/* translators: 1: image URL, 2: attachment ID. */
@@ -221,17 +198,10 @@ function wpedpc_delete_content_images( $post, &$files = null ) {
 			}
 			continue;
 		}
-
-		// A file in uploads without attachment: delete it only if nobody else uses it.
-		if ( wpedpc_upload_path_in_use( $relative, $post->ID ) ) {
-			$files['kept'][] = wp_basename( $relative );
-			$messages[] = sprintf( esc_html__( '-- Image %s kept: another post uses it.', 'etruel-del-post-copies' ), esc_html( $src ) );
-			continue;
-		}
-		wp_delete_file( $real );
-		$files['deleted'][] = wp_basename( $relative );
+		wp_delete_file( $image['file'] );
+		$files['deleted'][] = $file_name;
 		/* translators: %s: file path inside the uploads folder. */
-		$messages[] = sprintf( esc_html__( '-- Image file %s deleted.', 'etruel-del-post-copies' ), esc_html( $relative ) );
+		$messages[] = sprintf( esc_html__( '-- Image file %s deleted.', 'etruel-del-post-copies' ), esc_html( $image['path'] ) );
 	}
 	return $messages;
 }
@@ -255,10 +225,10 @@ if (!class_exists('wpedpc_run_campaign')) :
 			}
 			$error = false;
 			if ($quickdo == 'WPdpc_logerase') {
-				if (delete_post_meta($post_id, 'logs')) {
-					$response['message'] = __('Logs of campaign deleted', 'etruel-del-post-copies');
+				if (WPEDPC_Cleaner::clear($post_id)) {
+					$response['message'] = __('History cleared.', 'etruel-del-post-copies');
 				} else {
-					$response['message'] = __('Something goes wrong.  The log was not deleted.', 'etruel-del-post-copies');
+					$response['message'] = __('The history could not be cleared.', 'etruel-del-post-copies');
 					$error = true;
 				}
 			} elseif ($quickdo == 'WPdpc_now') {
@@ -286,7 +256,7 @@ if (!class_exists('wpedpc_run_campaign')) :
 		function run($mode = 'auto', $post_id = 0, $response = array()) {
 			$post_id = absint( $post_id );
 			if ( ! $post_id || 'wpedpcampaign' !== get_post_type( $post_id ) ) {
-				return new WP_Error( 'wpedpc_invalid_campaign', __( 'The supplied ID is not a campaign.', 'etruel-del-post-copies' ) );
+				return new WP_Error( 'wpedpc_invalid_campaign', __( 'The supplied ID is not a rule.', 'etruel-del-post-copies' ) );
 			}
 			$wpedpc_campaign = new WPEDPC_Campaign($post_id);
 
@@ -300,7 +270,7 @@ if (!class_exists('wpedpc_run_campaign')) :
 			if ( in_array( $mode, array( 'now', 'auto' ), true ) ) {
 				$lock = 'wpedpc_lock_' . (int) $wpedpc_campaign->ID;
 				if ( get_transient( $lock ) ) {
-					return new WP_Error( 'wpedpc_locked', __( 'This campaign is already running.', 'etruel-del-post-copies' ) );
+					return new WP_Error( 'wpedpc_locked', __( 'This rule is running right now. Wait a moment and try again.', 'etruel-del-post-copies' ) );
 				}
 				set_transient( $lock, time(), 10 * MINUTE_IN_SECONDS );
 			}
@@ -311,6 +281,18 @@ if (!class_exists('wpedpc_run_campaign')) :
 					delete_transient( $lock );
 				}
 			}
+		}
+
+		/**
+		 * Settings of a rule, to know whether it changed between two turns of a run.
+		 *
+		 * @param int $campaign_id Rule ID.
+		 * @return string
+		 */
+		private static function settings_hash( $campaign_id ) {
+			$meta = array_diff_key( get_post_meta( $campaign_id ), array_flip( array( 'logs', 'schedule', 'active', '_edit_lock', '_edit_last' ) ) );
+			ksort( $meta );
+			return md5( serialize( $meta ) );
 		}
 
 		/**
@@ -327,11 +309,29 @@ if (!class_exists('wpedpc_run_campaign')) :
 			}
 
 			// Detection by SQL (B2, P2, F5, F6). The limit counts copies, and only
-			// applies to runs that delete; the preview shows everything.
-			$limit = in_array( $mode, array( 'now', 'auto' ), true ) ? (int) $wpedpc_campaign->wpedpc_limit : 0;
+			// the preview shows the first 1,000.
+			$limit = 1000;
+			if ( in_array( $mode, array( 'now', 'auto' ), true ) ) {
+				$limit = (int) $wpedpc_campaign->wpedpc_limit > 0 ? min( (int) $wpedpc_campaign->wpedpc_limit, 1000 ) : 100;
+			}
+			// A run that also deletes files may need several turns to read the whole site.
+			$media_job = 'wpedpc_media_' . (int) $wpedpc_campaign->ID;
+			$job       = 'auto' === $mode && WPEDPC_Media_Usage::needed( $wpedpc_campaign ) ? get_transient( $media_job ) : false;
+			$job       = is_array( $job ) && $job['settings'] === self::settings_hash( $wpedpc_campaign->ID ) ? $job : false;
 			// Rows of any rule type, without protected or repeated posts.
-			$found = WPEDPC_Finder::rows( $wpedpc_campaign, array( 'limit' => $limit ) );
+			$found = $job ? array( 'rows' => $job['rows'], 'type' => '' ) : WPEDPC_Finder::rows( $wpedpc_campaign, array( 'limit' => $limit ) );
 			$dupes = $found['rows'];
+			if ( ! empty( $found['error'] ) && in_array( $mode, array( 'now', 'auto' ), true ) ) {
+				// The search did not finish: it is noted and waits for its next turn.
+				update_post_meta( $wpedpc_campaign->ID, 'schedule', edel_post_copies::wpedpc_cron_next( $wpedpc_campaign->period ) );
+				WPEDPC_Cleaner::record_run( $wpedpc_campaign->ID, array(
+					'took'   => microtime( true ) - $time_start,
+					'mode'   => ( 'auto' === $mode ) ? '0' : '1',
+					'status' => 1,
+					'action' => empty( $wpedpc_campaign->movetotrash ) ? 'delete' : 'trash',
+				) );
+				return 'auto' === $mode ? array( 'success' => false ) : $response;
+			}
 			if ( 'unavailable' === $found['type'] ) {
 				// The add-on of this rule type is not active: nothing runs and nothing is logged.
 				if ( 'auto' === $mode ) {
@@ -350,17 +350,17 @@ if (!class_exists('wpedpc_run_campaign')) :
 				$uploads = wp_get_upload_dir();
 				$uploads_url = preg_replace( '#^https?:#i', '', untrailingslashit( $uploads['baseurl'] ) ) . '/';
 				$results .= '<div class="wrap">
-			<h2>' . esc_html__('Showing posts to delete', 'etruel-del-post-copies') . '</h2>';
+			<h2>' . esc_html__('Posts to delete', 'etruel-del-post-copies') . '</h2>';
 				$results .= '<table class="widefat"><thead>
 			  <tr>
 				<th></th>
 				<th scope="col">' . esc_html__('Post ID', 'etruel-del-post-copies') . '</th>
 				<th scope="col">' . esc_html__('Title', 'etruel-del-post-copies') . '</th>
 				<th scope="col">' . esc_html__('Category', 'etruel-del-post-copies') . '</th>
-				<th scope="col">' . esc_html__('Post Date', 'etruel-del-post-copies') . '</th>
+				<th scope="col">' . esc_html__('Post date', 'etruel-del-post-copies') . '</th>
 				<th></th>
-				<th scope="col">' . esc_html__('Correct Post ID', 'etruel-del-post-copies') . '</th>
-				<th scope="col">' . esc_html__('Correct Post Date', 'etruel-del-post-copies') . '</th>
+				<th scope="col">' . esc_html__('ID of the kept post', 'etruel-del-post-copies') . '</th>
+				<th scope="col">' . esc_html__('Date of the kept post', 'etruel-del-post-copies') . '</th>
 			  </tr>
 			</thead>
 			<tbody id="delbox">';
@@ -393,7 +393,7 @@ if (!class_exists('wpedpc_run_campaign')) :
 							$media = get_children(array('post_parent' => $postid, 'post_type' => 'attachment'));
 							if (!empty($media)) {
 								foreach ($media as $file) {
-									$cmedias .= '<b>' . esc_html__( 'Attached Media', 'etruel-del-post-copies' ) . '</b> ID: ' . (int) $file->ID . ', ' . esc_html( $file->guid ) . '<br>';
+									$cmedias .= '<b>' . esc_html__( 'Attached file', 'etruel-del-post-copies' ) . '</b> ID: ' . (int) $file->ID . ', ' . esc_html( $file->guid ) . '<br>';
 								}
 							}
 						}
@@ -402,7 +402,7 @@ if (!class_exists('wpedpc_run_campaign')) :
 							foreach ($images as $imagen_src) {
 								$imagen_src_real = $perma ? apply_filters('wpedpc_getRelativeUrl', $perma, $imagen_src) : $imagen_src;
 								$in_uploads = ( 0 === strpos( preg_replace( '#^https?:#i', '', $imagen_src_real ), $uploads_url ) );
-								$cmedias .= '<b>' . esc_html__( 'Img in content', 'etruel-del-post-copies' ) . '</b>: ' . esc_html( $imagen_src_real ) . ' ';
+								$cmedias .= '<b>' . esc_html__( 'Image in the text', 'etruel-del-post-copies' ) . '</b>: ' . esc_html( $imagen_src_real ) . ' ';
 								$cmedias .= $in_uploads ? esc_html__( '(in uploads: may be deleted if no other post uses it)', 'etruel-del-post-copies' ) : esc_html__( '(outside uploads: never deleted)', 'etruel-del-post-copies' );
 								$cmedias .= '<br>';
 							}
@@ -415,15 +415,15 @@ if (!class_exists('wpedpc_run_campaign')) :
 								$meta_key = trim($meta_key);
 								if ('' === $meta_key || '_' == $meta_key[0])
 									continue;
-								$claves .= '<b>' . esc_html__( 'Meta key', 'etruel-del-post-copies' ) . '</b>: ' . esc_html( $meta_key ) . '<br>';
+								$claves .= '<b>' . esc_html__( 'Custom field', 'etruel-del-post-copies' ) . '</b>: ' . esc_html( $meta_key ) . '<br>';
 							}
 						}
 						$ok_del_cell = $okpostid ? $this->wpedpc_get_delete_post_link($del_icon, '<div class="postdel" rel="' . $okpostid . '">', '</div>', $okpostid, true) : '';
 						$ok_id_cell = $okpostid ? '<a href="' . esc_url( $okperma ) . '" target="_blank" rel="noopener">' . $okpostid . '</a>' : '';
 						$results .= '<tr class="' . $postid . ' ' . $okpostid . '">
 						<td class="' . $postid . '_loading_td">' . $this->wpedpc_get_delete_post_link($del_icon, '<div class="postdel" rel="' . $postid . '">', '</div>', $postid, true) . '</td>
-						<td><a href="' . esc_url( $perma ) . '" target="_blank" rel="noopener" title="' . esc_attr__('Open post in new tab.', 'etruel-del-post-copies') . '">' . $postid . '</a></td>
-						<td><a title="' . esc_attr__('View Details.', 'etruel-del-post-copies') . '" class="clickdetail">' . esc_html( $title ) . '</a><br><span class="rowdetail" style="display: none;">' . $claves . $cmedias . '</span></td>
+						<td><a href="' . esc_url( $perma ) . '" target="_blank" rel="noopener" title="' . esc_attr__('Open the post in a new tab', 'etruel-del-post-copies') . '">' . $postid . '</a></td>
+						<td><a title="' . esc_attr__('View details', 'etruel-del-post-copies') . '" class="clickdetail">' . esc_html( $title ) . '</a><br><span class="rowdetail" style="display: none;">' . $claves . $cmedias . '</span></td>
 						<td>' . $cat_name . '</td>
 						<td>' . $postdate . '</td>
 						<td class="' . $okpostid . '_loading_td">' . $ok_del_cell . '</td>
@@ -470,10 +470,59 @@ if (!class_exists('wpedpc_run_campaign')) :
 				$dispcount = 0;
 				$statuserr = 0;
 				$items     = array();
-				foreach ( (array) $dupes as $dupe ) {
+				$max       = (int) ini_get( 'max_execution_time' );
+				/**
+				 * Seconds a run may spend removing posts. The rest waits for the next run.
+				 *
+				 * @param int $seconds Seconds.
+				 */
+				$seconds   = (int) apply_filters( 'wpedpc_run_time_limit', $max > 0 ? min( 60, max( 10, (int) ( $max * 0.6 ) ) ) : 60 );
+				$media     = null;
+				if ( $dupes && WPEDPC_Media_Usage::needed( $wpedpc_campaign ) ) {
+					$media = $job ? new WPEDPC_Media_Usage( $job['media'] ) : WPEDPC_Media_Usage::prepare( wp_list_pluck( $dupes, 'ID' ), $wpedpc_campaign );
+					$ready = $media->scan( 'auto' === $mode ? microtime( true ) + $seconds : 0 );
+					if ( 'auto' === $mode && ! $media->failed && ( ! $ready || microtime( true ) - $time_start > $seconds / 2 ) ) {
+						// The schedule stays due: the next turn of WP-Cron goes on from here.
+						$rows = array();
+						foreach ( $dupes as $dupe ) {
+							$rows[] = (object) array( 'ID' => (int) $dupe->ID, 'ok_id' => isset( $dupe->ok_id ) ? (int) $dupe->ok_id : 0 );
+						}
+						set_transient( $media_job, array( 'settings' => self::settings_hash( $wpedpc_campaign->ID ), 'rows' => $rows, 'media' => $media->export() ), DAY_IN_SECONDS );
+						return array( 'success' => true );
+					}
+					WPEDPC_Media_Usage::$current = $media;
+				}
+				if ( 'auto' === $mode ) {
+					delete_transient( $media_job );
+				}
+
+				// The next run and the history go first and are updated as it advances,
+				// so a run cut short keeps its record and waits for its next turn.
+				$wpedpc_campaign->schedule = edel_post_copies::wpedpc_cron_next( $wpedpc_campaign->period );
+				update_post_meta( $wpedpc_campaign->ID, 'schedule', $wpedpc_campaign->schedule );
+				$run_index = WPEDPC_Cleaner::record_run( $wpedpc_campaign->ID, array(
+					'mode'    => ( 'auto' === $mode ) ? '0' : '1',
+					'action'  => empty( $wpedpc_campaign->movetotrash ) ? 'delete' : 'trash',
+					'stopped' => ! empty( $dupes ),
+				) );
+				$cut   = false;
+				$until = microtime( true ) + $seconds;
+				foreach ( array_values( (array) $dupes ) as $n => $dupe ) {
 					$postid = isset( $dupe->ID ) ? absint( $dupe->ID ) : 0;
 					if ( ! $postid ) {
 						continue;
+					}
+					if ( $media ) {
+						if ( 0 === $n % 10 ) {
+							$media->refresh();
+						}
+						if ( $media->touched( $postid ) || ( ! empty( $dupe->ok_id ) && $media->touched( $dupe->ok_id ) ) ) {
+							continue; // Edited since the search: the next run looks at it again.
+						}
+					}
+					if ( microtime( true ) > $until ) {
+						$cut = true;
+						break;
 					}
 					// One safe path for files and post (S3, B7, B8, B12). ok_id may be empty (Pro rows).
 					$removal = WPEDPC_Cleaner::remove( $postid, $wpedpc_campaign, isset( $dupe->ok_id ) ? $dupe->ok_id : 0 );
@@ -482,7 +531,7 @@ if (!class_exists('wpedpc_run_campaign')) :
 					$mensaje = ( '' !== $mensaje ) ? $mensaje . '<br>' : '';
 					if ( 'error' === $removal['item']['result'] ) {
 						/* translators: 1: post ID, 2: post URL. */
-						$mensaje = sprintf( esc_html__( '!! Problem deleting post %1$s - %2$s !!', 'etruel-del-post-copies' ), (int) $postid, esc_url( get_permalink( $postid ) ) ) . '<br>' . $mensaje;
+						$mensaje = sprintf( esc_html__( 'Post %1$s (%2$s) could not be deleted.', 'etruel-del-post-copies' ), (int) $postid, esc_url( get_permalink( $postid ) ) ) . '<br>' . $mensaje;
 						$statuserr++;
 					} elseif ( $removal['deleted'] ) {
 						/* translators: 1: post title, 2: post ID. */
@@ -492,30 +541,34 @@ if (!class_exists('wpedpc_run_campaign')) :
 					if ( 'now' === $mode ) {
 						$message .= $mensaje;
 					}
+					if ( count( $items ) >= 10 ) {
+						WPEDPC_Cleaner::update_run( $wpedpc_campaign->ID, $run_index, array(
+							'took'    => microtime( true ) - $time_start,
+							'status'  => $statuserr,
+							'removed' => $dispcount,
+							'items'   => $items,
+						) );
+						$items = array();
+					}
 				}
 
-				// History of the run, with the list of posts (F4). Only logs and schedule
-				// are saved: __save() rewrote every field (B4, B1-bis).
-				WPEDPC_Cleaner::record_run( $wpedpc_campaign->ID, array(
-					'started' => time(),
+				WPEDPC_Cleaner::update_run( $wpedpc_campaign->ID, $run_index, array(
 					'took'    => microtime( true ) - $time_start,
-					'mode'    => ( 'auto' === $mode ) ? '0' : '1',
 					'status'  => $statuserr,
 					'removed' => $dispcount,
-					'action'  => empty( $wpedpc_campaign->movetotrash ) ? 'delete' : 'trash',
+					'stopped' => $cut,
 					'items'   => $items,
 				) );
-				$wpedpc_campaign->schedule = edel_post_copies::wpedpc_cron_next( $wpedpc_campaign->period );
-				update_post_meta( $wpedpc_campaign->ID, 'schedule', $wpedpc_campaign->schedule );
+				WPEDPC_Media_Usage::$current = null;
 			}
 			if ($mode == 'now') {
-				$message .= 'Total: ' . $dispcount . ' ' . __('deleted posts copies!', 'etruel-del-post-copies');
+				$message .= sprintf( _n( '%s copy removed.', '%s copies removed.', $dispcount, 'etruel-del-post-copies' ), number_format_i18n( $dispcount ) );
 			}
 			if ($mode == 'show') {
-				$message .= '<p>Total: <strong>' . $dispcount . '</strong> ' . __('Posts copies!', 'etruel-del-post-copies') . '<br/>' . __('Go to Campaign Results to see the list.', 'etruel-del-post-copies') . '</p>';
+				$message .= '<p>' . sprintf( _n( '%s copy would be removed.', '%s copies would be removed.', $dispcount, 'etruel-del-post-copies' ), number_format_i18n( $dispcount ) ) . '</p>';
 			}
 			if ($mode == 'counter') {
-				$message .= '<div class="updated fade"><p>Total: <strong>' . $dispcount . '</strong> ' . __('posts copies!', 'etruel-del-post-copies') . '</p></div>';
+				$message .= '<div class="updated fade"><p>' . sprintf( _n( '%s copy would be removed.', '%s copies would be removed.', $dispcount, 'etruel-del-post-copies' ), number_format_i18n( $dispcount ) ) . '</p></div>';
 			}
 
 			$response['message'] = $message;

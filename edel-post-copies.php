@@ -9,7 +9,7 @@
  * Requires at least: 6.2
  * Requires PHP: 7.4
  * Text Domain: etruel-del-post-copies
- * Domain Path: languages
+ * Domain Path: /languages
  *
  * @package WPEDPC
  * @category Core
@@ -53,8 +53,11 @@ if (!class_exists('edel_post_copies')) :
 			add_action('admin_menu', array($this, 'add_submenu_page'), 10);
 			add_action('wpedpc_func_event', array($this, 'wpedpc_cron_callback'));
 			add_filter('cron_schedules', array($this, 'wpedpc_cron_recurrence'));
+			// Here and not in the class file, which is only loaded when it is used.
+			add_action('before_delete_post', array('WPEDPC_Cleaner', 'on_delete'));
 			add_action('init', array($this, 'wpedpc_custom_cron'));
-			add_action('init', array($this, 'load_textdomain'));
+			// Before the post type labels, which are translated on init 1.
+			add_action('init', array($this, 'load_textdomain'), -1);
 			add_filter('wpedpc_env_checks', array($this, 'wpedpc_env_checks'));
 			do_action('wpedpc_setup_actions');
 			add_action('admin_head', array(__CLASS__, 'admin_icon_style'));
@@ -98,7 +101,10 @@ if (!class_exists('edel_post_copies')) :
 			require_once WPEDPC_PLUGIN_DIR . 'includes/settings/display-settings.php';
 			require_once WPEDPC_PLUGIN_DIR . 'includes/class-wpedpc-campaign.php';
 			require_once WPEDPC_PLUGIN_DIR . 'includes/class-wpedpc-schedule.php';
+			require_once WPEDPC_PLUGIN_DIR . 'includes/class-wpedpc-media-usage.php';
 			require_once WPEDPC_PLUGIN_DIR . 'includes/run-campaign.php';
+			require_once WPEDPC_PLUGIN_DIR . 'includes/update-gate.php';
+			require_once WPEDPC_PLUGIN_DIR . 'includes/paused-rules.php';
 			do_action('wpedpc_include_files');
 
 			if (is_admin()) {
@@ -194,15 +200,16 @@ if (!class_exists('edel_post_copies')) :
 		}
 
 		function wpedpc_cron_callback() {
+			// Nothing runs unattended until the data upgrade has finished.
+			if ((int) get_option('wpedpc_db_upgrade', 0) < WPEDPC_DB_UPGRADE) {
+				return;
+			}
 
-			$args	   = array('post_type' => 'wpedpcampaign', 'orderby' => 'ID', 'order' => 'ASC', 'numberposts' => -1);
-			$campaigns = get_posts($args);
-			foreach ($campaigns as $post) {
-				$campaign = new WPEDPC_Campaign($post->ID);
-				if ($campaign->active) {
-					if ($campaign->schedule <= time()) {
-						$response = apply_filters('wpedpc_run_campaign', $post->ID, 'WPdpc_auto');
-					}
+			// The stored time decides: a loaded campaign has its next run recalculated in the admin.
+			$ids = get_posts(array('post_type' => 'wpedpcampaign', 'orderby' => 'ID', 'order' => 'ASC', 'numberposts' => -1, 'fields' => 'ids', 'meta_key' => 'active'));
+			foreach ($ids as $id) {
+				if (get_post_meta($id, 'active', true) && (int) get_post_meta($id, 'schedule', true) <= time()) {
+					apply_filters('wpedpc_run_campaign', $id, 'WPdpc_auto');
 				}
 			}
 		}

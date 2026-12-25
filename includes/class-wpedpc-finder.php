@@ -172,6 +172,9 @@ class WPEDPC_Finder {
 		}
 		if ( 'duplicates' === $type ) {
 			$found = self::find( $campaign, $args );
+			if ( ! empty( $found['error'] ) ) {
+				return array( 'rows' => array(), 'found' => $found, 'type' => $type, 'error' => $found['error'] );
+			}
 			// PRO 3.1 adds this filter even when it is too old to load its code.
 			if ( ! function_exists( 'edpcoldestposts_makequery' ) ) {
 				remove_filter( 'wpedpc_after_query', 'edpcoldestposts_makequery', 11 );
@@ -330,52 +333,80 @@ class WPEDPC_Finder {
 			$params = array_merge( $params, $cats );
 		}
 
-		// Comparison key. Empty titles/contents never count as duplicates (B6).
+		// Comparison key: a 16-byte hash per post, so the server never sorts nor
+		// stores whole titles or contents. Empty ones never count as duplicates (B6).
 		$keys = array();
 		if ( $by_title ) {
-			// The column collation is case-insensitive: BINARY makes "exact" really exact.
-			$keys[] = $normalize ? "TRIM(REPLACE(REPLACE(p.post_title, '   ', ' '), '  ', ' '))" : 'BINARY p.post_title';
+			// Lower case, and any run of spaces, tabs or line breaks as one space.
+			$spaces = "REPLACE(REPLACE(REPLACE(p.post_title, CHAR(9 USING utf8), ' '), CHAR(10 USING utf8), ' '), CHAR(13 USING utf8), ' ')";
+			$single = "REPLACE(REPLACE(REPLACE({$spaces}, ' ', CONCAT(CHAR(1 USING utf8), CHAR(2 USING utf8))), CONCAT(CHAR(2 USING utf8), CHAR(1 USING utf8)), ''), CONCAT(CHAR(1 USING utf8), CHAR(2 USING utf8)), ' ')";
+			$keys[] = $normalize ? "MD5(LOWER(TRIM({$single})))" : 'MD5(p.post_title)';
 			$where .= " AND TRIM(p.post_title) <> ''";
 		}
 		if ( $by_content ) {
 			$keys[] = $normalize ? 'MD5(TRIM(p.post_content))' : 'MD5(p.post_content)';
 			$where .= " AND TRIM(p.post_content) <> ''";
 		}
-		$key = count( $keys ) > 1 ? 'CONCAT(' . $keys[0] . ", '|', " . $keys[1] . ')' : $keys[0];
+		$key = count( $keys ) > 1 ? 'UNHEX(MD5(CONCAT(' . implode( ', ', $keys ) . ')))' : 'UNHEX(' . $keys[0] . ')';
 
-		$sql = "SELECT p.ID, p.post_title, p.post_date, p.post_modified, p.comment_count, p.post_status, p.post_type, {$key} AS dupkey
+		// The posts table is read once, and only the groups that fit in the limit
+		// come back (every group has one copy at least). Oldest group first.
+		$limit = (int) $args['limit'];
+		$sql   = 'SELECT ' . self::time_hint() . " GROUP_CONCAT(p.ID ORDER BY p.post_date ASC, p.ID ASC SEPARATOR ',') AS ids, COUNT(*) AS n
 			FROM {$wpdb->posts} p
-			INNER JOIN (
-				SELECT {$key} AS dupkey FROM {$wpdb->posts} p
-				WHERE {$where}
-				GROUP BY dupkey HAVING COUNT(*) > 1
-			) d ON {$key} = d.dupkey
 			WHERE {$where}
-			ORDER BY p.post_date ASC, p.ID ASC";
-
+			GROUP BY {$key} HAVING COUNT(*) > 1
+			ORDER BY MIN(p.post_date) ASC, MIN(p.ID) ASC";
+		if ( $limit > 0 ) {
+			$sql     .= ' LIMIT %d';
+			$params[] = $limit;
+		}
+		$concat_max = (int) $wpdb->get_var( 'SELECT @@SESSION.group_concat_max_len' );
+		$wpdb->query( 'SET SESSION group_concat_max_len = 1000000' );
 		// phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared -- placeholders built above.
-		$rows = $wpdb->get_results( $wpdb->prepare( $sql, array_merge( $params, $params ) ) );
-		if ( empty( $rows ) ) {
+		$found = $wpdb->get_results( $wpdb->prepare( $sql, $params ) );
+		$error = $wpdb->last_error;
+		if ( $concat_max ) {
+			$wpdb->query( $wpdb->prepare( 'SET SESSION group_concat_max_len = %d', $concat_max ) );
+		}
+		if ( $error ) {
+			return array( 'error' => $error ) + $empty;
+		}
+
+		$groups = array();
+		foreach ( (array) $found as $row ) {
+			$ids = explode( ',', $row->ids );
+			if ( count( $ids ) < (int) $row->n ) {
+				array_pop( $ids ); // The list was cut: its last ID may be incomplete.
+			}
+			$groups[] = array_map( 'intval', $ids );
+		}
+		if ( ! $groups ) {
 			return $empty;
 		}
 
-		// Group in PHP (keeps the first-appearance order: the group of the oldest post first).
-		$groups = array();
-		$posts  = array();
-		foreach ( $rows as $row ) {
-			$id     = (int) $row->ID;
-			$gkey   = $normalize ? preg_replace( '/\s+/u', ' ', strtolower( trim( $row->dupkey ) ) ) : $row->dupkey;
-			$posts[ $id ] = array(
-				'ID'            => $id,
-				'post_title'    => $row->post_title,
-				'post_date'     => $row->post_date,
-				'post_modified' => $row->post_modified,
-				'comment_count' => (int) $row->comment_count,
-				'post_status'   => $row->post_status,
-				'post_type'     => $row->post_type,
-				'featured'      => false,
-			);
-			$groups[ $gkey ][] = $id;
+		// Data of those posts, by primary key and without the content.
+		$posts = array();
+		foreach ( array_chunk( array_merge( ...$groups ), 500 ) as $chunk ) {
+			// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
+			$rows = $wpdb->get_results( $wpdb->prepare( "SELECT ID, post_title, post_date, post_modified, comment_count, post_status, post_type FROM {$wpdb->posts} WHERE ID IN (" . implode( ',', array_fill( 0, count( $chunk ), '%d' ) ) . ')', $chunk ) );
+			foreach ( (array) $rows as $row ) {
+				$posts[ (int) $row->ID ] = array(
+					'ID'            => (int) $row->ID,
+					'post_title'    => $row->post_title,
+					'post_date'     => $row->post_date,
+					'post_modified' => $row->post_modified,
+					'comment_count' => (int) $row->comment_count,
+					'post_status'   => $row->post_status,
+					'post_type'     => $row->post_type,
+					'featured'      => false,
+				);
+			}
+		}
+		foreach ( $groups as $i => $ids ) {
+			$groups[ $i ] = array_values( array_filter( $ids, function ( $id ) use ( $posts ) {
+				return isset( $posts[ $id ] );
+			} ) );
 		}
 
 		// Featured images, in one query per 500 posts.
@@ -390,7 +421,6 @@ class WPEDPC_Finder {
 		$rule   = self::campaign_keep_rule( $campaign );
 		$result = array();
 		$copies = 0;
-		$limit  = (int) $args['limit'];
 		foreach ( $groups as $ids ) {
 			if ( count( $ids ) < 2 ) {
 				continue;
@@ -415,6 +445,22 @@ class WPEDPC_Finder {
 		}
 
 		return array( 'groups' => $result, 'posts' => $posts, 'copies' => $copies );
+	}
+
+	/**
+	 * Top time for the search query. MySQL reads the hint and MariaDB takes it as
+	 * a comment, so a search that is too long ends instead of holding the server.
+	 *
+	 * @return string
+	 */
+	private static function time_hint() {
+		/**
+		 * Seconds the search for duplicates may take in the database (0 = no limit).
+		 *
+		 * @param int $seconds Seconds.
+		 */
+		$seconds = absint( apply_filters( 'wpedpc_search_timeout', 120 ) );
+		return $seconds ? '/*+ MAX_EXECUTION_TIME(' . ( $seconds * 1000 ) . ') */' : '';
 	}
 
 	/**
@@ -502,6 +548,9 @@ class WPEDPC_Finder {
 	 */
 	public static function review( $campaign, $args = array() ) {
 		$result = self::rows( $campaign, $args );
+		if ( ! empty( $result['error'] ) ) {
+			return array( 'groups' => array(), 'flat' => array(), 'posts' => array(), 'copies' => 0, 'type' => $result['type'], 'error' => $result['error'] );
+		}
 		$found  = $result['found'];
 		$rows   = $result['rows'];
 

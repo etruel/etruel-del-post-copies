@@ -27,7 +27,10 @@ class WPEDPC_Review_Actions {
 	const TTL = HOUR_IN_SECONDS;
 
 	/** Groups sent to the browser (the token always holds all of them). */
-	const MAX_GROUPS = 5000;
+	const MAX_COPIES = 1000;
+
+	/** Seconds a batch may take before it answers with what it has done. */
+	const BATCH_TIME = 10;
 
 	/**
 	 * Hooks.
@@ -134,10 +137,11 @@ class WPEDPC_Review_Actions {
 			$obj                            = get_post_status_object( $data['post_status'] );
 			$stati[ $data['post_status'] ] = $obj ? $obj->label : $data['post_status'];
 		}
-		$time = $data['post_date'] ? strtotime( $data['post_date'] ) : 0;
+		$time  = $data['post_date'] ? strtotime( $data['post_date'] ) : 0;
+		$title = html_entity_decode( wp_strip_all_tags( $data['post_title'] ), ENT_QUOTES, 'UTF-8' );
 		return array(
 			'id'       => (int) $data['ID'],
-			'title'    => html_entity_decode( wp_strip_all_tags( $data['post_title'] ), ENT_QUOTES, 'UTF-8' ),
+			'title'    => '' !== trim( $title ) ? $title : __( '(no title)' ), // phpcs:ignore WordPress.WP.I18n.MissingArgDomain -- WordPress' own text.
 			'date'     => $time ? wp_date( get_option( 'date_format' ) . ', H:i', $time, new DateTimeZone( 'UTC' ) ) : '',
 			'time'     => $time,
 			'modified' => $data['post_modified'] ? strtotime( $data['post_modified'] ) : 0,
@@ -159,7 +163,10 @@ class WPEDPC_Review_Actions {
 		self::verify();
 		$campaign = self::campaign();
 		$start    = microtime( true );
-		$review   = WPEDPC_Finder::review( $campaign );
+		$review   = WPEDPC_Finder::review( $campaign, array( 'limit' => self::MAX_COPIES ) );
+		if ( ! empty( $review['error'] ) ) {
+			wp_send_json_error( array( 'message' => __( 'The database could not finish the search. Try again with fewer post types or categories, or comparing only the title.', 'etruel-del-post-copies' ) ), 500 );
+		}
 
 		$all_ids = array_keys( $review['posts'] );
 		_prime_post_caches( $all_ids, false, false );
@@ -170,9 +177,6 @@ class WPEDPC_Review_Actions {
 		$total_files = 0;
 		foreach ( $review['groups'] as $group ) {
 			$token_plan[] = array_map( 'intval', $group['ids'] );
-			if ( count( $groups ) >= self::MAX_GROUPS ) {
-				continue;
-			}
 			$posts = array();
 			foreach ( $group['ids'] as $id ) {
 				$posts[] = self::post_payload( $review['posts'][ $id ], $files );
@@ -182,9 +186,8 @@ class WPEDPC_Review_Actions {
 			}
 			$groups[] = array( 'keep' => (int) $group['ok_id'], 'posts' => $posts );
 		}
-		// Posts without a kept copy (rules of other types): only the first
-		// MAX_GROUPS are listed and can be cleaned up in this run.
-		$flat_ids = array_slice( $review['flat'], 0, self::MAX_GROUPS );
+		// Posts without a kept copy (rules of other types).
+		$flat_ids = $review['flat'];
 		$flat     = array();
 		foreach ( $flat_ids as $id ) {
 			$flat[] = self::post_payload( $review['posts'][ $id ], $files );
@@ -192,7 +195,7 @@ class WPEDPC_Review_Actions {
 				$total_files += $files[ $id ];
 			}
 		}
-		$copies = (int) $review['copies'] - ( count( $review['flat'] ) - count( $flat_ids ) );
+		$copies = (int) $review['copies'];
 
 		$token = wp_generate_password( 20, false, false );
 		set_transient( 'wpedpc_scan_' . $token, array(
@@ -217,7 +220,7 @@ class WPEDPC_Review_Actions {
 			'token'     => $token,
 			'groups'    => $groups,
 			'flat'      => $flat,
-			'truncated' => count( $review['groups'] ) > self::MAX_GROUPS || count( $review['flat'] ) > self::MAX_GROUPS,
+			'truncated' => $copies >= self::MAX_COPIES,
 			'type'      => $review['type'],
 			/**
 			 * One line that explains what a rule of an add-on type selected
@@ -348,9 +351,43 @@ class WPEDPC_Review_Actions {
 		set_transient( $lock, time(), 5 * MINUTE_IN_SECONDS );
 		$campaign = new WPEDPC_Campaign( (int) $job['campaign'] );
 		$items    = array();
+		$until    = microtime( true ) + self::BATCH_TIME;
 		try {
+			if ( WPEDPC_Media_Usage::needed( $campaign ) ) {
+				// Which files are used elsewhere is read once, in as many requests as it needs.
+				$stored = get_transient( 'wpedpc_media_' . $token );
+				$media  = is_array( $stored ) ? new WPEDPC_Media_Usage( $stored ) : WPEDPC_Media_Usage::prepare( wp_list_pluck( array_slice( $job['queue'], $job['pos'] ), 0 ), $campaign );
+				$ready  = $media->scan( $until );
+				if ( $ready ) {
+					$media->refresh();
+				}
+				if ( $media->failed ) {
+					delete_transient( $lock ); // The answer ends the request: "finally" would not run.
+					wp_send_json_error( array( 'message' => __( 'The database could not check which files are used by other posts. Try again in a moment.', 'etruel-del-post-copies' ) ), 500 );
+				}
+				set_transient( 'wpedpc_media_' . $token, $media->export(), self::TTL );
+				if ( ! $ready ) {
+					delete_transient( $lock );
+					set_transient( 'wpedpc_job_' . $token, $job, self::TTL );
+					wp_send_json_success( array(
+						'done'     => $job['pos'],
+						'total'    => count( $job['queue'] ),
+						'removed'  => $job['removed'],
+						'errors'   => $job['errors'],
+						'items'    => array(),
+						'finished' => false,
+						'checking' => true,
+						'run'      => $job['run'],
+					) );
+				}
+				WPEDPC_Media_Usage::$current = $media;
+			}
 			$end = min( count( $job['queue'] ), $job['pos'] + self::BATCH );
 			for ( $i = $job['pos']; $i < $end; $i++ ) {
+				if ( $items && microtime( true ) > $until ) {
+					$end = $i;
+					break;
+				}
 				list( $id, $kept ) = $job['queue'][ $i ];
 				$removal           = WPEDPC_Cleaner::remove( $id, $campaign, $kept );
 				$items[]           = $removal['item'];
@@ -375,6 +412,7 @@ class WPEDPC_Review_Actions {
 		if ( $finished ) {
 			delete_transient( 'wpedpc_job_' . $token );
 			delete_transient( 'wpedpc_scan_' . $token );
+			delete_transient( 'wpedpc_media_' . $token );
 		} else {
 			set_transient( 'wpedpc_job_' . $token, $job, self::TTL );
 		}
@@ -400,6 +438,7 @@ class WPEDPC_Review_Actions {
 		if ( is_array( $job ) && (int) $job['user'] === get_current_user_id() ) {
 			WPEDPC_Cleaner::update_run( $job['campaign'], $job['run'], array( 'stopped' => true ) );
 			delete_transient( 'wpedpc_job_' . $token );
+			delete_transient( 'wpedpc_media_' . $token );
 		}
 		wp_send_json_success( array( 'stopped' => true ) );
 	}
@@ -416,67 +455,83 @@ class WPEDPC_Review_Actions {
 		}
 		wp_send_json_success( array(
 			/* translators: %s: post title. */
-			'message' => sprintf( __( '“%s” restored.', 'etruel-del-post-copies' ), get_the_title( $post_id ) ),
+			'message' => sprintf( __( '“%s” restored.', 'etruel-del-post-copies' ), WPEDPC_Cleaner::plain_title( $post_id ) ),
 			'status'  => get_post_status( $post_id ),
 		) );
 	}
 
 	/**
-	 * Runs ready for the History views.
+	 * Posts of a run, ready for the History views.
 	 *
-	 * @param int $campaign_id 0 for every rule.
+	 * @param array $run Run, from WPEDPC_Cleaner::all_runs().
 	 * @return array[]
 	 */
-	public static function history_payload( $campaign_id = 0 ) {
+	private static function items_payload( $run ) {
+		$items = WPEDPC_Cleaner::items( $run['campaign_id'], $run );
+		_prime_post_caches( array_map( 'absint', wp_list_pluck( $items, 'id' ) ), false, false );
 		$out = array();
-		foreach ( WPEDPC_Cleaner::all_runs( $campaign_id ) as $run ) {
-			$items = array();
-			$files = 0;
-			foreach ( isset( $run['items'] ) ? (array) $run['items'] : array() as $item ) {
-				$items[] = array(
-					'id'            => (int) $item['id'],
-					'title'         => (string) $item['title'],
-					'kept'          => (int) $item['kept'],
-					'state'         => WPEDPC_Cleaner::item_state( $item ),
-					'files_deleted' => isset( $item['files_deleted'] ) ? (int) $item['files_deleted'] : 0,
-					'files_kept'    => isset( $item['files_kept'] ) ? (int) $item['files_kept'] : 0,
-					'names_deleted' => isset( $item['names_deleted'] ) ? array_map( 'strval', (array) $item['names_deleted'] ) : array(),
-					'names_kept'    => isset( $item['names_kept'] ) ? array_map( 'strval', (array) $item['names_kept'] ) : array(),
-				);
-				$files += isset( $item['files_deleted'] ) ? (int) $item['files_deleted'] : 0;
-			}
-			$errors  = isset( $run['status'] ) ? (int) $run['status'] : 0;
-			$stopped = ! empty( $run['stopped'] );
-			$out[]   = array(
-				'campaign_id' => $run['campaign_id'],
-				'campaign'    => $run['campaign'],
-				'index'       => $run['index'],
-				'when'        => wp_date( get_option( 'date_format' ) . ', H:i', (int) $run['started'] ),
-				'started'     => (int) $run['started'],
-				'trigger'     => ( isset( $run['mode'] ) && '0' === (string) $run['mode'] ) ? __( 'Scheduled', 'etruel-del-post-copies' ) : __( 'Manual', 'etruel-del-post-copies' ),
-				'result'      => $errors ? 'error' : ( $stopped ? 'stopped' : ( empty( $run['removed'] ) ? 'empty' : 'ok' ) ),
-				'errors'      => $errors,
-				'removed'     => isset( $run['removed'] ) ? (int) $run['removed'] : 0,
-				'action'      => isset( $run['action'] ) ? $run['action'] : '',
-				'took'        => isset( $run['took'] ) ? round( (float) $run['took'], 1 ) : 0,
-				'files'       => $files,
-				'items'       => $items,
-				'has_items'   => isset( $run['items'] ),
+		foreach ( $items as $item ) {
+			$out[] = array(
+				'id'            => (int) $item['id'],
+				'title'         => (string) $item['title'],
+				'kept'          => (int) $item['kept'],
+				'state'         => WPEDPC_Cleaner::item_state( $item ),
+				'files_deleted' => isset( $item['files_deleted'] ) ? (int) $item['files_deleted'] : 0,
+				'files_kept'    => isset( $item['files_kept'] ) ? (int) $item['files_kept'] : 0,
+				'names_deleted' => isset( $item['names_deleted'] ) ? array_map( 'strval', (array) $item['names_deleted'] ) : array(),
+				'names_kept'    => isset( $item['names_kept'] ) ? array_map( 'strval', (array) $item['names_kept'] ) : array(),
 			);
 		}
 		return $out;
 	}
 
 	/**
-	 * AJAX: history of one rule (campaign_ID) or of all of them (0).
+	 * Totals of a run, ready for the History views.
+	 *
+	 * @param array $run Run, from WPEDPC_Cleaner::all_runs().
+	 * @return array
+	 */
+	private static function run_payload( $run ) {
+		$errors = isset( $run['status'] ) ? (int) $run['status'] : 0;
+		return array(
+			'campaign_id' => $run['campaign_id'],
+			'campaign'    => $run['campaign'],
+			'index'       => $run['index'],
+			'when'        => wp_date( get_option( 'date_format' ) . ', H:i', (int) $run['started'] ),
+			'started'     => (int) $run['started'],
+			'trigger'     => ( isset( $run['mode'] ) && '0' === (string) $run['mode'] ) ? __( 'Scheduled', 'etruel-del-post-copies' ) : __( 'Manual', 'etruel-del-post-copies' ),
+			'result'      => $errors ? 'error' : ( ! empty( $run['stopped'] ) ? 'stopped' : ( empty( $run['removed'] ) ? 'empty' : 'ok' ) ),
+			'errors'      => $errors,
+			'removed'     => isset( $run['removed'] ) ? (int) $run['removed'] : 0,
+			'action'      => isset( $run['action'] ) ? $run['action'] : '',
+			'took'        => isset( $run['took'] ) ? round( (float) $run['took'], 1 ) : 0,
+			'files'       => isset( $run['files'] ) ? (int) $run['files'] : 0,
+			'listed'      => isset( $run['listed'] ) ? (int) $run['listed'] : 0,
+			'has_items'   => isset( $run['listed'] ),
+		);
+	}
+
+	/**
+	 * AJAX: history of one rule (campaign_ID) or of all of them (0). With "run",
+	 * the posts of that run.
 	 */
 	public static function history() {
 		self::verify();
 		$campaign_id = isset( $_REQUEST['campaign_ID'] ) ? absint( $_REQUEST['campaign_ID'] ) : 0; // phpcs:ignore WordPress.Security.NonceVerification
-		if ( $campaign_id && 'wpedpcampaign' !== get_post_type( $campaign_id ) ) {
+		$run_index   = isset( $_REQUEST['run'] ) ? absint( $_REQUEST['run'] ) : 0; // phpcs:ignore WordPress.Security.NonceVerification
+		if ( ( $campaign_id || $run_index ) && 'wpedpcampaign' !== get_post_type( $campaign_id ) ) {
 			wp_send_json_error( array( 'message' => __( 'This rule does not exist.', 'etruel-del-post-copies' ) ), 400 );
 		}
-		wp_send_json_success( array( 'runs' => self::history_payload( $campaign_id ) ) );
+		$runs = WPEDPC_Cleaner::all_runs( $campaign_id );
+		if ( $run_index ) {
+			foreach ( $runs as $run ) {
+				if ( $run['index'] === $run_index ) {
+					wp_send_json_success( array( 'items' => self::items_payload( $run ) ) );
+				}
+			}
+			wp_send_json_success( array( 'items' => array() ) );
+		}
+		wp_send_json_success( array( 'runs' => array_map( array( __CLASS__, 'run_payload' ), $runs ) ) );
 	}
 
 	/**
@@ -511,11 +566,13 @@ class WPEDPC_Review_Actions {
 		$out = fopen( 'php://output', 'w' );
 		fwrite( $out, "\xEF\xBB\xBF" ); // phpcs:ignore WordPress.WP.AlternativeFunctions -- UTF-8 BOM: Excel shows accents right.
 		fputcsv( $out, array( 'date', 'rule', 'trigger', 'post_id', 'title', 'kept_post_id', 'result', 'current_state', 'files_deleted', 'files_kept_in_use', 'deleted_file_names', 'kept_file_names' ) );
-		foreach ( self::history_payload( $campaign_id ) as $run ) {
+		foreach ( WPEDPC_Cleaner::all_runs( $campaign_id ) as $run ) {
 			if ( null !== $run_index && $run['index'] !== $run_index ) {
 				continue;
 			}
-			foreach ( $run['items'] as $item ) {
+			$items = self::items_payload( $run );
+			$run   = self::run_payload( $run );
+			foreach ( $items as $item ) {
 				$row = array(
 					$run['when'], $run['campaign'], $run['trigger'], $item['id'], $item['title'], $item['kept'],
 					'trash' === $item['state'] || 'restored' === $item['state'] || 'emptied' === $item['state'] ? 'trash' : $item['state'],

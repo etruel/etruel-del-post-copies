@@ -120,23 +120,61 @@ if ( ! class_exists( 'meta_boxes_campaign' ) ) :
 				'maxTimes'     => WPEDPC_Schedule::MAX_TIMES,
 				'ruleTypes'    => WPEDPC_Finder::rule_types(),
 				'i18n'         => self::strings(),
+				'plurals'      => implode( ',', self::plural_map()['index'] ),
 			) );
 		}
 
 		/**
-		 * Singular and plural form of a text, for the JS (it picks one by count).
-		 * Forms for 1 and for 2: right for English and Spanish; other plural rules
-		 * get the "2" form for any count above 1.
+		 * Which plural form each number uses in the language of the plugin.
 		 *
-		 * @param array $noop Result of _n_noop().
-		 * @return string[] Singular, plural.
+		 * @return array 'index': form for the numbers 0 to 199 (above that it repeats every 100).
+		 *               'sample': a number that uses each form.
 		 */
-		private static function plural( $noop ) {
-			return array( translate_nooped_plural( $noop, 1, 'etruel-del-post-copies' ), translate_nooped_plural( $noop, 2, 'etruel-del-post-copies' ) );
+		private static function plural_map() {
+			static $map = array();
+			$locale = determine_locale();
+			if ( isset( $map[ $locale ] ) ) {
+				return $map[ $locale ];
+			}
+			$headers = get_translations_for_domain( 'etruel-del-post-copies' )->headers;
+			$rule    = null;
+			if ( ! empty( $headers['Plural-Forms'] ) && preg_match( '/^\s*nplurals\s*=\s*(\d+)\s*;\s*plural\s*=\s*(.+)$/', $headers['Plural-Forms'], $m ) ) {
+				try {
+					$rule = new Plural_Forms( '(' . rtrim( trim( $m[2] ), ';' ) . ')' );
+				} catch ( Exception $e ) {
+					$rule = null;
+				}
+			}
+			$index  = array();
+			$sample = array();
+			for ( $n = 0; $n < 200; $n++ ) {
+				$form        = $rule ? (int) $rule->get( $n ) : (int) ( 1 !== $n );
+				$index[ $n ] = $form;
+				if ( ! isset( $sample[ $form ] ) || 1 === $n ) {
+					$sample[ $form ] = $n;
+				}
+			}
+			ksort( $sample );
+			$map[ $locale ] = array( 'index' => $index, 'sample' => $sample );
+			return $map[ $locale ];
 		}
 
 		/**
-		 * Texts used by wpedpc-admin.js. Arrays are [singular, plural].
+		 * All the plural forms of a text, for the JS (it picks one by count).
+		 *
+		 * @param array $noop Result of _n_noop().
+		 * @return string[] One text per form.
+		 */
+		private static function plural( $noop ) {
+			$forms = array();
+			foreach ( self::plural_map()['sample'] as $form => $n ) {
+				$forms[ $form ] = translate_nooped_plural( $noop, $n, 'etruel-del-post-copies' );
+			}
+			return $forms;
+		}
+
+		/**
+		 * Texts used by wpedpc-admin.js. Arrays hold the plural forms.
 		 *
 		 * @return array
 		 */
@@ -194,8 +232,8 @@ if ( ! class_exists( 'meta_boxes_campaign' ) ) :
 				'noDupesPosts'    => __( 'No posts match this rule.', 'etruel-del-post-copies' ),
 				'noDupesHelpPosts' => __( 'Try another date, or include more post types, statuses or categories.', 'etruel-del-post-copies' ),
 				'byDate'          => __( 'Posts selected by date (PRO)', 'etruel-del-post-copies' ),
-				'byDateHelp'      => __( 'These posts come from “Delete by date”: there is no kept copy.', 'etruel-del-post-copies' ),
-				'truncated'       => __( 'Only the first 5,000 groups are listed. The clean-up still covers all of them.', 'etruel-del-post-copies' ),
+				'byDateHelp'      => __( 'These posts were chosen by their date: there is no kept copy.', 'etruel-del-post-copies' ),
+				'truncated'       => __( 'These are the first 1,000 posts to remove. Clean them up and scan again to continue with the rest.', 'etruel-del-post-copies' ),
 				'page'            => __( 'Page', 'etruel-del-post-copies' ),
 				'of'              => __( 'of', 'etruel-del-post-copies' ),
 				'prev'            => __( 'Previous page', 'etruel-del-post-copies' ),
@@ -204,6 +242,7 @@ if ( ! class_exists( 'meta_boxes_campaign' ) ) :
 				'progress'        => __( '%1$s of %2$s', 'etruel-del-post-copies' ),
 				'movingToTrash'   => __( 'Moving copies to the Trash…', 'etruel-del-post-copies' ),
 				'deleting'        => __( 'Deleting copies permanently…', 'etruel-del-post-copies' ),
+				'checkingFiles'   => __( 'Checking which files other posts use…', 'etruel-del-post-copies' ),
 				'stop'            => __( 'Stop', 'etruel-del-post-copies' ),
 				'stopping'        => __( 'Stopping after this batch…', 'etruel-del-post-copies' ),
 				/* translators: %s: number of copies. */

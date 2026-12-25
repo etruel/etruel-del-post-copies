@@ -256,8 +256,8 @@ if ( ! class_exists( 'post_type_campaign' ) ) :
 		 * @return array|null
 		 */
 		public static function last_run( $post_id ) {
-			$logs = get_post_meta( $post_id, 'logs', true );
-			return ( is_array( $logs ) && $logs ) ? end( $logs ) : null;
+			$runs = WPEDPC_Cleaner::runs( $post_id );
+			return $runs ? end( $runs ) : null;
 		}
 
 		/**
@@ -374,7 +374,7 @@ if ( ! class_exists( 'post_type_campaign' ) ) :
 					// the rule's own settings; without JS, it opens the Review step.
 					$rule = array(
 						'id'     => (int) $post_id,
-						'name'   => get_the_title( $post_id ),
+						'name'   => WPEDPC_Cleaner::plain_title( $post_id ),
 						'trash'  => empty( $c->movetotrash ) ? 0 : 1,
 						'media'  => empty( $c->deletemedia ) ? 0 : 1,
 						'images' => empty( $c->delimgcontent ) ? 0 : 1,
@@ -479,7 +479,7 @@ if ( ! class_exists( 'post_type_campaign' ) ) :
 		public static function empty_state() {
 			?>
 			<div class="wpedpc-empty-intro">
-				<h2><?php esc_html_e( 'No cleanup rules yet', 'etruel-del-post-copies' ); ?></h2>
+				<h2><?php esc_html_e( 'No clean-up rules yet', 'etruel-del-post-copies' ); ?></h2>
 				<p><?php esc_html_e( 'Find posts with the same title or content and decide which copy to keep. Nothing is removed until you review the results.', 'etruel-del-post-copies' ); ?></p>
 			</div>
 			<div class="wpedpc-start">
@@ -616,7 +616,7 @@ if ( ! class_exists( 'post_type_campaign' ) ) :
 		 */
 		public static function wpedpc_reset_campaign() {
 			$id = self::wpedpc_validate_quick_action( 'wpedpc_reset_campaign' );
-			delete_post_meta( $id, 'logs' );
+			WPEDPC_Cleaner::clear( $id );
 			wpedpc_add_admin_notice( array( 'text' => esc_html__( 'History cleared for', 'etruel-del-post-copies' ) . ' <b>' . esc_html( get_the_title( $id ) ) . '</b>', 'below-h2' => false ) );
 			wp_safe_redirect( admin_url( 'edit.php?post_type=wpedpcampaign' ) );
 			exit;
@@ -664,7 +664,7 @@ if ( ! class_exists( 'post_type_campaign' ) ) :
 				// "Scan" and "History" are also buttons in the Actions column.
 				$new['edit']           = '<a href="' . esc_url( $edit ) . '">' . esc_html__( 'Edit', 'etruel-del-post-copies' ) . '</a>';
 				$new['wpedpc_history'] = '<a href="' . esc_url( $edit . '#history' ) . '">' . esc_html__( 'History', 'etruel-del-post-copies' ) . '</a>';
-				$new['reset']          = '<a href="' . self::wpedpc_action_link( $post->ID, 'display', 'reset' ) . '">' . esc_html__( 'Clear history', 'etruel-del-post-copies' ) . '</a>';
+				$new['reset']          = '<a href="' . self::wpedpc_action_link( $post->ID, 'display', 'reset' ) . '" onclick="return confirm(\'' . esc_attr( esc_js( __( 'Clear the history of this rule? This cannot be undone. The copies in the Trash stay there.', 'etruel-del-post-copies' ) ) ) . '\');">' . esc_html__( 'Clear history', 'etruel-del-post-copies' ) . '</a>';
 			}
 			foreach ( array( 'trash', 'untrash', 'delete' ) as $keep ) {
 				if ( isset( $actions[ $keep ] ) ) {
