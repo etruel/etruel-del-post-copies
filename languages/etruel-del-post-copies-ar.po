@@ -1,0 +1,2766 @@
+# Copyright (C) 2026 etruel Developments
+# This file is distributed under the same license as the WP Delete Post Copies plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Delete Post Copies 7.0.0\n"
+"Report-Msgid-Bugs-To: https://etruel.com/my-account/support/\n"
+"POT-Creation-Date: 2026-12-25 23:35+0000\n"
+"PO-Revision-Date: 2026-12-25 23:35+0000\n"
+"Last-Translator: Etruel Developments <translations@etruel.com>\n"
+"Language-Team: Etruel Developments <translations@etruel.com>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_x:1,2c;_ex:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c\n"
+"X-Poedit-Basepath: ..\n"
+"X-Textdomain-Support: yes\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: lang\n"
+"X-Poedit-SearchPathExcluded-1: tools\n"
+"X-Domain: etruel-del-post-copies\n"
+
+#: edel-post-copies.php:168 edel-post-copies.php:169 edel-post-copies.php:245 includes/meta-boxes-campaign.php:741 includes/post-types.php:394 includes/post-types.php:666
+msgid "History"
+msgstr "السجل"
+
+#: edel-post-copies.php:177 edel-post-copies.php:178 includes/meta-boxes-campaign.php:1080 includes/settings/display-settings.php:22 includes/settings/display-settings.php:40
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: edel-post-copies.php:188
+msgid "Every Five Minutes"
+msgstr "كل خمس دقائق"
+
+#: edel-post-copies.php:246
+msgid "Download CSV"
+msgstr "تنزيل CSV"
+
+#: edel-post-copies.php:248
+msgid "Every run of every rule. Copies still in the Trash can be restored from here."
+msgstr "كل عمليات التشغيل لكل القواعد. يمكن من هنا استعادة النسخ التي ما زالت في سلة المهملات."
+
+#: edel-post-copies.php:250
+msgid "Filter by rule"
+msgstr "تصفية حسب القاعدة"
+
+#: edel-post-copies.php:252
+msgid "All rules"
+msgstr "كل القواعد"
+
+#: edel-post-copies.php:257
+msgid "Filter by result"
+msgstr "تصفية حسب النتيجة"
+
+#: edel-post-copies.php:259
+msgid "All results"
+msgstr "كل النتائج"
+
+#: edel-post-copies.php:260 includes/meta-boxes-campaign.php:344 includes/post-types.php:354
+msgid "Completed"
+msgstr "اكتمل"
+
+#: edel-post-copies.php:261 includes/meta-boxes-campaign.php:345
+msgid "Nothing to clean up"
+msgstr "لا يوجد ما يجب تنظيفه"
+
+#: edel-post-copies.php:262 includes/meta-boxes-campaign.php:346 includes/post-types.php:352
+msgid "Stopped"
+msgstr "توقّف"
+
+#: edel-post-copies.php:263
+msgid "With errors"
+msgstr "مع أخطاء"
+
+#: edel-post-copies.php:278
+msgid "- WordPress 6.2 or higher needed!"
+msgstr "- يتطلب ووردبريس 6.2 أو أحدث!"
+
+#: edel-post-copies.php:282
+msgid "- PHP 7.4 or higher needed!"
+msgstr "- يتطلب PHP 7.4 أو أحدث!"
+
+#: edel-post-copies.php:68 edel-post-copies.php:73
+msgid "Cheatin&#8217; huh?"
+msgstr "هل تحاول الغش؟"
+
+#: includes/admin-footer.php:28
+msgid "Thank you for using <a href=\"%1$s\" target=\"_blank\">WP Delete Post Copies</a>! Please <a href=\"%2$s\" target=\"_blank\">rate us</a> on <a href=\"%2$s\" target=\"_blank\">WordPress.org</a>"
+msgstr "شكرًا لاستخدامك <a href=\"%1$s\" target=\"_blank\">WP Delete Post Copies</a>! يُرجى <a href=\"%2$s\" target=\"_blank\">تقييمنا</a> على <a href=\"%2$s\" target=\"_blank\">WordPress.org</a>"
+
+#: includes/class-wpedpc-campaign.php:242
+msgid "Can't get property %s"
+msgstr "لا يمكن الحصول على الخاصية %s"
+
+#: includes/class-wpedpc-campaign.php:263 includes/post-types.php:49
+msgid "New Rule"
+msgstr "قاعدة جديدة"
+
+#: includes/class-wpedpc-cleaner.php:271
+msgid "This post is not in the Trash any more."
+msgstr "لم تعد هذه المقالة في سلة المهملات."
+
+#: includes/class-wpedpc-cleaner.php:274
+msgid "This post was not moved to the Trash by Duplicate Posts."
+msgstr "لم ينقل Duplicate Posts هذه المقالة إلى سلة المهملات."
+
+#: includes/class-wpedpc-cleaner.php:277
+msgid "You are not allowed to restore this post."
+msgstr "ليست لديك صلاحية استعادة هذه المقالة."
+
+#: includes/class-wpedpc-cleaner.php:284
+msgid "The post could not be restored."
+msgstr "تعذّرت استعادة المقالة."
+
+#: includes/class-wpedpc-finder.php:32
+msgid "The oldest post"
+msgstr "أقدم مقالة"
+
+#: includes/class-wpedpc-finder.php:33
+msgid "The newest post"
+msgstr "أحدث مقالة"
+
+#: includes/class-wpedpc-finder.php:34
+msgid "The most recently edited post"
+msgstr "آخر مقالة تم تحريرها"
+
+#: includes/class-wpedpc-finder.php:35
+msgid "The post with most comments"
+msgstr "المقالة الأكثر تعليقات"
+
+#: includes/class-wpedpc-finder.php:36
+msgid "The post with a featured image"
+msgstr "المقالة التي لها صورة بارزة"
+
+#: includes/class-wpedpc-finder.php:64
+msgid "Duplicate posts"
+msgstr "المقالات المكررة"
+
+#: includes/class-wpedpc-finder.php:65
+msgid "Posts with the same title or content. One post of each group is kept."
+msgstr "مقالات لها العنوان نفسه أو المحتوى نفسه. تبقى مقالة واحدة من كل مجموعة."
+
+#: includes/class-wpedpc-help.php:125
+msgid "Example:"
+msgstr "مثال:"
+
+#: includes/class-wpedpc-help.php:130
+msgid "Tip:"
+msgstr "نصيحة:"
+
+#: includes/class-wpedpc-help.php:136
+msgid "Start here"
+msgstr "ابدأ من هنا"
+
+#: includes/class-wpedpc-help.php:137
+msgid "This plugin finds posts that are repeated on your site and removes the extra copies. You keep one, the others go away."
+msgstr "تعثر هذه الإضافة على المقالات المكررة في موقعك وتزيل النسخ الزائدة. تحتفظ بواحدة وتذهب البقية."
+
+#: includes/class-wpedpc-help.php:138
+msgid "You tell it what to look for with a “rule”. A rule is a short list of instructions, like a note you leave for the plugin: “look at my posts, find the ones with the same title, keep the oldest one and move the rest to the Trash”."
+msgstr "أنت تخبرها بما تبحث عنه من خلال “قاعدة”. القاعدة قائمة قصيرة من التعليمات، مثل ملاحظة تتركها للإضافة: “انظري في مقالاتي، واعثري على التي لها العنوان نفسه، واحتفظي بالأقدم، وانقلي البقية إلى سلة المهملات”."
+
+#: includes/class-wpedpc-help.php:139
+msgid "Your first clean-up in 4 steps"
+msgstr "أول عملية تنظيف في 4 خطوات"
+
+#: includes/class-wpedpc-help.php:141
+msgid "Click “Add New Rule” at the top of this page."
+msgstr "انقر على “إضافة قاعدة جديدة” في أعلى هذه الصفحة."
+
+#: includes/class-wpedpc-help.php:142
+msgid "Give it a name you will recognize, for example “Repeated news from feeds”. Leave the other options as they are: they are the safest ones."
+msgstr "أعطها اسمًا يسهل عليك تمييزه، مثل “أخبار مكررة من الخلاصات”. اترك الخيارات الأخرى كما هي: إنها الأكثر أمانًا."
+
+#: includes/class-wpedpc-help.php:143
+msgid "Click “Scan”. Nothing is removed yet: you only see a list of what the rule found."
+msgstr "انقر على “فحص”. لن يُزال أي شيء بعد: سترى فقط قائمة بما وجدته القاعدة."
+
+#: includes/class-wpedpc-help.php:144
+msgid "Look at the list. If it looks right, go to step 3 and click the clean-up button. The copies go to the Trash, so you can get them back."
+msgstr "راجع القائمة. إذا بدت صحيحة، فانتقل إلى الخطوة 3 وانقر على زر التنظيف. تذهب النسخ إلى سلة المهملات، لذا يمكنك استرجاعها."
+
+#: includes/class-wpedpc-help.php:146
+msgid "You import news with a feed and the same story arrives three times. A rule that compares titles finds those three posts, keeps one and moves the other two to the Trash."
+msgstr "تستورد الأخبار من خلاصة ويصل الخبر نفسه ثلاث مرات. القاعدة التي تقارن العناوين تعثر على تلك المقالات الثلاث، وتحتفظ بواحدة، وتنقل الاثنتين الأخريين إلى سلة المهملات."
+
+#: includes/class-wpedpc-help.php:151
+msgid "This list"
+msgstr "هذه القائمة"
+
+#: includes/class-wpedpc-help.php:152
+msgid "Each row is one rule. The columns tell you, at a glance, what each rule does:"
+msgstr "كل صف هو قاعدة. تخبرك الأعمدة بلمحة واحدة بما تفعله كل قاعدة:"
+
+#: includes/class-wpedpc-help.php:154
+msgid "Schedule:"
+msgstr "الجدولة:"
+
+#: includes/class-wpedpc-help.php:154
+msgid "the On/Off switch. On means the rule runs by itself at the times you chose. Off means it only runs when you start it."
+msgstr "مفتاح مفعّل/متوقف. “مفعّل” يعني أن القاعدة تعمل وحدها في الأوقات التي اخترتها. و“متوقف” يعني أنها لا تعمل إلا عندما تبدأها أنت."
+
+#: includes/class-wpedpc-help.php:155
+msgid "Name:"
+msgstr "الاسم:"
+
+#: includes/class-wpedpc-help.php:155
+msgid "click it to open the rule and change it."
+msgstr "انقر عليه لفتح القاعدة وتغييرها."
+
+#: includes/class-wpedpc-help.php:156
+msgid "Actions:"
+msgstr "الإجراءات:"
+
+#: includes/class-wpedpc-help.php:156
+msgid "“Scan” checks the rule right here, under its row. “History” shows what the rule removed before."
+msgstr "يفحص “فحص” القاعدة هنا مباشرة، أسفل صفها. ويعرض “السجل” ما أزالته من قبل."
+
+#: includes/class-wpedpc-help.php:157
+msgid "Compares:"
+msgstr "تقارن:"
+
+#: includes/class-wpedpc-help.php:157
+msgid "what makes two posts “the same” (title, content or both) and which copy is kept."
+msgstr "ما الذي يجعل مقالتين “متطابقتين” (العنوان أو المحتوى أو كلاهما) وأي نسخة تبقى."
+
+#: includes/class-wpedpc-help.php:158
+msgid "Looks in:"
+msgstr "تبحث في:"
+
+#: includes/class-wpedpc-help.php:158
+msgid "which kind of content the rule checks (posts, pages…) and in which state (published, draft…)."
+msgstr "نوع المحتوى الذي تفحصه القاعدة (مقالات، صفحات…) وبأي حالة (منشور، مسودة…)."
+
+#: includes/class-wpedpc-help.php:159
+msgid "Copies go to:"
+msgstr "تذهب النسخ إلى:"
+
+#: includes/class-wpedpc-help.php:159
+msgid "“Trash” (you can undo it) or “Deleted permanently” (red: it cannot be undone)."
+msgstr "“سلة المهملات” (يمكنك التراجع) أو “تُحذف بشكل دائم” (بالأحمر: لا يمكن التراجع)."
+
+#: includes/class-wpedpc-help.php:160
+msgid "Last run:"
+msgstr "آخر تشغيل:"
+
+#: includes/class-wpedpc-help.php:160
+msgid "how the last clean-up went. Click the colored label to see what it removed."
+msgstr "كيف سار آخر تنظيف. انقر على الوسم الملون لترى ما أزاله."
+
+#: includes/class-wpedpc-help.php:161
+msgid "Next run:"
+msgstr "التشغيل التالي:"
+
+#: includes/class-wpedpc-help.php:161
+msgid "when the rule will run by itself, if its switch is On."
+msgstr "متى ستعمل القاعدة وحدها، إذا كان مفتاحها مفعّلًا."
+
+#: includes/class-wpedpc-help.php:163
+msgid "The boxes at the top add up every rule: how many copies were removed in the last 30 days, runs with errors, the next automatic run and how many rules are switched On."
+msgstr "تجمع المربعات في الأعلى كل القواعد: عدد النسخ التي أزيلت خلال آخر 30 يومًا، وعمليات التشغيل التي فيها أخطاء، والتشغيل التلقائي التالي، وعدد القواعد المفعّلة."
+
+#: includes/class-wpedpc-help.php:164
+msgid "To check several rules at once, tick their boxes, choose “Scan” in “Bulk actions” and click “Apply”."
+msgstr "لفحص عدة قواعد دفعة واحدة، حدد مربعات الاختيار الخاصة بها، واختر “فحص” من “تنفيذ الأمر” ثم انقر على “تطبيق”."
+
+#: includes/class-wpedpc-help.php:169
+msgid "Scan from the list"
+msgstr "الفحص من القائمة"
+
+#: includes/class-wpedpc-help.php:170
+msgid "The blue “Scan” button opens a small box under the rule. It tells you how many posts the rule would remove right now, without removing anything."
+msgstr "يفتح زر “فحص” الأزرق لوحة صغيرة أسفل القاعدة. تخبرك بعدد المقالات التي ستزيلها القاعدة الآن، من دون إزالة أي شيء."
+
+#: includes/class-wpedpc-help.php:171
+msgid "In that box you can:"
+msgstr "في تلك اللوحة يمكنك:"
+
+#: includes/class-wpedpc-help.php:173 includes/class-wpedpc-help.php:203 includes/class-wpedpc-help.php:218
+msgid "Clean up:"
+msgstr "التنظيف:"
+
+#: includes/class-wpedpc-help.php:173
+msgid "the first button does what the rule says. If the rule deletes permanently, the button is red and you must type the number of posts to confirm."
+msgstr "ينفّذ الزر الأول ما تنص عليه القاعدة. إذا كانت القاعدة تحذف بشكل دائم، فسيكون الزر أحمر وعليك كتابة عدد المقالات للتأكيد."
+
+#: includes/class-wpedpc-help.php:174
+msgid "See the list:"
+msgstr "عرض القائمة:"
+
+#: includes/class-wpedpc-help.php:174
+msgid "opens a window with every post that would go, so you can read it before deciding."
+msgstr "يفتح نافذة تضم كل المقالات التي ستُزال، لتقرأها قبل أن تقرر."
+
+#: includes/class-wpedpc-help.php:175
+msgid "Review and choose in the editor:"
+msgstr "المراجعة والاختيار في المحرر:"
+
+#: includes/class-wpedpc-help.php:175
+msgid "opens the rule at step 2, where you can untick posts or choose another copy to keep."
+msgstr "يفتح القاعدة في الخطوة 2، حيث يمكنك إلغاء تحديد مقالات أو اختيار نسخة أخرى للاحتفاظ بها."
+
+#: includes/class-wpedpc-help.php:177
+msgid "The box says “3 copies would be removed from 2 groups. The copies go to the Trash.” You click “See the list”, check the titles, close the window and click “Move 3 copies to Trash”. A green check tells you it is done."
+msgstr "تعرض اللوحة “ستُزال 3 نسخ من مجموعتين. تذهب النسخ إلى سلة المهملات.” تنقر على “عرض القائمة”، وتراجع العناوين، وتغلق النافذة، ثم تنقر على “نقل 3 نسخ إلى سلة المهملات”. وتخبرك علامة خضراء بأن العملية تمت."
+
+#: includes/class-wpedpc-help.php:178
+msgid "If you want to keep one of those posts, do not clean up from the list: use “Review and choose in the editor”. The list always removes everything the rule found."
+msgstr "إذا أردت الاحتفاظ بإحدى تلك المقالات، فلا تنظّف من القائمة: استخدم “المراجعة والاختيار في المحرر”. التنظيف من القائمة يزيل دائمًا كل ما وجدته القاعدة."
+
+#: includes/class-wpedpc-help.php:183
+msgid "Stay safe"
+msgstr "ابقَ في أمان"
+
+#: includes/class-wpedpc-help.php:184
+msgid "The plugin is careful, but these habits keep you out of trouble:"
+msgstr "الإضافة حذرة، لكن هذه العادات تجنّبك المشكلات:"
+
+#: includes/class-wpedpc-help.php:186
+msgid "Use “Move to Trash”. If something goes wrong, you get the posts back from the Trash or from History. WordPress empties the Trash after 30 days."
+msgstr "استخدم “نقل إلى سلة المهملات”. إذا حدث خطأ ما، يمكنك استرجاع المقالات من سلة المهملات أو من السجل. يفرغ ووردبريس سلة المهملات بعد 30 يومًا."
+
+#: includes/class-wpedpc-help.php:187
+msgid "Always look at the list (Scan) before cleaning up, above all the first time you use a rule."
+msgstr "راجع القائمة دائمًا (“فحص”) قبل التنظيف، خصوصًا في أول مرة تستخدم فيها قاعدة."
+
+#: includes/class-wpedpc-help.php:188
+msgid "Make a backup of your site before a big clean-up, above all with “Delete permanently”."
+msgstr "خذ نسخة احتياطية من موقعك قبل عملية تنظيف كبيرة، خصوصًا مع “حذف بشكل دائم”."
+
+#: includes/class-wpedpc-help.php:189
+msgid "Protect the posts that must never go: in the rule (“Never touch these posts”) or for every rule in Settings."
+msgstr "احمِ المقالات التي يجب ألا تُزال أبدًا: داخل القاعدة (“عدم المساس بهذه المقالات أبدًا”) أو لكل القواعد من الإعدادات."
+
+#: includes/class-wpedpc-help.php:191
+msgid "The plugin never touches: your front page, your posts page, your privacy policy page, the posts you protect, posts already in the Trash, and the copy that is kept in each group."
+msgstr "لا تمس الإضافة أبدًا: الصفحة الأمامية، وصفحة المقالات، وصفحة سياسة الخصوصية، والمقالات التي تحميها، والمقالات الموجودة بالفعل في سلة المهملات، والنسخة المحتفظ بها في كل مجموعة."
+
+#: includes/class-wpedpc-help.php:192
+msgid "Your “Contact” page has the same title as an old draft. Add “Contact” to the protected posts in Settings and no rule will ever remove it."
+msgstr "لصفحة “اتصل بنا” في موقعك العنوان نفسه لمسودة قديمة. أضف “اتصل بنا” إلى المقالات المحمية في الإعدادات ولن تزيلها أي قاعدة."
+
+#: includes/class-wpedpc-help.php:197
+msgid "Words used here"
+msgstr "الكلمات المستخدمة هنا"
+
+#: includes/class-wpedpc-help.php:199
+msgid "Rule:"
+msgstr "القاعدة:"
+
+#: includes/class-wpedpc-help.php:199
+msgid "your instructions: what to compare, where to look and what to do with the copies."
+msgstr "تعليماتك: ما الذي تقارنه، وأين تبحث، وماذا تفعل بالنسخ."
+
+#: includes/class-wpedpc-help.php:200
+msgid "Copy (or duplicate):"
+msgstr "النسخة (أو المكررة):"
+
+#: includes/class-wpedpc-help.php:200
+msgid "a post that is the same as another one, by title, by content or by both."
+msgstr "مقالة مطابقة لأخرى، بالعنوان أو بالمحتوى أو بكليهما."
+
+#: includes/class-wpedpc-help.php:201
+msgid "Group:"
+msgstr "المجموعة:"
+
+#: includes/class-wpedpc-help.php:201
+msgid "all the posts that are the same as each other. One stays, the rest are copies."
+msgstr "كل المقالات المتطابقة فيما بينها. تبقى واحدة، والبقية نسخ."
+
+#: includes/class-wpedpc-help.php:202
+msgid "Scan:"
+msgstr "الفحص:"
+
+#: includes/class-wpedpc-help.php:202
+msgid "look for copies and show them. It never removes anything."
+msgstr "البحث عن النسخ وعرضها. لا يزيل أي شيء أبدًا."
+
+#: includes/class-wpedpc-help.php:203
+msgid "remove the copies: to the Trash or permanently, as the rule says."
+msgstr "إزالة النسخ: إلى سلة المهملات أو بشكل دائم، بحسب ما تنص عليه القاعدة."
+
+#: includes/class-wpedpc-help.php:204
+msgid "Run:"
+msgstr "التشغيل:"
+
+#: includes/class-wpedpc-help.php:204
+msgid "one clean-up, started by you (Manual) or by the schedule (Scheduled)."
+msgstr "عملية تنظيف واحدة، تبدأها أنت (يدوي) أو تبدأها الجدولة (مجدول)."
+
+#: includes/class-wpedpc-help.php:205
+msgid "Trash:"
+msgstr "سلة المهملات:"
+
+#: includes/class-wpedpc-help.php:205
+msgid "the WordPress recycle bin. Posts there can be restored."
+msgstr "سلة مهملات ووردبريس. يمكن استعادة المقالات الموجودة فيها."
+
+#: includes/class-wpedpc-help.php:213
+msgid "The 3 steps"
+msgstr "الخطوات الثلاث"
+
+#: includes/class-wpedpc-help.php:214
+msgid "A rule is made in three steps. You can go back to any step at any time with the numbers at the top."
+msgstr "تُنشأ القاعدة في ثلاث خطوات. يمكنك العودة إلى أي خطوة، في أي وقت، من الأرقام في الأعلى."
+
+#: includes/class-wpedpc-help.php:216
+msgid "What to compare:"
+msgstr "ما الذي يُقارن:"
+
+#: includes/class-wpedpc-help.php:216
+msgid "you choose what makes two posts “the same”, where to look, which copy stays and what happens to the others. Click “Save” to keep the rule, or “Scan” to save it and see the results."
+msgstr "تختار ما الذي يجعل مقالتين “متطابقتين”، وأين تبحث، وأي نسخة تبقى، وما الذي يحدث للأخرى. انقر على “حفظ” للاحتفاظ بالقاعدة، أو “فحص” لحفظها ورؤية النتائج."
+
+#: includes/class-wpedpc-help.php:217
+msgid "Review:"
+msgstr "المراجعة:"
+
+#: includes/class-wpedpc-help.php:217
+msgid "the list of what was found. Nothing has been removed yet. Here you can untick posts, keep a different copy or skip one."
+msgstr "قائمة ما تم العثور عليه. لم يُزل أي شيء بعد. يمكنك هنا إلغاء تحديد مقالات أو الاحتفاظ بنسخة أخرى أو تخطي واحدة."
+
+#: includes/class-wpedpc-help.php:218
+msgid "a summary and the button that removes the selected posts right away."
+msgstr "ملخص والزر الذي يزيل المقالات المحددة الآن."
+
+#: includes/class-wpedpc-help.php:220
+msgid "If the rule has a schedule, you do not have to clean up now: “Save and close” saves the rule and goes back to the list, and the next automatic run does the work."
+msgstr "إذا كانت للقاعدة جدولة، فلست بحاجة إلى التنظيف الآن: يحفظ “حفظ وإغلاق” القاعدة ويعود إلى القائمة، ويتولى التشغيل التلقائي التالي العمل."
+
+#: includes/class-wpedpc-help.php:221
+msgid "You create “Repeated news”, compare by title, click “Scan”, see 12 copies in 5 groups, untick one you want to keep, go to step 3 and click “Move 11 copies to Trash”."
+msgstr "تنشئ “أخبار مكررة”، وتقارن حسب العنوان، وتنقر على “فحص”، فترى 12 نسخة في 5 مجموعات، وتلغي تحديد واحدة تريد الاحتفاظ بها، ثم تنتقل إلى الخطوة 3 وتنقر على “نقل 11 نسخة إلى سلة المهملات”."
+
+#: includes/class-wpedpc-help.php:226
+msgid "First choose what the rule removes. Without add-ons, it removes duplicate posts. With WP Delete Post Copies PRO you can also choose “Old posts”, which removes posts older than a date."
+msgstr "اختر أولًا ما الذي تزيله القاعدة. من دون ملحقات، تزيل المقالات المكررة. ومع WP Delete Post Copies PRO يمكنك أيضًا اختيار “المقالات القديمة”، لإزالة المقالات الأقدم من تاريخ معين."
+
+#: includes/class-wpedpc-help.php:227 includes/meta-boxes-campaign.php:804
+msgid "What counts as a duplicate"
+msgstr "ما الذي يُعد مكررًا"
+
+#: includes/class-wpedpc-help.php:229
+msgid "Same title:"
+msgstr "العنوان نفسه:"
+
+#: includes/class-wpedpc-help.php:229
+msgid "posts with exactly the same title, even if the text is different. The most common choice for feeds."
+msgstr "المقالات التي لها العنوان نفسه تمامًا، حتى إذا اختلف النص. الخيار الأكثر شيوعًا مع الخلاصات."
+
+#: includes/class-wpedpc-help.php:230
+msgid "Same content:"
+msgstr "المحتوى نفسه:"
+
+#: includes/class-wpedpc-help.php:230
+msgid "posts with exactly the same text, even if the titles are different."
+msgstr "المقالات التي لها النص نفسه تمامًا، حتى إذا اختلفت العناوين."
+
+#: includes/class-wpedpc-help.php:231
+msgid "Same title and content:"
+msgstr "العنوان والمحتوى نفسهما:"
+
+#: includes/class-wpedpc-help.php:231
+msgid "only exact copies. The safest choice: it finds fewer posts, but never two different posts."
+msgstr "النسخ المتطابقة تمامًا فقط. الخيار الأكثر أمانًا: يعثر على مقالات أقل، لكنه لا يخلط أبدًا بين مقالتين مختلفتين."
+
+#: includes/class-wpedpc-help.php:233
+msgid "“Ignore capitalization and extra spaces” treats “Big News” and “big  news ” as the same title."
+msgstr "يعامل “تجاهل حالة الأحرف والمسافات الزائدة” العنوانين “Big News” و“big  news ” كأنهما عنوان واحد."
+
+#: includes/class-wpedpc-help.php:234
+msgid "“Rain in Madrid” (Monday) and “Rain in Madrid” (Tuesday) with different text: “Same title” finds them, “Same title and content” does not."
+msgstr "“أمطار في مدريد” (الاثنين) و“أمطار في مدريد” (الثلاثاء) بنصين مختلفين: يعثر عليهما “العنوان نفسه”، أما “العنوان والمحتوى نفسهما” فلا."
+
+#: includes/class-wpedpc-help.php:235 includes/meta-boxes-campaign.php:748
+msgid "What to compare"
+msgstr "ما الذي يُقارن"
+
+#: includes/class-wpedpc-help.php:239 includes/meta-boxes-campaign.php:826
+msgid "Which copy stays"
+msgstr "أي نسخة تبقى"
+
+#: includes/class-wpedpc-help.php:240
+msgid "In each group, one post stays and the others are removed. You choose which one stays:"
+msgstr "في كل مجموعة تبقى مقالة واحدة وتُزال الأخرى. أنت تختار أيها تبقى:"
+
+#: includes/class-wpedpc-help.php:242
+msgid "The oldest post:"
+msgstr "أقدم مقالة:"
+
+#: includes/class-wpedpc-help.php:242
+msgid "the first one published. Good to keep the original link that Google already knows."
+msgstr "أول مقالة نُشرت. مناسب للاحتفاظ بالرابط الأصلي الذي يعرفه Google بالفعل."
+
+#: includes/class-wpedpc-help.php:243
+msgid "The newest post:"
+msgstr "أحدث مقالة:"
+
+#: includes/class-wpedpc-help.php:243
+msgid "the last one published."
+msgstr "آخر مقالة نُشرت."
+
+#: includes/class-wpedpc-help.php:244
+msgid "The most recently edited post:"
+msgstr "آخر مقالة تم تحريرها:"
+
+#: includes/class-wpedpc-help.php:244
+msgid "the one someone changed last, probably the most up to date."
+msgstr "آخر مقالة غيّرها أحد، وهي على الأرجح الأكثر تحديثًا."
+
+#: includes/class-wpedpc-help.php:245
+msgid "The post with most comments:"
+msgstr "المقالة الأكثر تعليقات:"
+
+#: includes/class-wpedpc-help.php:245
+msgid "so you do not lose the conversation."
+msgstr "حتى لا تفقد المحادثة."
+
+#: includes/class-wpedpc-help.php:246
+msgid "The post with a featured image:"
+msgstr "المقالة التي لها صورة بارزة:"
+
+#: includes/class-wpedpc-help.php:246
+msgid "keeps the copy that has a picture."
+msgstr "يحتفظ بالنسخة التي لها صورة."
+
+#: includes/class-wpedpc-help.php:248
+msgid "Three copies of “Summer sale”: one from May with 8 comments, two from June without comments. With “The post with most comments”, the May post stays and the two June posts go."
+msgstr "ثلاث نسخ من “تخفيضات الصيف”: واحدة من مايو عليها 8 تعليقات، واثنتان من يونيو بلا تعليقات. مع “المقالة الأكثر تعليقات”، تبقى نسخة مايو وتُزال نسختا يونيو."
+
+#: includes/class-wpedpc-help.php:249
+msgid "In step 2 you can still choose another copy in any group with “Keep this one”."
+msgstr "في الخطوة 2 ما زال بإمكانك اختيار نسخة أخرى في أي مجموعة من خلال “الاحتفاظ بهذه”."
+
+#: includes/class-wpedpc-help.php:254 includes/meta-boxes-campaign.php:796
+msgid "Where to look"
+msgstr "أين تبحث"
+
+#: includes/class-wpedpc-help.php:256
+msgid "Post types:"
+msgstr "أنواع المحتوى:"
+
+#: includes/class-wpedpc-help.php:256
+msgid "posts, pages, products… The number next to each one is how many are published. Internal types are hidden behind “Show internal types” because you rarely need them."
+msgstr "مقالات، صفحات، منتجات… يخبرك الرقم بجانب كل نوع بعدد المنشور منه. الأنواع الداخلية مخفية خلف “إظهار الأنواع الداخلية” لأنك نادرًا ما تحتاج إليها."
+
+#: includes/class-wpedpc-help.php:257
+msgid "Statuses:"
+msgstr "الحالات:"
+
+#: includes/class-wpedpc-help.php:257
+msgid "published, drafts, scheduled, pending or private. Only posts in the ticked statuses are checked."
+msgstr "منشور أو مسودة أو مجدول أو بانتظار المراجعة أو خاص. لا تُفحص إلا المقالات ذات الحالات المحددة."
+
+#: includes/class-wpedpc-help.php:258
+msgid "Categories:"
+msgstr "التصنيفات:"
+
+#: includes/class-wpedpc-help.php:258
+msgid "“All categories” or only some. With “only some”, a post must be in one of them to be checked."
+msgstr "“كل التصنيفات” أو بعضها فقط. عند تحديد بعضها فقط، يجب أن تكون المقالة في أحدها حتى تُفحص."
+
+#: includes/class-wpedpc-help.php:259
+msgid "Never touch these posts:"
+msgstr "عدم المساس بهذه المقالات أبدًا:"
+
+#: includes/class-wpedpc-help.php:259
+msgid "type a title and pick the post. This rule will never remove it."
+msgstr "اكتب عنوانًا واختر المقالة. لن تزيلها هذه القاعدة أبدًا."
+
+#: includes/class-wpedpc-help.php:261
+msgid "Your feeds only write in the “News” category. Choose “only some categories” and tick “News”: the rule will not look at the rest of your blog."
+msgstr "تكتب خلاصاتك في تصنيف “أخبار” فقط. اختر “المقالات في هذه التصنيفات فقط” وحدد “أخبار”: لن تنظر القاعدة في بقية مدونتك."
+
+#: includes/class-wpedpc-help.php:266
+msgid "Trash or delete"
+msgstr "سلة المهملات أم الحذف"
+
+#: includes/class-wpedpc-help.php:268
+msgid "Move to Trash (recommended):"
+msgstr "نقل إلى سلة المهملات (موصى به):"
+
+#: includes/class-wpedpc-help.php:268
+msgid "the copies go to the WordPress Trash. You can restore them from there or from History for 30 days."
+msgstr "تذهب النسخ إلى سلة مهملات ووردبريس. يمكنك استعادتها من هناك أو من السجل خلال 30 يومًا."
+
+#: includes/class-wpedpc-help.php:269
+msgid "Delete permanently:"
+msgstr "حذف بشكل دائم:"
+
+#: includes/class-wpedpc-help.php:269
+msgid "the copies, their comments and their custom fields are erased at once. There is no way back."
+msgstr "تُحذف النسخ وتعليقاتها وحقولها المخصصة على الفور. لا يمكن استرجاعها."
+
+#: includes/class-wpedpc-help.php:271 includes/meta-boxes-campaign.php:858
+msgid "Attached files"
+msgstr "الملفات المرفقة"
+
+#: includes/class-wpedpc-help.php:272
+msgid "Only with “Delete permanently” you can also delete the files (images, PDFs…) attached to the removed copies. A file that another post still uses is never deleted, and History tells you which files went and which stayed."
+msgstr "مع “حذف بشكل دائم” فقط، يمكنك أيضًا حذف الملفات (الصور، ملفات PDF…) المرفقة بالنسخ المُزالة. لا يُحذف أبدًا ملف ما زالت مقالة أخرى تستخدمه، ويخبرك السجل بالملفات التي حُذفت والتي بقيت."
+
+#: includes/class-wpedpc-help.php:273
+msgid "“Advanced” can also delete images found inside the text of the removed copies, only if they are in your uploads folder and nobody else uses them."
+msgstr "يمكن لقسم “متقدم” أيضًا حذف الصور الموجودة في نص النسخ المُزالة، فقط إذا كانت في مجلد الملفات المرفوعة ولا يستخدمها شيء آخر."
+
+#: includes/class-wpedpc-help.php:274
+msgid "A copy has photo.jpg attached and the kept post uses logo.png, which the copy also shows. With “Delete files attached only to the removed posts”, photo.jpg is deleted and logo.png stays."
+msgstr "لإحدى النسخ الملف المرفق foto.jpg، والمقالة المحتفظ بها تستخدم logo.png الذي تعرضه النسخة أيضًا. مع “حذف الملفات المرفقة بالمقالات المُزالة فقط”، يُحذف foto.jpg ويبقى logo.png."
+
+#: includes/class-wpedpc-help.php:279 includes/meta-boxes-campaign.php:1102
+msgid "Run automatically"
+msgstr "التشغيل تلقائيًا"
+
+#: includes/class-wpedpc-help.php:280
+msgid "Switch on “Run automatically” and choose when. The preview under the options shows, in words, when the next runs will be."
+msgstr "فعّل “التشغيل تلقائيًا” واختر الوقت. تخبرك المعاينة أسفل الخيارات، بالكلمات، بموعد عمليات التشغيل التالية."
+
+#: includes/class-wpedpc-help.php:282
+msgid "At regular intervals:"
+msgstr "على فترات منتظمة:"
+
+#: includes/class-wpedpc-help.php:282
+msgid "for example every 30 minutes or every 6 hours."
+msgstr "مثلًا كل 30 دقيقة أو كل 6 ساعات."
+
+#: includes/class-wpedpc-help.php:283
+msgid "On certain days of the week:"
+msgstr "في أيام معينة من الأسبوع:"
+
+#: includes/class-wpedpc-help.php:283
+msgid "tick the days and add up to 4 times. Example: Monday to Friday at 03:00."
+msgstr "حدد الأيام وأضف حتى 4 أوقات. مثال: من الاثنين إلى الجمعة في 03:00."
+
+#: includes/class-wpedpc-help.php:284
+msgid "Once a month:"
+msgstr "مرة في الشهر:"
+
+#: includes/class-wpedpc-help.php:284
+msgid "a day of the month and a time. Example: day 1 at 02:30."
+msgstr "يوم من الشهر ووقت. مثال: اليوم 1 في 02:30."
+
+#: includes/class-wpedpc-help.php:285
+msgid "Advanced:"
+msgstr "متقدم:"
+
+#: includes/class-wpedpc-help.php:285
+msgid "a cron expression, for people who know them. Example: “0 3 * * 1-5” means 03:00 from Monday to Friday."
+msgstr "تعبير cron، لمن يعرفه. مثال: “0 3 * * 1-5” يعني 03:00 من الاثنين إلى الجمعة."
+
+#: includes/class-wpedpc-help.php:287
+msgid "Automatic runs follow the saved rule: what to compare, which copy stays and Trash or delete. They do not use the posts you untick in step 2. To keep a post forever, add it to “Never touch these posts”."
+msgstr "تتبع عمليات التشغيل التلقائية القاعدة المحفوظة: ما الذي يُقارن، وأي نسخة تبقى، وسلة المهملات أم الحذف. ولا تأخذ في الحسبان المقالات التي ألغيت تحديدها في الخطوة 2. للاحتفاظ بمقالة دائمًا، أضفها إلى “عدم المساس بهذه المقالات أبدًا”."
+
+#: includes/class-wpedpc-help.php:288
+msgid "WordPress runs scheduled tasks when someone visits the site. On a site with very few visits, a run may start a little late."
+msgstr "يشغّل ووردبريس المهام المجدولة عندما يزور أحد الموقع. في موقع قليل الزيارات، قد يبدأ التشغيل متأخرًا قليلًا."
+
+#: includes/class-wpedpc-help.php:293 includes/meta-boxes-campaign.php:897
+msgid "Step 2: Review"
+msgstr "الخطوة 2: المراجعة"
+
+#: includes/class-wpedpc-help.php:294
+msgid "Here you see every group of copies. Nothing is removed until step 3."
+msgstr "ترى هنا كل مجموعات النسخ. لا يُزال أي شيء حتى الخطوة 3."
+
+#: includes/class-wpedpc-help.php:296
+msgid "Checkbox of a group:"
+msgstr "مربع اختيار المجموعة:"
+
+#: includes/class-wpedpc-help.php:296
+msgid "untick it to leave that whole group as it is."
+msgstr "ألغِ تحديده لترك المجموعة كلها كما هي."
+
+#: includes/class-wpedpc-help.php:297
+msgid "Keep this one:"
+msgstr "الاحتفاظ بهذه:"
+
+#: includes/class-wpedpc-help.php:297
+msgid "makes that post the one that stays in its group."
+msgstr "يجعل تلك المقالة هي التي تبقى في مجموعتها."
+
+#: includes/class-wpedpc-help.php:298
+msgid "Skip:"
+msgstr "تخطي:"
+
+#: includes/class-wpedpc-help.php:298
+msgid "leaves one copy alone this time."
+msgstr "يترك نسخة كما هي هذه المرة."
+
+#: includes/class-wpedpc-help.php:299
+msgid "View:"
+msgstr "عرض:"
+
+#: includes/class-wpedpc-help.php:299
+msgid "opens the post in a new tab, to compare."
+msgstr "يفتح المقالة في علامة تبويب جديدة حتى تتمكن من المقارنة."
+
+#: includes/class-wpedpc-help.php:300
+msgid "Filter by title:"
+msgstr "تصفية حسب العنوان:"
+
+#: includes/class-wpedpc-help.php:300
+msgid "type a few words or a post ID to find a group quickly."
+msgstr "اكتب بضع كلمات أو معرّف مقالة للعثور على مجموعة بسرعة."
+
+#: includes/class-wpedpc-help.php:301
+msgid "Save and close:"
+msgstr "حفظ وإغلاق:"
+
+#: includes/class-wpedpc-help.php:301
+msgid "saves the rule and goes back to the list without cleaning up. If the rule runs on a schedule and you unticked posts, it offers to protect them so the automatic run keeps them."
+msgstr "يحفظ القاعدة ويعود إلى القائمة من دون تنظيف. إذا كانت القاعدة تعمل وفق جدولة وألغيت تحديد مقالات، فسيعرض عليك حمايتها حتى يحتفظ بها التشغيل التلقائي."
+
+#: includes/class-wpedpc-help.php:303
+msgid "In the group “Weekly menu” the rule keeps the oldest post, but you prefer the newest one because it has the new prices. Click “Keep this one” on the newest post."
+msgstr "في مجموعة “قائمة طعام الأسبوع”، تحتفظ القاعدة بأقدم مقالة، لكنك تفضّل الأحدث لأن فيها الأسعار الجديدة. انقر على “الاحتفاظ بهذه” في أحدث مقالة."
+
+#: includes/class-wpedpc-help.php:310
+msgid "Reading History"
+msgstr "كيف تقرأ السجل"
+
+#: includes/class-wpedpc-help.php:311
+msgid "Every clean-up of every rule is listed here, the newest first. Each line is one run."
+msgstr "كل عمليات التنظيف لكل القواعد مدرجة هنا، الأحدث أولًا. كل سطر هو عملية تشغيل واحدة."
+
+#: includes/class-wpedpc-help.php:313
+msgid "When:"
+msgstr "الوقت:"
+
+#: includes/class-wpedpc-help.php:313
+msgid "click the date to open the list of posts of that run."
+msgstr "انقر على التاريخ لفتح قائمة مقالات عملية التشغيل تلك."
+
+#: includes/class-wpedpc-help.php:314
+msgid "Started by:"
+msgstr "طريقة البدء:"
+
+#: includes/class-wpedpc-help.php:314
+msgid "“Manual” if a person clicked the button, “Scheduled” if the rule ran by itself."
+msgstr "“يدوي” إذا نقر شخص على الزر، و“مجدول” إذا عملت القاعدة وحدها."
+
+#: includes/class-wpedpc-help.php:315
+msgid "Result:"
+msgstr "النتيجة:"
+
+#: includes/class-wpedpc-help.php:315
+msgid "green “Completed”, gray “Nothing to clean up”, yellow “Stopped” or red with the number of errors."
+msgstr "“اكتمل” بالأخضر، أو “لا يوجد ما يجب تنظيفه” بالرمادي، أو “توقّف” بالأصفر، أو بالأحمر مع عدد الأخطاء."
+
+#: includes/class-wpedpc-help.php:316
+msgid "Removed:"
+msgstr "أُزيلت:"
+
+#: includes/class-wpedpc-help.php:316
+msgid "how many posts went to the Trash or were deleted, and how many attached files were deleted."
+msgstr "عدد المقالات التي ذهبت إلى سلة المهملات أو حُذفت، وعدد الملفات المرفقة التي حُذفت."
+
+#: includes/class-wpedpc-help.php:317
+msgid "Took:"
+msgstr "المدة:"
+
+#: includes/class-wpedpc-help.php:317
+msgid "how long the run lasted."
+msgstr "كم استغرق التشغيل."
+
+#: includes/class-wpedpc-help.php:319
+msgid "Inside a run, each post shows its title, the post it was a copy of, the files deleted or kept with it, and its state today (In Trash, Restored, Deleted…)."
+msgstr "داخل عملية التشغيل، تعرض كل مقالة عنوانها، والمقالة التي كانت نسخة منها، والملفات التي حُذفت معها أو بقيت، ووضعها اليوم (في سلة المهملات، تمت استعادتها، محذوفة…)."
+
+#: includes/class-wpedpc-help.php:320
+msgid "Use the filters at the top to see only one rule or only the runs with errors."
+msgstr "استخدم عوامل التصفية في الأعلى لرؤية قاعدة واحدة فقط، أو عمليات التشغيل التي فيها أخطاء فقط."
+
+#: includes/class-wpedpc-help.php:325
+msgid "Undo a clean-up"
+msgstr "التراجع عن تنظيف"
+
+#: includes/class-wpedpc-help.php:326
+msgid "Posts that went to the Trash can come back. Open the run, find the post and click “Restore”. It goes back to the state it had before (published, draft…)."
+msgstr "يمكن استرجاع المقالات التي ذهبت إلى سلة المهملات. افتح عملية التشغيل، واعثر على المقالة، وانقر على “استعادة”. تعود إلى حالتها السابقة (منشور، مسودة…)."
+
+#: includes/class-wpedpc-help.php:328
+msgid "“In Trash”: it can be restored."
+msgstr "“في سلة المهملات”: يمكن استعادتها."
+
+#: includes/class-wpedpc-help.php:329
+msgid "“Restored”: it is back on your site."
+msgstr "“تمت استعادتها”: عادت إلى موقعك."
+
+#: includes/class-wpedpc-help.php:330
+msgid "“Deleted” or “Trash emptied”: it is gone for good. Only a backup of your site can bring it back."
+msgstr "“محذوفة” أو “تم تفريغ سلة المهملات”: ذهبت نهائيًا. لا يمكن استرجاعها إلا من نسخة احتياطية لموقعك."
+
+#: includes/class-wpedpc-help.php:332
+msgid "Yesterday a rule moved 40 copies to the Trash and today you notice one of them was a different event with the same name. Open yesterday’s run, find it and click “Restore”. Then add it to “Never touch these posts” in that rule."
+msgstr "بالأمس نقلت قاعدة 40 نسخة إلى سلة المهملات، واليوم لاحظت أن إحداها كانت فعالية مختلفة بالاسم نفسه. افتح عملية تشغيل الأمس، واعثر عليها، وانقر على “استعادة”. ثم أضفها إلى “عدم المساس بهذه المقالات أبدًا” في تلك القاعدة."
+
+#: includes/class-wpedpc-help.php:337
+msgid "CSV report"
+msgstr "تقرير CSV"
+
+#: includes/class-wpedpc-help.php:338
+msgid "“Download CSV” saves the history as a spreadsheet file that opens in Excel, Google Sheets or LibreOffice. There is one for all the history (top of this page) and one per run (inside each run)."
+msgstr "يحفظ “تنزيل CSV” السجل كملف جدول بيانات يُفتح باستخدام Excel أو جداول بيانات Google أو LibreOffice. يوجد ملف للسجل كله (في أعلى هذه الصفحة) وملف لكل عملية تشغيل (داخلها)."
+
+#: includes/class-wpedpc-help.php:339
+msgid "Each line is one removed post: date, rule, who started it, post ID and title, the post that was kept, the result, its state today, and the files deleted or kept with it."
+msgstr "كل سطر هو مقالة أُزيلت: التاريخ، والقاعدة، ومن بدأها، ومعرّف المقالة وعنوانها، والمقالة المحتفظ بها، والنتيجة، ووضعها اليوم، والملفات التي حُذفت معها أو بقيت."
+
+#: includes/class-wpedpc-help.php:340
+msgid "Your client asks what was removed last month. Download the CSV, filter by date in your spreadsheet and send it."
+msgstr "يسألك عميلك عمّا أُزيل الشهر الماضي. نزّل ملف CSV، وصفِّه حسب التاريخ في جدول البيانات، وأرسله."
+
+#: includes/class-wpedpc-help.php:347
+msgid "Protected posts"
+msgstr "المقالات المحمية"
+
+#: includes/class-wpedpc-help.php:348
+msgid "“Posts no rule may touch” is a list of posts that no rule will ever remove, not even a scheduled one."
+msgstr "“المقالات التي لا يجوز لأي قاعدة المساس بها” هي قائمة مقالات لن تزيلها أي قاعدة أبدًا، بما في ذلك القواعد المجدولة."
+
+#: includes/class-wpedpc-help.php:350
+msgid "Click the box and type part of a title."
+msgstr "انقر داخل المربع واكتب جزءًا من العنوان."
+
+#: includes/class-wpedpc-help.php:351
+msgid "Pick the post from the list. You can add as many as you want."
+msgstr "اختر المقالة من القائمة. يمكنك إضافة أي عدد تريده."
+
+#: includes/class-wpedpc-help.php:352
+msgid "Click “Save Changes”."
+msgstr "انقر على “حفظ التغييرات”."
+
+#: includes/class-wpedpc-help.php:354
+msgid "To take a post off the list, click the small × next to its name and save."
+msgstr "لإخراج مقالة من القائمة، انقر على علامة × الصغيرة بجانب اسمها ثم احفظ."
+
+#: includes/class-wpedpc-help.php:355
+msgid "Your front page, your posts page and your privacy policy page are always protected, so you do not need to add them."
+msgstr "الصفحة الأمامية وصفحة المقالات وصفحة سياسة الخصوصية محمية دائمًا، لذا لست بحاجة إلى إضافتها."
+
+#: includes/class-wpedpc-help.php:356
+msgid "You have “Terms of service” and an old draft with the same title. Add “Terms of service” here and every rule will skip it."
+msgstr "لديك صفحة “شروط الخدمة” ومسودة قديمة بالعنوان نفسه. أضف “شروط الخدمة” هنا وستتخطاها كل القواعد."
+
+#: includes/class-wpedpc-help.php:357
+msgid "To protect a post from only one rule, use “Never touch these posts” inside that rule instead."
+msgstr "لحماية مقالة من قاعدة واحدة فقط، استخدم “عدم المساس بهذه المقالات أبدًا” داخل تلك القاعدة."
+
+#: includes/class-wpedpc-help.php:362
+msgid "Removing the plugin"
+msgstr "إزالة الإضافة"
+
+#: includes/class-wpedpc-help.php:363
+msgid "Deactivating the plugin never deletes anything: your rules and their history wait for you."
+msgstr "تعطيل الإضافة لا يحذف أي شيء أبدًا: تبقى قواعدك وسجلها في انتظارك."
+
+#: includes/class-wpedpc-help.php:364
+msgid "“Delete all rules, history and settings” only matters when you delete the plugin from the Plugins screen:"
+msgstr "لا يهم “حذف كل القواعد والسجل والإعدادات” إلا عندما تحذف الإضافة من شاشة الإضافات:"
+
+#: includes/class-wpedpc-help.php:366
+msgid "Unticked (default): the plugin files are deleted, your rules and history stay in the database, ready if you install it again."
+msgstr "غير محدد (افتراضي): تُحذف ملفات الإضافة، وتبقى قواعدك وسجلك في قاعدة البيانات، جاهزة إذا نصّبتها مرة أخرى."
+
+#: includes/class-wpedpc-help.php:367
+msgid "Ticked: the rules, the history and the settings of this plugin are deleted too. Your posts are not touched."
+msgstr "محدد: تُحذف أيضًا قواعد هذه الإضافة وسجلها وإعداداتها. ولا تُمس مقالاتك."
+
+#: includes/class-wpedpc-help.php:369
+msgid "Saving this page with the box ticked does not delete anything by itself."
+msgstr "حفظ هذه الصفحة والمربع محدد لا يحذف أي شيء بحد ذاته."
+
+#: includes/class-wpedpc-help.php:374 includes/settings/display-settings.php:23
+msgid "License"
+msgstr "الترخيص"
+
+#: includes/class-wpedpc-help.php:375
+msgid "This tab is for add-ons you bought, like WP Delete Post Copies PRO. The free plugin does not need a license."
+msgstr "علامة التبويب هذه للملحقات التي اشتريتها، مثل WP Delete Post Copies PRO. الإضافة المجانية لا تحتاج إلى ترخيص."
+
+#: includes/class-wpedpc-help.php:377
+msgid "Copy the license key from your purchase email or from your account on etruel.com."
+msgstr "انسخ مفتاح الترخيص من رسالة الشراء أو من حسابك على etruel.com."
+
+#: includes/class-wpedpc-help.php:378
+msgid "Paste it in the field of the add-on and click to activate it."
+msgstr "الصقه في حقل الملحق وانقر لتفعيله."
+
+#: includes/class-wpedpc-help.php:379
+msgid "With an active license you get updates of the add-on in the Plugins screen, like any other plugin."
+msgstr "مع ترخيص مفعّل، تحصل على تحديثات الملحق من شاشة الإضافات، مثل أي إضافة أخرى."
+
+#: includes/class-wpedpc-help.php:381
+msgid "Moving to a new site? Deactivate the license here first, then activate it on the new site."
+msgstr "هل تنتقل إلى موقع جديد؟ عطّل الترخيص هنا أولًا، ثم فعّله على الموقع الجديد."
+
+#: includes/class-wpedpc-help.php:391
+msgid "More help"
+msgstr "مزيد من المساعدة"
+
+#: includes/class-wpedpc-help.php:392
+msgid "Plugin page"
+msgstr "صفحة الإضافة"
+
+#: includes/class-wpedpc-help.php:393
+msgid "Support forum"
+msgstr "منتدى الدعم"
+
+#: includes/class-wpedpc-help.php:394
+msgid "History of all rules"
+msgstr "سجل كل القواعد"
+
+#: includes/class-wpedpc-schedule.php:122
+msgid "A cron expression has 5 parts separated by spaces: minute, hour, day of the month, month and day of the week."
+msgstr "يتكون تعبير cron من 5 أجزاء تفصل بينها مسافات: الدقيقة، والساعة، ويوم الشهر، والشهر، ويوم الأسبوع."
+
+#: includes/class-wpedpc-schedule.php:137
+msgid "The %1$s part (“%2$s”) is not valid."
+msgstr "الجزء “%1$s” (“%2$s”) غير صالح."
+
+#: includes/class-wpedpc-schedule.php:159
+msgid "The %1$s must be between %2$d and %3$d."
+msgstr "يجب أن تكون قيمة “%1$s” بين %2$d و%3$d."
+
+#: includes/class-wpedpc-schedule.php:209
+msgid "This schedule never runs (for example, 31 February)."
+msgstr "هذه الجدولة لا تعمل أبدًا (مثل 31 فبراير)."
+
+#: includes/class-wpedpc-schedule.php:317
+msgid "%1$s, at minute %2$d"
+msgstr "%1$s، عند الدقيقة %2$d"
+
+#: includes/class-wpedpc-schedule.php:331
+msgid "%s time a day"
+msgid_plural "%s times a day"
+msgstr[0] "%s مرات في اليوم"
+msgstr[1] "%s مرة في اليوم"
+msgstr[2] "مرتين (%s) في اليوم"
+msgstr[3] "%s مرات في اليوم"
+msgstr[4] "%s مرة في اليوم"
+msgstr[5] "%s مرة في اليوم"
+
+#: includes/class-wpedpc-schedule.php:338
+msgid "on weekdays"
+msgstr "في أيام الأسبوع"
+
+#: includes/class-wpedpc-schedule.php:340
+msgid "on weekends"
+msgstr "في عطلات نهاية الأسبوع"
+
+#: includes/class-wpedpc-schedule.php:347
+msgid "on %l"
+msgstr "في أيام: %l"
+
+#: includes/class-wpedpc-schedule.php:353
+msgid "on day %l of the month"
+msgid_plural "on days %l of the month"
+msgstr[0] "في يوم الشهر: %l"
+msgstr[1] "في يوم الشهر: %l"
+msgstr[2] "في أيام الشهر: %l"
+msgstr[3] "في أيام الشهر: %l"
+msgstr[4] "في أيام الشهر: %l"
+msgstr[5] "في أيام الشهر: %l"
+
+#: includes/class-wpedpc-schedule.php:357
+msgid "%1$s or %2$s"
+msgstr "%1$s أو %2$s"
+
+#: includes/class-wpedpc-schedule.php:368
+msgid "in %l"
+msgstr "في أشهر: %l"
+
+#: includes/class-wpedpc-schedule.php:374
+msgid "%1$s at %2$s"
+msgstr "%1$s في %2$s"
+
+#: includes/class-wpedpc-schedule.php:377
+msgid "every day at %s"
+msgstr "كل يوم في %s"
+
+#: includes/class-wpedpc-schedule.php:381 includes/class-wpedpc-schedule.php:385
+msgid "%1$s, %2$s"
+msgstr "%1$s، %2$s"
+
+#: includes/class-wpedpc-schedule.php:515
+msgid "Choose how often the rule runs."
+msgstr "اختر عدد مرات تشغيل القاعدة."
+
+#: includes/class-wpedpc-schedule.php:533
+msgid "Choose a day of the month between 1 and 28."
+msgstr "اختر يومًا من الشهر من 1 إلى 28."
+
+#: includes/class-wpedpc-schedule.php:546
+msgid "Choose at least one day."
+msgstr "اختر يومًا واحدًا على الأقل."
+
+#: includes/class-wpedpc-schedule.php:572
+msgid "Enter the times as hours and minutes, for example 03:00."
+msgstr "اكتب الأوقات بالساعات والدقائق، مثل 03:00."
+
+#: includes/class-wpedpc-schedule.php:575
+msgid "All the times must use the same minutes, for example 09:30 and 18:30."
+msgstr "يجب أن تستخدم كل الأوقات الدقيقة نفسها، مثل 09:30 و18:30."
+
+#: includes/class-wpedpc-schedule.php:582
+msgid "Enter at least one time."
+msgstr "اكتب وقتًا واحدًا على الأقل."
+
+#: includes/class-wpedpc-schedule.php:586
+msgid "Use at most %d times a day."
+msgstr "استخدم %d أوقات في اليوم كحد أقصى."
+
+#: includes/class-wpedpc-schedule.php:609
+msgid "Rules are checked every 5 minutes, so the shortest interval is 5 minutes."
+msgstr "تُفحص القواعد كل 5 دقائق، لذا فإن أقصر فترة هي 5 دقائق."
+
+#: includes/class-wpedpc-schedule.php:68 includes/class-wpedpc-schedule.php:306
+msgid "Every %s minute"
+msgid_plural "Every %s minutes"
+msgstr[0] "كل %s دقائق"
+msgstr[1] "كل %s دقيقة"
+msgstr[2] "كل دقيقتين (%s)"
+msgstr[3] "كل %s دقائق"
+msgstr[4] "كل %s دقيقة"
+msgstr[5] "كل %s دقيقة"
+
+#: includes/class-wpedpc-schedule.php:71 includes/class-wpedpc-schedule.php:310
+msgid "Every hour"
+msgstr "كل ساعة"
+
+#: includes/class-wpedpc-schedule.php:74 includes/class-wpedpc-schedule.php:313
+msgid "Every %s hour"
+msgid_plural "Every %s hours"
+msgstr[0] "كل %s ساعات"
+msgstr[1] "كل %s ساعة"
+msgstr[2] "كل ساعتين (%s)"
+msgstr[3] "كل %s ساعات"
+msgstr[4] "كل %s ساعة"
+msgstr[5] "كل %s ساعة"
+
+#: includes/class-wpedpc-schedule.php:84
+msgid "minute"
+msgstr "الدقيقة"
+
+#: includes/class-wpedpc-schedule.php:85
+msgid "hour"
+msgstr "الساعة"
+
+#: includes/class-wpedpc-schedule.php:86
+msgid "day of the month"
+msgstr "يوم الشهر"
+
+#: includes/class-wpedpc-schedule.php:87
+msgid "month"
+msgstr "الشهر"
+
+#: includes/class-wpedpc-schedule.php:88
+msgid "day of the week"
+msgstr "يوم الأسبوع"
+
+#: includes/class-wpedpc-select2.php:26
+msgid "Insufficient permissions"
+msgstr "صلاحيات غير كافية"
+
+#: includes/meta-boxes-campaign.php:1027
+msgid "Post status"
+msgstr "حالة المقالة"
+
+#: includes/meta-boxes-campaign.php:1028
+msgid "Published"
+msgstr "منشور"
+
+#: includes/meta-boxes-campaign.php:1029
+msgid "More statuses"
+msgstr "مزيد من الحالات"
+
+#: includes/meta-boxes-campaign.php:1045
+msgid "Categories"
+msgstr "التصنيفات"
+
+#: includes/meta-boxes-campaign.php:1046
+msgid "All categories"
+msgstr "كل التصنيفات"
+
+#: includes/meta-boxes-campaign.php:1047
+msgid "Only posts in these categories"
+msgstr "المقالات في هذه التصنيفات فقط"
+
+#: includes/meta-boxes-campaign.php:1069 includes/settings/wpedpc_settings.php:33
+msgid "Search posts by title"
+msgstr "البحث في المقالات حسب العنوان"
+
+#. translators: %s: link to the Settings screen.
+#: includes/meta-boxes-campaign.php:1079
+msgid "These posts are never removed by this rule. Posts protected in %s are skipped by every rule, and so are the front page, the posts page and the privacy policy page."
+msgstr "لن تزيل هذه القاعدة هذه المقالات أبدًا. تتخطى كل القواعد المقالات المحمية في %s، وكذلك الصفحة الأمامية وصفحة المقالات وصفحة سياسة الخصوصية."
+
+#: includes/meta-boxes-campaign.php:1082
+msgid "Advanced: protect by ID"
+msgstr "متقدم: الحماية حسب المعرّف"
+
+#: includes/meta-boxes-campaign.php:1083
+msgid "Post IDs separated by commas"
+msgstr "معرّفات المقالات، تفصل بينها فواصل"
+
+#: includes/meta-boxes-campaign.php:1108
+msgid "Optional. Automatic runs skip the review step and do what you chose above for the removed posts."
+msgstr "اختياري. تتخطى عمليات التشغيل التلقائية خطوة المراجعة وتنفّذ ما اخترته أعلاه للمقالات المُزالة."
+
+#: includes/meta-boxes-campaign.php:1110
+msgid "The new schedule was not valid, so it was not saved. The rule keeps its previous schedule, shown below."
+msgstr "لم تكن الجدولة الجديدة صالحة، لذا لم تُحفظ. تحتفظ القاعدة بجدولتها السابقة المعروضة أدناه."
+
+#: includes/meta-boxes-campaign.php:1114
+msgid "How often"
+msgstr "عدد المرات"
+
+#: includes/meta-boxes-campaign.php:1116
+msgid "At regular intervals"
+msgstr "على فترات منتظمة"
+
+#: includes/meta-boxes-campaign.php:1117
+msgid "On certain days of the week"
+msgstr "في أيام معينة من الأسبوع"
+
+#: includes/meta-boxes-campaign.php:1118
+msgid "Once a month"
+msgstr "مرة في الشهر"
+
+#: includes/meta-boxes-campaign.php:1119
+msgid "Advanced: cron expression"
+msgstr "متقدم: تعبير cron"
+
+#: includes/meta-boxes-campaign.php:1122
+msgid "Interval"
+msgstr "الفترة"
+
+#: includes/meta-boxes-campaign.php:1130
+msgid "on day"
+msgstr "في اليوم"
+
+#: includes/meta-boxes-campaign.php:1136
+msgid "of every month"
+msgstr "من كل شهر"
+
+#: includes/meta-boxes-campaign.php:1140
+msgid "Days"
+msgstr "الأيام"
+
+#: includes/meta-boxes-campaign.php:1147
+msgid "Every day"
+msgstr "كل يوم"
+
+#: includes/meta-boxes-campaign.php:1148
+msgid "Weekdays"
+msgstr "من الاثنين إلى الجمعة"
+
+#: includes/meta-boxes-campaign.php:1149
+msgid "Weekends"
+msgstr "عطلات نهاية الأسبوع"
+
+#: includes/meta-boxes-campaign.php:1153
+msgctxt "time of the day"
+msgid "At"
+msgstr "في"
+
+#: includes/meta-boxes-campaign.php:1158
+msgid "Remove this time"
+msgstr "إزالة هذا الوقت"
+
+#: includes/meta-boxes-campaign.php:1162
+msgid "+ Add a time"
+msgstr "+ إضافة وقت"
+
+#: includes/meta-boxes-campaign.php:1165
+msgid "Cron expression"
+msgstr "تعبير cron"
+
+#: includes/meta-boxes-campaign.php:1171
+msgid "Five parts separated by spaces: minute, hour, day of the month, month and day of the week. For example, %1$s runs every Monday at 02:30 and %2$s runs on the 1st and 15th of every month at 06:00."
+msgstr "خمسة أجزاء تفصل بينها مسافات: الدقيقة، والساعة، ويوم الشهر، والشهر، ويوم الأسبوع. مثلًا، يعمل %1$s كل يوم اثنين في 02:30، ويعمل %2$s في اليومين 1 و15 من كل شهر في 06:00."
+
+#. translators: 1: time zone name; 2: link to Settings > General.
+#: includes/meta-boxes-campaign.php:1183
+msgid "Times use the site time zone (%1$s). %2$s"
+msgstr "تستخدم الأوقات المنطقة الزمنية للموقع (%1$s). %2$s"
+
+#: includes/meta-boxes-campaign.php:1185
+msgid "Change it"
+msgstr "تغيير"
+
+#: includes/meta-boxes-campaign.php:1192
+msgid "Up to"
+msgstr "بحد أقصى"
+
+#: includes/meta-boxes-campaign.php:1194
+msgid "copies per run"
+msgstr "نسخ في كل تشغيل"
+
+#: includes/meta-boxes-campaign.php:184
+msgid "Scanning %s posts…"
+msgstr "جارٍ فحص %s من المقالات…"
+
+#: includes/meta-boxes-campaign.php:185
+msgid "The scan could not finish."
+msgstr "تعذّر إكمال الفحص."
+
+#: includes/meta-boxes-campaign.php:186
+msgid "Try again"
+msgstr "إعادة المحاولة"
+
+#: includes/meta-boxes-campaign.php:187
+msgid "duplicate group"
+msgid_plural "duplicate groups"
+msgstr[0] "مجموعات مكررة"
+msgstr[1] "مجموعة مكررة"
+msgstr[2] "مجموعتان مكررتان"
+msgstr[3] "مجموعات مكررة"
+msgstr[4] "مجموعة مكررة"
+msgstr[5] "مجموعة مكررة"
+
+#: includes/meta-boxes-campaign.php:188
+msgid "extra copy"
+msgid_plural "extra copies"
+msgstr[0] "نسخ زائدة"
+msgstr[1] "نسخة زائدة"
+msgstr[2] "نسختان زائدتان"
+msgstr[3] "نسخ زائدة"
+msgstr[4] "نسخة زائدة"
+msgstr[5] "نسخة زائدة"
+
+#: includes/meta-boxes-campaign.php:189
+msgid "attached file"
+msgid_plural "attached files"
+msgstr[0] "ملفات مرفقة"
+msgstr[1] "ملف مرفق"
+msgstr[2] "ملفان مرفقان"
+msgstr[3] "ملفات مرفقة"
+msgstr[4] "ملفًا مرفقًا"
+msgstr[5] "ملف مرفق"
+
+#: includes/meta-boxes-campaign.php:190
+msgid "copy to remove"
+msgid_plural "copies to remove"
+msgstr[0] "نسخ ستُزال"
+msgstr[1] "نسخة ستُزال"
+msgstr[2] "نسختان ستُزالان"
+msgstr[3] "نسخ ستُزال"
+msgstr[4] "نسخة ستُزال"
+msgstr[5] "نسخة ستُزال"
+
+#: includes/meta-boxes-campaign.php:191 includes/meta-boxes-campaign.php:192
+msgid "post to remove"
+msgid_plural "posts to remove"
+msgstr[0] "مقالات ستُزال"
+msgstr[1] "مقالة ستُزال"
+msgstr[2] "مقالتان ستُزالان"
+msgstr[3] "مقالات ستُزال"
+msgstr[4] "مقالة ستُزال"
+msgstr[5] "مقالة ستُزال"
+
+#: includes/meta-boxes-campaign.php:193
+msgid "post kept"
+msgid_plural "posts kept"
+msgstr[0] "مقالات محتفظ بها"
+msgstr[1] "مقالة محتفظ بها"
+msgstr[2] "مقالتان محتفظ بهما"
+msgstr[3] "مقالات محتفظ بها"
+msgstr[4] "مقالة محتفظ بها"
+msgstr[5] "مقالة محتفظ بها"
+
+#: includes/meta-boxes-campaign.php:194
+msgid "1 file"
+msgstr "ملف واحد (1)"
+
+#: includes/meta-boxes-campaign.php:196
+msgid "%s files"
+msgstr "%s من الملفات"
+
+#: includes/meta-boxes-campaign.php:198
+msgid "Scanned %1$s posts by %2$s in %3$s s."
+msgstr "تم فحص %1$s من المقالات حسب %2$s خلال %3$s ث."
+
+#: includes/meta-boxes-campaign.php:199
+msgid "title"
+msgstr "العنوان"
+
+#: includes/meta-boxes-campaign.php:200
+msgid "content"
+msgstr "المحتوى"
+
+#: includes/meta-boxes-campaign.php:201
+msgid "title and content"
+msgstr "العنوان والمحتوى"
+
+#: includes/meta-boxes-campaign.php:202
+msgid "Scan again"
+msgstr "الفحص مرة أخرى"
+
+#: includes/meta-boxes-campaign.php:203
+msgid "Select all"
+msgstr "تحديد الكل"
+
+#: includes/meta-boxes-campaign.php:204
+msgid "Keep"
+msgstr "احتفاظ"
+
+#: includes/meta-boxes-campaign.php:205
+msgid "Remove"
+msgstr "إزالة"
+
+#: includes/meta-boxes-campaign.php:206
+msgid "Skipped"
+msgstr "تم تخطيها"
+
+#: includes/meta-boxes-campaign.php:207
+msgid "Skip"
+msgstr "تخطي"
+
+#: includes/meta-boxes-campaign.php:208
+msgid "Undo skip"
+msgstr "إلغاء التخطي"
+
+#: includes/meta-boxes-campaign.php:209
+msgid "Keep this one"
+msgstr "الاحتفاظ بهذه"
+
+#: includes/meta-boxes-campaign.php:210
+msgid "View"
+msgstr "عرض"
+
+#: includes/meta-boxes-campaign.php:211
+msgid "Filter by title"
+msgstr "تصفية حسب العنوان"
+
+#: includes/meta-boxes-campaign.php:212
+msgid "Expand all"
+msgstr "توسيع الكل"
+
+#: includes/meta-boxes-campaign.php:213
+msgid "Collapse all"
+msgstr "طي الكل"
+
+#: includes/meta-boxes-campaign.php:215
+msgid "%s copy"
+msgid_plural "%s copies"
+msgstr[0] "%s نسخ"
+msgstr[1] "%s نسخة"
+msgstr[2] "نسختان (%s)"
+msgstr[3] "%s نسخ"
+msgstr[4] "%s نسخة"
+msgstr[5] "%s نسخة"
+
+#: includes/meta-boxes-campaign.php:217
+msgid "keep %1$s, remove %2$s"
+msgstr "الاحتفاظ بـ %1$s، وإزالة %2$s"
+
+#: includes/meta-boxes-campaign.php:218
+msgid "No duplicates found with these settings."
+msgstr "لم يُعثر على مكررات بهذه الإعدادات."
+
+#: includes/meta-boxes-campaign.php:219
+msgid "Try comparing by title only, or include more post types or statuses."
+msgstr "جرّب المقارنة حسب العنوان فقط، أو أضف مزيدًا من أنواع المحتوى أو الحالات."
+
+#: includes/meta-boxes-campaign.php:220
+msgid "Change settings"
+msgstr "تغيير الإعدادات"
+
+#: includes/meta-boxes-campaign.php:221
+msgid "No groups match this filter."
+msgstr "لا توجد مجموعة تطابق عامل التصفية هذا."
+
+#: includes/meta-boxes-campaign.php:222
+msgid "copy selected"
+msgid_plural "copies selected"
+msgstr[0] "نسخ محددة"
+msgstr[1] "نسخة محددة"
+msgstr[2] "نسختان محددتان"
+msgstr[3] "نسخ محددة"
+msgstr[4] "نسخة محددة"
+msgstr[5] "نسخة محددة"
+
+#: includes/meta-boxes-campaign.php:223
+msgid "post selected"
+msgid_plural "posts selected"
+msgstr[0] "مقالات محددة"
+msgstr[1] "مقالة محددة"
+msgstr[2] "مقالتان محددتان"
+msgstr[3] "مقالات محددة"
+msgstr[4] "مقالة محددة"
+msgstr[5] "مقالة محددة"
+
+#: includes/meta-boxes-campaign.php:225
+msgid "from %s group"
+msgid_plural "from %s groups"
+msgstr[0] "من %s مجموعات"
+msgstr[1] "من %s مجموعة"
+msgstr[2] "من مجموعتين (%s)"
+msgstr[3] "من %s مجموعات"
+msgstr[4] "من %s مجموعة"
+msgstr[5] "من %s مجموعة"
+
+#: includes/meta-boxes-campaign.php:227
+msgid "Clean up %s copy"
+msgid_plural "Clean up %s copies"
+msgstr[0] "تنظيف %s نسخ"
+msgstr[1] "تنظيف %s نسخة"
+msgstr[2] "تنظيف نسختين (%s)"
+msgstr[3] "تنظيف %s نسخ"
+msgstr[4] "تنظيف %s نسخة"
+msgstr[5] "تنظيف %s نسخة"
+
+#: includes/meta-boxes-campaign.php:229
+msgid "Clean up %s post"
+msgid_plural "Clean up %s posts"
+msgstr[0] "تنظيف %s مقالات"
+msgstr[1] "تنظيف %s مقالة"
+msgstr[2] "تنظيف مقالتين (%s)"
+msgstr[3] "تنظيف %s مقالات"
+msgstr[4] "تنظيف %s مقالة"
+msgstr[5] "تنظيف %s مقالة"
+
+#: includes/meta-boxes-campaign.php:231
+msgid "Checked %1$s posts in %3$s s."
+msgstr "تم فحص %1$s من المقالات خلال %3$s ث."
+
+#: includes/meta-boxes-campaign.php:232
+msgid "No posts match this rule."
+msgstr "لا توجد مقالات تطابق هذه القاعدة."
+
+#: includes/meta-boxes-campaign.php:233
+msgid "Try another date, or include more post types, statuses or categories."
+msgstr "جرّب تاريخًا آخر، أو أضف مزيدًا من أنواع المحتوى أو الحالات أو التصنيفات."
+
+#: includes/meta-boxes-campaign.php:234
+msgid "Posts selected by date (PRO)"
+msgstr "مقالات محددة حسب التاريخ (PRO)"
+
+#: includes/meta-boxes-campaign.php:235
+msgid "These posts were chosen by their date: there is no kept copy."
+msgstr "اختيرت هذه المقالات حسب تاريخها: لا توجد نسخة محتفظ بها."
+
+#: includes/meta-boxes-campaign.php:236
+msgid "These are the first 1,000 posts to remove. Clean them up and scan again to continue with the rest."
+msgstr "هذه أول 1,000 مقالة ستُزال. نظّفها ثم افحص مرة أخرى للمتابعة مع البقية."
+
+#: includes/meta-boxes-campaign.php:237
+msgid "Page"
+msgstr "صفحة"
+
+#: includes/meta-boxes-campaign.php:238
+msgid "of"
+msgstr "من"
+
+#: includes/meta-boxes-campaign.php:239
+msgid "Previous page"
+msgstr "الصفحة السابقة"
+
+#: includes/meta-boxes-campaign.php:240
+msgid "Next page"
+msgstr "الصفحة التالية"
+
+#: includes/meta-boxes-campaign.php:242
+msgid "%1$s of %2$s"
+msgstr "%1$s من %2$s"
+
+#: includes/meta-boxes-campaign.php:243
+msgid "Moving copies to the Trash…"
+msgstr "جارٍ نقل النسخ إلى سلة المهملات…"
+
+#: includes/meta-boxes-campaign.php:244
+msgid "Deleting copies permanently…"
+msgstr "جارٍ حذف النسخ بشكل دائم…"
+
+#: includes/meta-boxes-campaign.php:245
+msgid "Checking which files other posts use…"
+msgstr "جارٍ التحقق من الملفات التي تستخدمها مقالات أخرى…"
+
+#: includes/meta-boxes-campaign.php:246
+msgid "Stop"
+msgstr "إيقاف"
+
+#: includes/meta-boxes-campaign.php:247
+msgid "Stopping after this batch…"
+msgstr "سيتوقف بعد هذه الدفعة…"
+
+#: includes/meta-boxes-campaign.php:249
+msgid "%s copy moved to Trash"
+msgid_plural "%s copies moved to Trash"
+msgstr[0] "نُقلت إلى سلة المهملات: %s نسخ"
+msgstr[1] "نُقلت إلى سلة المهملات: %s نسخة"
+msgstr[2] "نُقلت إلى سلة المهملات: نسختان (%s)"
+msgstr[3] "نُقلت إلى سلة المهملات: %s نسخ"
+msgstr[4] "نُقلت إلى سلة المهملات: %s نسخة"
+msgstr[5] "نُقلت إلى سلة المهملات: %s نسخة"
+
+#: includes/meta-boxes-campaign.php:251
+msgid "%s post moved to Trash"
+msgid_plural "%s posts moved to Trash"
+msgstr[0] "نُقلت إلى سلة المهملات: %s مقالات"
+msgstr[1] "نُقلت إلى سلة المهملات: %s مقالة"
+msgstr[2] "نُقلت إلى سلة المهملات: مقالتان (%s)"
+msgstr[3] "نُقلت إلى سلة المهملات: %s مقالات"
+msgstr[4] "نُقلت إلى سلة المهملات: %s مقالة"
+msgstr[5] "نُقلت إلى سلة المهملات: %s مقالة"
+
+#: includes/meta-boxes-campaign.php:253
+msgid "%s post deleted permanently"
+msgid_plural "%s posts deleted permanently"
+msgstr[0] "حُذفت بشكل دائم: %s مقالات"
+msgstr[1] "حُذفت بشكل دائم: %s مقالة"
+msgstr[2] "حُذفت بشكل دائم: مقالتان (%s)"
+msgstr[3] "حُذفت بشكل دائم: %s مقالات"
+msgstr[4] "حُذفت بشكل دائم: %s مقالة"
+msgstr[5] "حُذفت بشكل دائم: %s مقالة"
+
+#: includes/meta-boxes-campaign.php:255
+msgid "Stopped. %s post was removed before stopping."
+msgid_plural "Stopped. %s posts were removed before stopping."
+msgstr[0] "توقّف. أُزيلت قبل التوقف: %s مقالات."
+msgstr[1] "توقّف. أُزيلت قبل التوقف: %s مقالة."
+msgstr[2] "توقّف. أُزيلت قبل التوقف: مقالتان (%s)."
+msgstr[3] "توقّف. أُزيلت قبل التوقف: %s مقالات."
+msgstr[4] "توقّف. أُزيلت قبل التوقف: %s مقالة."
+msgstr[5] "توقّف. أُزيلت قبل التوقف: %s مقالة."
+
+#: includes/meta-boxes-campaign.php:257
+msgid "%s copy deleted permanently"
+msgid_plural "%s copies deleted permanently"
+msgstr[0] "حُذفت بشكل دائم: %s نسخ"
+msgstr[1] "حُذفت بشكل دائم: %s نسخة"
+msgstr[2] "حُذفت بشكل دائم: نسختان (%s)"
+msgstr[3] "حُذفت بشكل دائم: %s نسخ"
+msgstr[4] "حُذفت بشكل دائم: %s نسخة"
+msgstr[5] "حُذفت بشكل دائم: %s نسخة"
+
+#: includes/meta-boxes-campaign.php:259
+msgid "Stopped. %s copy was removed before stopping."
+msgid_plural "Stopped. %s copies were removed before stopping."
+msgstr[0] "توقّف. أُزيلت قبل التوقف: %s نسخ."
+msgstr[1] "توقّف. أُزيلت قبل التوقف: %s نسخة."
+msgstr[2] "توقّف. أُزيلت قبل التوقف: نسختان (%s)."
+msgstr[3] "توقّف. أُزيلت قبل التوقف: %s نسخ."
+msgstr[4] "توقّف. أُزيلت قبل التوقف: %s نسخة."
+msgstr[5] "توقّف. أُزيلت قبل التوقف: %s نسخة."
+
+#: includes/meta-boxes-campaign.php:261 includes/meta-boxes-campaign.php:348 includes/post-types.php:350
+msgid "%s error"
+msgid_plural "%s errors"
+msgstr[0] "%s أخطاء"
+msgstr[1] "%s خطأ"
+msgstr[2] "خطآن (%s)"
+msgstr[3] "%s أخطاء"
+msgstr[4] "%s خطأً"
+msgstr[5] "%s خطأ"
+
+#: includes/meta-boxes-campaign.php:263
+msgid "%s post kept"
+msgid_plural "%s posts kept"
+msgstr[0] "تم الاحتفاظ بـ %s مقالات"
+msgstr[1] "تم الاحتفاظ بـ %s مقالة"
+msgstr[2] "تم الاحتفاظ بـ مقالتين (%s)"
+msgstr[3] "تم الاحتفاظ بـ %s مقالات"
+msgstr[4] "تم الاحتفاظ بـ %s مقالة"
+msgstr[5] "تم الاحتفاظ بـ %s مقالة"
+
+#: includes/meta-boxes-campaign.php:265
+msgid "took %s second"
+msgid_plural "took %s seconds"
+msgstr[0] "استغرق %s ثوانٍ"
+msgstr[1] "استغرق %s ثانية"
+msgstr[2] "استغرق ثانيتين (%s)"
+msgstr[3] "استغرق %s ثوانٍ"
+msgstr[4] "استغرق %s ثانية"
+msgstr[5] "استغرق %s ثانية"
+
+#: includes/meta-boxes-campaign.php:266
+msgid "View Trash"
+msgstr "عرض سلة المهملات"
+
+#: includes/meta-boxes-campaign.php:267
+msgid "Download report (CSV)"
+msgstr "تنزيل التقرير (CSV)"
+
+#: includes/meta-boxes-campaign.php:268
+msgid "See history"
+msgstr "عرض السجل"
+
+#: includes/meta-boxes-campaign.php:269
+msgid "Delete copies permanently?"
+msgstr "هل تريد حذف النسخ بشكل دائم؟"
+
+#: includes/meta-boxes-campaign.php:271
+msgid "%s post will be deleted with its comments and custom fields. This cannot be undone."
+msgid_plural "%s posts will be deleted with their comments and custom fields. This cannot be undone."
+msgstr[0] "سيتم حذف %s مقالات مع التعليقات والحقول المخصصة. لا يمكن التراجع عن ذلك."
+msgstr[1] "سيتم حذف %s مقالة مع التعليقات والحقول المخصصة. لا يمكن التراجع عن ذلك."
+msgstr[2] "سيتم حذف مقالتين (%s) مع التعليقات والحقول المخصصة. لا يمكن التراجع عن ذلك."
+msgstr[3] "سيتم حذف %s مقالات مع التعليقات والحقول المخصصة. لا يمكن التراجع عن ذلك."
+msgstr[4] "سيتم حذف %s مقالة مع التعليقات والحقول المخصصة. لا يمكن التراجع عن ذلك."
+msgstr[5] "سيتم حذف %s مقالة مع التعليقات والحقول المخصصة. لا يمكن التراجع عن ذلك."
+
+#: includes/meta-boxes-campaign.php:273
+msgid "Files used only by these copies will be deleted too: up to %s file."
+msgid_plural "Files used only by these copies will be deleted too: up to %s files."
+msgstr[0] "سيتم أيضًا حذف الملفات التي لا تستخدمها إلا هذه النسخ: %s ملفات كحد أقصى."
+msgstr[1] "سيتم أيضًا حذف الملفات التي لا تستخدمها إلا هذه النسخ: %s ملف كحد أقصى."
+msgstr[2] "سيتم أيضًا حذف الملفات التي لا تستخدمها إلا هذه النسخ: ملفان (%s) كحد أقصى."
+msgstr[3] "سيتم أيضًا حذف الملفات التي لا تستخدمها إلا هذه النسخ: %s ملفات كحد أقصى."
+msgstr[4] "سيتم أيضًا حذف الملفات التي لا تستخدمها إلا هذه النسخ: %s ملفًا كحد أقصى."
+msgstr[5] "سيتم أيضًا حذف الملفات التي لا تستخدمها إلا هذه النسخ: %s ملف كحد أقصى."
+
+#: includes/meta-boxes-campaign.php:275
+msgid "Type %s to confirm"
+msgstr "اكتب %s للتأكيد"
+
+#: includes/meta-boxes-campaign.php:276 includes/meta-boxes-campaign.php:941
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: includes/meta-boxes-campaign.php:278
+msgid "Delete %s copy permanently"
+msgid_plural "Delete %s copies permanently"
+msgstr[0] "حذف %s نسخ بشكل دائم"
+msgstr[1] "حذف %s نسخة بشكل دائم"
+msgstr[2] "حذف نسختين (%s) بشكل دائم"
+msgstr[3] "حذف %s نسخ بشكل دائم"
+msgstr[4] "حذف %s نسخة بشكل دائم"
+msgstr[5] "حذف %s نسخة بشكل دائم"
+
+#: includes/meta-boxes-campaign.php:280
+msgid "Move %s copy to Trash"
+msgid_plural "Move %s copies to Trash"
+msgstr[0] "نقل %s نسخ إلى سلة المهملات"
+msgstr[1] "نقل %s نسخة إلى سلة المهملات"
+msgstr[2] "نقل نسختين (%s) إلى سلة المهملات"
+msgstr[3] "نقل %s نسخ إلى سلة المهملات"
+msgstr[4] "نقل %s نسخة إلى سلة المهملات"
+msgstr[5] "نقل %s نسخة إلى سلة المهملات"
+
+#: includes/meta-boxes-campaign.php:282
+msgid "Move %s post to Trash"
+msgid_plural "Move %s posts to Trash"
+msgstr[0] "نقل %s مقالات إلى سلة المهملات"
+msgstr[1] "نقل %s مقالة إلى سلة المهملات"
+msgstr[2] "نقل مقالتين (%s) إلى سلة المهملات"
+msgstr[3] "نقل %s مقالات إلى سلة المهملات"
+msgstr[4] "نقل %s مقالة إلى سلة المهملات"
+msgstr[5] "نقل %s مقالة إلى سلة المهملات"
+
+#: includes/meta-boxes-campaign.php:284
+msgid "Delete %s post permanently"
+msgid_plural "Delete %s posts permanently"
+msgstr[0] "حذف %s مقالات بشكل دائم"
+msgstr[1] "حذف %s مقالة بشكل دائم"
+msgstr[2] "حذف مقالتين (%s) بشكل دائم"
+msgstr[3] "حذف %s مقالات بشكل دائم"
+msgstr[4] "حذف %s مقالة بشكل دائم"
+msgstr[5] "حذف %s مقالة بشكل دائم"
+
+#: includes/meta-boxes-campaign.php:285
+msgid "Delete posts permanently?"
+msgstr "هل تريد حذف المقالات بشكل دائم؟"
+
+#: includes/meta-boxes-campaign.php:286
+msgid "Unsaved changes"
+msgstr "تغييرات غير محفوظة"
+
+#: includes/meta-boxes-campaign.php:287 includes/meta-boxes-campaign.php:888
+msgid "All changes saved"
+msgstr "تم حفظ كل التغييرات"
+
+#: includes/meta-boxes-campaign.php:288 includes/meta-boxes-campaign.php:919
+msgid "Save and close"
+msgstr "حفظ وإغلاق"
+
+#: includes/meta-boxes-campaign.php:289
+msgid "Back to Rules"
+msgstr "العودة إلى القواعد"
+
+#: includes/meta-boxes-campaign.php:291
+msgid "No duplicates to remove right now."
+msgstr "لا توجد مكررات لإزالتها حاليًا."
+
+#: includes/meta-boxes-campaign.php:292
+msgid "No posts to remove right now."
+msgstr "لا توجد مقالات لإزالتها حاليًا."
+
+#: includes/meta-boxes-campaign.php:294
+msgid "%s copy would be removed"
+msgid_plural "%s copies would be removed"
+msgstr[0] "ستُزال: %s نسخ"
+msgstr[1] "ستُزال: %s نسخة"
+msgstr[2] "ستُزال: نسختان (%s)"
+msgstr[3] "ستُزال: %s نسخ"
+msgstr[4] "ستُزال: %s نسخة"
+msgstr[5] "ستُزال: %s نسخة"
+
+#: includes/meta-boxes-campaign.php:296
+msgid "%s post would be removed"
+msgid_plural "%s posts would be removed"
+msgstr[0] "ستُزال: %s مقالات"
+msgstr[1] "ستُزال: %s مقالة"
+msgstr[2] "ستُزال: مقالتان (%s)"
+msgstr[3] "ستُزال: %s مقالات"
+msgstr[4] "ستُزال: %s مقالة"
+msgstr[5] "ستُزال: %s مقالة"
+
+#: includes/meta-boxes-campaign.php:297
+msgid "Checking what this rule would remove…"
+msgstr "جارٍ التحقق مما ستزيله هذه القاعدة…"
+
+#: includes/meta-boxes-campaign.php:298
+msgid "See the list"
+msgstr "عرض القائمة"
+
+#: includes/meta-boxes-campaign.php:299
+msgid "Review and choose in the editor"
+msgstr "المراجعة والاختيار في المحرر"
+
+#: includes/meta-boxes-campaign.php:300
+msgid "Close"
+msgstr "إغلاق"
+
+#: includes/meta-boxes-campaign.php:302
+msgid "What “%s” would remove"
+msgstr "ما الذي ستزيله “%s”"
+
+#: includes/meta-boxes-campaign.php:303
+msgid "One line per group of duplicates: the post that stays and the copies that go."
+msgstr "سطر لكل مجموعة مكررة: المقالة التي تبقى والنسخ التي تذهب."
+
+#: includes/meta-boxes-campaign.php:305
+msgid "Keeps #%1$s · removes %2$s"
+msgstr "الاحتفاظ بـ #%1$s · إزالة %2$s"
+
+#: includes/meta-boxes-campaign.php:307
+msgid "And %s more. The editor shows them all."
+msgstr "و%s أخرى. يعرضها المحرر كلها."
+
+#: includes/meta-boxes-campaign.php:309
+msgid "Last run of “%s”"
+msgstr "آخر تشغيل للقاعدة “%s”"
+
+#: includes/meta-boxes-campaign.php:310
+msgid "Open the full history"
+msgstr "فتح السجل الكامل"
+
+#: includes/meta-boxes-campaign.php:312
+msgid "%s removed, just now"
+msgid_plural "%s removed, just now"
+msgstr[0] "أُزيلت %s، الآن"
+msgstr[1] "أُزيلت %s، الآن"
+msgstr[2] "أُزيلت %s، الآن"
+msgstr[3] "أُزيلت %s، الآن"
+msgstr[4] "أُزيلت %s، الآن"
+msgstr[5] "أُزيلت %s، الآن"
+
+#: includes/meta-boxes-campaign.php:314
+msgid "%s file deleted"
+msgid_plural "%s files deleted"
+msgstr[0] "تم حذف %s ملفات"
+msgstr[1] "تم حذف %s ملف"
+msgstr[2] "تم حذف ملفين (%s)"
+msgstr[3] "تم حذف %s ملفات"
+msgstr[4] "تم حذف %s ملفًا"
+msgstr[5] "تم حذف %s ملف"
+
+#: includes/meta-boxes-campaign.php:316
+msgid "%s file kept (another post uses it)"
+msgid_plural "%s files kept (another post uses them)"
+msgstr[0] "تم الاحتفاظ بـ %s ملفات (تستخدمها مقالة أخرى)"
+msgstr[1] "تم الاحتفاظ بـ %s ملف (تستخدمها مقالة أخرى)"
+msgstr[2] "تم الاحتفاظ بـ ملفين (%s) (تستخدمها مقالة أخرى)"
+msgstr[3] "تم الاحتفاظ بـ %s ملفات (تستخدمها مقالة أخرى)"
+msgstr[4] "تم الاحتفاظ بـ %s ملفًا (تستخدمها مقالة أخرى)"
+msgstr[5] "تم الاحتفاظ بـ %s ملف (تستخدمها مقالة أخرى)"
+
+#: includes/meta-boxes-campaign.php:317
+msgid "This rule also runs on its schedule. You do not have to clean up now: “Save and close” leaves the copies to the next automatic run."
+msgstr "تعمل هذه القاعدة أيضًا وفق جدولتها. لست بحاجة إلى التنظيف الآن: يترك “حفظ وإغلاق” النسخ للتشغيل التلقائي التالي."
+
+#: includes/meta-boxes-campaign.php:318
+msgid "This rule also runs on its schedule. You do not have to clean up now: “Save and close” leaves these posts to the next automatic run."
+msgstr "تعمل هذه القاعدة أيضًا وفق جدولتها. لست بحاجة إلى التنظيف الآن: يترك “حفظ وإغلاق” هذه المقالات للتشغيل التلقائي التالي."
+
+#: includes/meta-boxes-campaign.php:319
+msgid "Automatic runs do not use the choices you made here"
+msgstr "لا تستخدم عمليات التشغيل التلقائية الاختيارات التي تجريها هنا"
+
+#: includes/meta-boxes-campaign.php:321
+msgid "You chose to keep %s post that the rule removes. The next automatic run would remove it."
+msgid_plural "You chose to keep %s posts that the rule removes. The next automatic run would remove them."
+msgstr[0] "اخترت الاحتفاظ بمقالات تزيلها القاعدة: %s مقالات. سيزيلها التشغيل التلقائي التالي."
+msgstr[1] "اخترت الاحتفاظ بمقالات تزيلها القاعدة: %s مقالة. سيزيلها التشغيل التلقائي التالي."
+msgstr[2] "اخترت الاحتفاظ بمقالات تزيلها القاعدة: مقالتان (%s). سيزيلها التشغيل التلقائي التالي."
+msgstr[3] "اخترت الاحتفاظ بمقالات تزيلها القاعدة: %s مقالات. سيزيلها التشغيل التلقائي التالي."
+msgstr[4] "اخترت الاحتفاظ بمقالات تزيلها القاعدة: %s مقالة. سيزيلها التشغيل التلقائي التالي."
+msgstr[5] "اخترت الاحتفاظ بمقالات تزيلها القاعدة: %s مقالة. سيزيلها التشغيل التلقائي التالي."
+
+#: includes/meta-boxes-campaign.php:323
+msgid "Add %s post to “Never touch these posts” so this rule always keeps it"
+msgid_plural "Add these %s posts to “Never touch these posts” so this rule always keeps them"
+msgstr[0] "إضافة %s مقالات إلى “عدم المساس بهذه المقالات أبدًا” لتحتفظ بها هذه القاعدة دائمًا"
+msgstr[1] "إضافة %s مقالة إلى “عدم المساس بهذه المقالات أبدًا” لتحتفظ بها هذه القاعدة دائمًا"
+msgstr[2] "إضافة مقالتين (%s) إلى “عدم المساس بهذه المقالات أبدًا” لتحتفظ بها هذه القاعدة دائمًا"
+msgstr[3] "إضافة %s مقالات إلى “عدم المساس بهذه المقالات أبدًا” لتحتفظ بها هذه القاعدة دائمًا"
+msgstr[4] "إضافة %s مقالة إلى “عدم المساس بهذه المقالات أبدًا” لتحتفظ بها هذه القاعدة دائمًا"
+msgstr[5] "إضافة %s مقالة إلى “عدم المساس بهذه المقالات أبدًا” لتحتفظ بها هذه القاعدة دائمًا"
+
+#: includes/meta-boxes-campaign.php:324
+msgid "The copies go to the Trash"
+msgstr "تذهب النسخ إلى سلة المهملات"
+
+#: includes/meta-boxes-campaign.php:325
+msgid "You can restore them from the Trash or from the History of this rule."
+msgstr "يمكنك استعادتها من سلة المهملات أو من سجل هذه القاعدة."
+
+#: includes/meta-boxes-campaign.php:326
+msgid "The copies are deleted permanently"
+msgstr "تُحذف النسخ بشكل دائم"
+
+#: includes/meta-boxes-campaign.php:327
+msgid "The posts go to the Trash"
+msgstr "تذهب المقالات إلى سلة المهملات"
+
+#: includes/meta-boxes-campaign.php:328
+msgid "The posts are deleted permanently"
+msgstr "تُحذف المقالات بشكل دائم"
+
+#: includes/meta-boxes-campaign.php:329
+msgid "Their comments and custom fields are deleted too. This cannot be undone."
+msgstr "تُحذف أيضًا تعليقاتها وحقولها المخصصة. لا يمكن التراجع عن ذلك."
+
+#: includes/meta-boxes-campaign.php:330
+msgid "Files attached only to them are deleted too."
+msgstr "تُحذف أيضًا الملفات المرفقة بها فقط."
+
+#: includes/meta-boxes-campaign.php:331
+msgid "Images found in their text are deleted too."
+msgstr "تُحذف أيضًا الصور الموجودة في نصها."
+
+#: includes/meta-boxes-campaign.php:332 includes/meta-boxes-campaign.php:1213
+msgid "Next runs:"
+msgstr "عمليات التشغيل التالية:"
+
+#. translators: %s: number of the time.
+#: includes/meta-boxes-campaign.php:334 includes/meta-boxes-campaign.php:1157
+msgid "Time %s"
+msgstr "الوقت %s"
+
+#: includes/meta-boxes-campaign.php:335
+msgid "The schedule is not valid. Fix it before saving."
+msgstr "الجدولة غير صالحة. صحّحها قبل الحفظ."
+
+#: includes/meta-boxes-campaign.php:336
+msgid "A clean-up is running. If you leave, it stops after the current batch."
+msgstr "هناك تنظيف جارٍ. إذا غادرت، فسيتوقف بعد الدفعة الحالية."
+
+#: includes/meta-boxes-campaign.php:337
+msgid "No runs yet. They appear here after the first clean-up."
+msgstr "لا توجد عمليات تشغيل بعد. ستظهر هنا بعد أول تنظيف."
+
+#: includes/meta-boxes-campaign.php:338
+msgid "When"
+msgstr "الوقت"
+
+#: includes/meta-boxes-campaign.php:339
+msgid "Started by"
+msgstr "طريقة البدء"
+
+#: includes/meta-boxes-campaign.php:340
+msgid "Result"
+msgstr "النتيجة"
+
+#: includes/meta-boxes-campaign.php:341
+msgid "Removed"
+msgstr "أُزيلت"
+
+#: includes/meta-boxes-campaign.php:342
+msgid "Took"
+msgstr "المدة"
+
+#: includes/meta-boxes-campaign.php:343 includes/meta-boxes-campaign.php:739 includes/post-types.php:45 includes/post-types.php:93
+msgid "Rule"
+msgstr "القاعدة"
+
+#: includes/meta-boxes-campaign.php:349
+msgid "to Trash"
+msgstr "إلى سلة المهملات"
+
+#: includes/meta-boxes-campaign.php:350
+msgid "deleted"
+msgstr "حُذفت"
+
+#: includes/meta-boxes-campaign.php:351
+msgid "In Trash"
+msgstr "في سلة المهملات"
+
+#: includes/meta-boxes-campaign.php:352
+msgid "Restore"
+msgstr "استعادة"
+
+#: includes/meta-boxes-campaign.php:353
+msgid "Restored"
+msgstr "تمت استعادتها"
+
+#: includes/meta-boxes-campaign.php:354
+msgid "Trash emptied"
+msgstr "تم تفريغ سلة المهملات"
+
+#: includes/meta-boxes-campaign.php:355
+msgid "Deleted"
+msgstr "محذوفة"
+
+#: includes/meta-boxes-campaign.php:356
+msgid "Error"
+msgstr "خطأ"
+
+#: includes/meta-boxes-campaign.php:358
+msgid "duplicate of #%s"
+msgstr "مكررة من #%s"
+
+#: includes/meta-boxes-campaign.php:359
+msgid "The list of posts is only kept for the last 30 runs."
+msgstr "تُحفظ قائمة المقالات لآخر 30 عملية تشغيل فقط."
+
+#: includes/meta-boxes-campaign.php:360
+msgid "The server did not answer. Check your connection and try again."
+msgstr "لم يستجب الخادم. تحقق من اتصالك وحاول مرة أخرى."
+
+#: includes/meta-boxes-campaign.php:361
+msgid "s"
+msgstr "ث"
+
+#: includes/meta-boxes-campaign.php:454 includes/post-types.php:505 includes/review-actions.php:56 includes/review-actions.php:557
+msgid "You are not allowed to do this."
+msgstr "ليست لديك صلاحية القيام بذلك."
+
+#: includes/meta-boxes-campaign.php:673
+msgid "Rule “%1$s” saved. Next automatic run: %2$s."
+msgstr "تم حفظ القاعدة “%1$s”. التشغيل التلقائي التالي: %2$s."
+
+#: includes/meta-boxes-campaign.php:676
+msgid "Rule “%s” saved. It runs only when you start it."
+msgstr "تم حفظ القاعدة “%s”. لا تعمل إلا عندما تبدأها أنت."
+
+#: includes/meta-boxes-campaign.php:692
+msgid "Scheduled, next run %s"
+msgstr "مجدولة، التشغيل التالي: %s"
+
+#: includes/meta-boxes-campaign.php:695 includes/post-types.php:402
+msgid "Runs when you start it"
+msgstr "تعمل عندما تبدأها أنت"
+
+#: includes/meta-boxes-campaign.php:731 includes/post-types.php:44 includes/post-types.php:50 includes/post-types.php:94
+msgid "Rules"
+msgstr "القواعد"
+
+#: includes/meta-boxes-campaign.php:731 includes/meta-boxes-campaign.php:733
+msgid "New rule"
+msgstr "قاعدة جديدة"
+
+#: includes/meta-boxes-campaign.php:738
+msgid "Rule sections"
+msgstr "أجزاء القاعدة"
+
+#: includes/meta-boxes-campaign.php:747
+msgid "Steps"
+msgstr "الخطوات"
+
+#: includes/meta-boxes-campaign.php:748
+msgid "What to remove"
+msgstr "ما الذي يُزال"
+
+#: includes/meta-boxes-campaign.php:749
+msgid "Review"
+msgstr "المراجعة"
+
+#: includes/meta-boxes-campaign.php:750
+msgid "Clean up"
+msgstr "التنظيف"
+
+#: includes/meta-boxes-campaign.php:755
+msgid "Step 1: What to compare"
+msgstr "الخطوة 1: ما الذي يُقارن"
+
+#: includes/meta-boxes-campaign.php:757
+msgid "Rule name"
+msgstr "اسم القاعدة"
+
+#: includes/meta-boxes-campaign.php:759
+msgid "Only you see this name. Pick something that says what the rule cleans."
+msgstr "لا يرى هذا الاسم أحد غيرك. اختر اسمًا يوضح ما تنظّفه القاعدة."
+
+#: includes/meta-boxes-campaign.php:763
+msgid "This rule was made with an add-on that is not active (for example, WP Delete Post Copies PRO), so it removes nothing for now. Activate the add-on to use it as it was. If you save it here, it becomes a duplicates rule."
+msgstr "أُنشئت هذه القاعدة باستخدام ملحق غير مفعّل (مثل WP Delete Post Copies PRO)، لذا لا تزيل أي شيء حاليًا. فعّل ذلك الملحق لاستخدامها كما كانت. إذا حفظتها هنا، فستصبح قاعدة للمكررات."
+
+#: includes/meta-boxes-campaign.php:768
+msgid "What should this rule remove?"
+msgstr "ما الذي يجب أن تزيله هذه القاعدة؟"
+
+#: includes/meta-boxes-campaign.php:808
+msgid "Same title"
+msgstr "العنوان نفسه"
+
+#: includes/meta-boxes-campaign.php:808
+msgid "Posts with the same title, even if the text differs. The most common case with feeds."
+msgstr "المقالات التي لها العنوان نفسه، حتى إذا اختلف النص. الحالة الأكثر شيوعًا مع الخلاصات."
+
+#: includes/meta-boxes-campaign.php:809
+msgid "Same content"
+msgstr "المحتوى نفسه"
+
+#: includes/meta-boxes-campaign.php:809
+msgid "Posts with exactly the same text, even with different titles."
+msgstr "المقالات التي لها النص نفسه تمامًا، حتى إذا اختلفت عناوينها."
+
+#: includes/meta-boxes-campaign.php:810
+msgid "Same title and content"
+msgstr "العنوان والمحتوى نفسهما"
+
+#: includes/meta-boxes-campaign.php:810
+msgid "Only exact copies. The safest choice."
+msgstr "النسخ المتطابقة تمامًا فقط. الخيار الأكثر أمانًا."
+
+#: includes/meta-boxes-campaign.php:822
+msgid "Ignore capitalization and extra spaces"
+msgstr "تجاهل حالة الأحرف والمسافات الزائدة"
+
+#: includes/meta-boxes-campaign.php:832
+msgid "You can still pick a different copy in any group when you review the results."
+msgstr "ما زال بإمكانك اختيار نسخة أخرى في أي مجموعة عند مراجعة النتائج."
+
+#: includes/meta-boxes-campaign.php:836
+msgid "Never touch these posts"
+msgstr "عدم المساس بهذه المقالات أبدًا"
+
+#: includes/meta-boxes-campaign.php:842
+msgid "What happens to the copies"
+msgstr "ماذا يحدث للنسخ"
+
+#: includes/meta-boxes-campaign.php:842
+msgid "What happens to the removed posts"
+msgstr "ماذا يحدث للمقالات المُزالة"
+
+#: includes/meta-boxes-campaign.php:843
+msgid "Used when you clean up from step 3 and by the automatic runs of this rule."
+msgstr "يُستخدم عندما تنظّف من الخطوة 3 وفي عمليات التشغيل التلقائية لهذه القاعدة."
+
+#: includes/meta-boxes-campaign.php:846
+msgid "Move to Trash"
+msgstr "نقل إلى سلة المهملات"
+
+#: includes/meta-boxes-campaign.php:846
+msgid "Recommended"
+msgstr "موصى به"
+
+#: includes/meta-boxes-campaign.php:847
+msgid "You can restore them from the Trash or from the History of this rule. WordPress empties the Trash after 30 days."
+msgstr "يمكنك استعادتها من سلة المهملات أو من سجل هذه القاعدة. يفرغ ووردبريس سلة المهملات بعد 30 يومًا."
+
+#: includes/meta-boxes-campaign.php:851
+msgid "Delete permanently"
+msgstr "حذف بشكل دائم"
+
+#: includes/meta-boxes-campaign.php:852
+msgid "The posts, their comments and custom fields are erased. This cannot be undone."
+msgstr "تُحذف المقالات وتعليقاتها وحقولها المخصصة. لا يمكن التراجع عن ذلك."
+
+#: includes/meta-boxes-campaign.php:861
+msgid "Keep files"
+msgstr "الاحتفاظ بالملفات"
+
+#: includes/meta-boxes-campaign.php:862
+msgid "Images and documents stay in the Media Library."
+msgstr "تبقى الصور والمستندات في مكتبة الوسائط."
+
+#: includes/meta-boxes-campaign.php:866
+msgid "Delete files attached only to the removed posts"
+msgstr "حذف الملفات المرفقة بالمقالات المُزالة فقط"
+
+#: includes/meta-boxes-campaign.php:867
+msgid "Only with “Delete permanently”. Files also used by a kept post are never deleted."
+msgstr "مع “حذف بشكل دائم” فقط. لا تُحذف أبدًا الملفات التي تستخدمها أيضًا مقالة محتفظ بها."
+
+#: includes/meta-boxes-campaign.php:871
+msgid "Advanced"
+msgstr "متقدم"
+
+#: includes/meta-boxes-campaign.php:872
+msgid "Also delete images found in the text of the removed posts"
+msgstr "حذف الصور الموجودة في نص المقالات المُزالة أيضًا"
+
+#: includes/meta-boxes-campaign.php:873
+msgid "Only with “Delete permanently”, only files inside your uploads folder, and only if no other post uses them."
+msgstr "مع “حذف بشكل دائم” فقط، والملفات الموجودة في مجلد الملفات المرفوعة فقط، وفقط إذا لم تستخدمها أي مقالة أخرى."
+
+#: includes/meta-boxes-campaign.php:876
+msgid "Back to Clean up"
+msgstr "العودة إلى التنظيف"
+
+#: includes/meta-boxes-campaign.php:883
+msgid "Delete by date (PRO)"
+msgstr "حذف حسب التاريخ (PRO)"
+
+#: includes/meta-boxes-campaign.php:888
+msgid "Not saved yet"
+msgstr "لم تُحفظ بعد"
+
+#: includes/meta-boxes-campaign.php:890
+msgid "Save"
+msgstr "حفظ"
+
+#: includes/meta-boxes-campaign.php:891 includes/post-types.php:389 includes/post-types.php:564
+msgid "Scan"
+msgstr "فحص"
+
+#: includes/meta-boxes-campaign.php:902
+msgid "Step 3: Clean up"
+msgstr "الخطوة 3: التنظيف"
+
+#: includes/meta-boxes-campaign.php:905
+msgid "Ready to clean up"
+msgstr "جاهز للتنظيف"
+
+#: includes/meta-boxes-campaign.php:912
+msgid "Change"
+msgstr "تغيير"
+
+#: includes/meta-boxes-campaign.php:914
+msgid "The button below removes the selected posts right away. It does not wait for the automatic schedule and does not change it."
+msgstr "يزيل الزر أدناه المقالات المحددة الآن. لا ينتظر الجدولة التلقائية ولا يغيّرها."
+
+#: includes/meta-boxes-campaign.php:917
+msgid "Back"
+msgstr "رجوع"
+
+#: includes/meta-boxes-campaign.php:920
+msgid "Clean up now"
+msgstr "التنظيف الآن"
+
+#: includes/meta-boxes-campaign.php:969
+msgid "Post types"
+msgstr "أنواع المحتوى"
+
+#: includes/meta-boxes-campaign.php:974
+msgid "Show internal types"
+msgstr "إظهار الأنواع الداخلية"
+
+#: includes/meta-boxes-campaign.php:975
+msgid "Removing copies of these can break menus, templates or other plugins. Use them only if you know what they are."
+msgstr "قد تؤدي إزالة نسخ من هذه الأنواع إلى تعطّل القوائم أو القوالب أو إضافات أخرى. استخدمها فقط إذا كنت تعرف ما هي."
+
+#: includes/paused-rules.php:110
+msgid "WP Delete Post Copies: your automatic clean-ups are paused because of the update"
+msgstr "WP Delete Post Copies: عمليات التنظيف التلقائية متوقفة مؤقتًا بسبب التحديث"
+
+#: includes/paused-rules.php:111
+msgid "This version searches the whole site and may find more copies than before. Open each rule to review what it would remove, then turn the automatic runs back on."
+msgstr "يبحث هذا الإصدار في الموقع كله وقد يعثر على نسخ أكثر من قبل. افتح كل قاعدة لمراجعة ما ستزيله، ثم أعد تفعيل عمليات التشغيل التلقائية."
+
+#: includes/paused-rules.php:120
+msgid "See all the rules"
+msgstr "عرض كل القواعد"
+
+#: includes/paused-rules.php:127
+msgid "Turn on %s rule"
+msgid_plural "Turn on all %s rules"
+msgstr[0] "تفعيل %s قواعد"
+msgstr[1] "تفعيل %s قاعدة"
+msgstr[2] "تفعيل قاعدتين (%s)"
+msgstr[3] "تفعيل %s قواعد"
+msgstr[4] "تفعيل %s قاعدة"
+msgstr[5] "تفعيل %s قاعدة"
+
+#: includes/paused-rules.php:130
+msgid "Leave them paused"
+msgstr "إبقاؤها متوقفة مؤقتًا"
+
+#: includes/paused-rules.php:142 includes/post-types.php:580 includes/settings/wpedpc_settings.php:114
+msgid "You do not have permission to perform this action."
+msgstr "ليست لديك صلاحية تنفيذ هذا الإجراء."
+
+#: includes/paused-rules.php:153
+msgid "Automatic runs turned on for %s rule."
+msgid_plural "Automatic runs turned on for %s rules."
+msgstr[0] "تم تفعيل عمليات التشغيل التلقائية لـ %s قواعد."
+msgstr[1] "تم تفعيل عمليات التشغيل التلقائية لـ %s قاعدة."
+msgstr[2] "تم تفعيل عمليات التشغيل التلقائية لـ قاعدتين (%s)."
+msgstr[3] "تم تفعيل عمليات التشغيل التلقائية لـ %s قواعد."
+msgstr[4] "تم تفعيل عمليات التشغيل التلقائية لـ %s قاعدة."
+msgstr[5] "تم تفعيل عمليات التشغيل التلقائية لـ %s قاعدة."
+
+#: includes/plugins.php:25
+msgid "General Settings"
+msgstr "الإعدادات العامة"
+
+#: includes/plugins.php:54
+msgid "View more plugins by etruel"
+msgstr "عرض المزيد من إضافات etruel"
+
+#: includes/plugins.php:54
+msgid "etruel's Store"
+msgstr "متجر etruel"
+
+#: includes/post-types.php:129
+msgid "For example: News duplicates"
+msgstr "مثلًا: أخبار مكررة"
+
+#: includes/post-types.php:141
+msgid "Rule saved."
+msgstr "تم حفظ القاعدة."
+
+#: includes/post-types.php:156
+msgid "%s rule updated."
+msgid_plural "%s rules updated."
+msgstr[0] "تم تحديث %s قواعد."
+msgstr[1] "تم تحديث %s قاعدة."
+msgstr[2] "تم تحديث قاعدتين (%s)."
+msgstr[3] "تم تحديث %s قواعد."
+msgstr[4] "تم تحديث %s قاعدة."
+msgstr[5] "تم تحديث %s قاعدة."
+
+#: includes/post-types.php:158
+msgid "%s rule not updated, somebody is editing it."
+msgid_plural "%s rules not updated, somebody is editing them."
+msgstr[0] "لم يتم تحديث %s قواعد، هناك من يحررها الآن."
+msgstr[1] "لم يتم تحديث %s قاعدة، هناك من يحررها الآن."
+msgstr[2] "لم يتم تحديث قاعدتين (%s)، هناك من يحررها الآن."
+msgstr[3] "لم يتم تحديث %s قواعد، هناك من يحررها الآن."
+msgstr[4] "لم يتم تحديث %s قاعدة، هناك من يحررها الآن."
+msgstr[5] "لم يتم تحديث %s قاعدة، هناك من يحررها الآن."
+
+#: includes/post-types.php:160
+msgid "%s rule permanently deleted."
+msgid_plural "%s rules permanently deleted."
+msgstr[0] "تم حذف %s قواعد بشكل دائم."
+msgstr[1] "تم حذف %s قاعدة بشكل دائم."
+msgstr[2] "تم حذف قاعدتين (%s) بشكل دائم."
+msgstr[3] "تم حذف %s قواعد بشكل دائم."
+msgstr[4] "تم حذف %s قاعدة بشكل دائم."
+msgstr[5] "تم حذف %s قاعدة بشكل دائم."
+
+#: includes/post-types.php:162
+msgid "%s rule moved to the Trash."
+msgid_plural "%s rules moved to the Trash."
+msgstr[0] "تم نقل %s قواعد إلى سلة المهملات."
+msgstr[1] "تم نقل %s قاعدة إلى سلة المهملات."
+msgstr[2] "تم نقل قاعدتين (%s) إلى سلة المهملات."
+msgstr[3] "تم نقل %s قواعد إلى سلة المهملات."
+msgstr[4] "تم نقل %s قاعدة إلى سلة المهملات."
+msgstr[5] "تم نقل %s قاعدة إلى سلة المهملات."
+
+#: includes/post-types.php:164
+msgid "%s rule restored from the Trash."
+msgid_plural "%s rules restored from the Trash."
+msgstr[0] "تمت استعادة %s قواعد من سلة المهملات."
+msgstr[1] "تمت استعادة %s قاعدة من سلة المهملات."
+msgstr[2] "تمت استعادة قاعدتين (%s) من سلة المهملات."
+msgstr[3] "تمت استعادة %s قواعد من سلة المهملات."
+msgstr[4] "تمت استعادة %s قاعدة من سلة المهملات."
+msgstr[5] "تمت استعادة %s قاعدة من سلة المهملات."
+
+#: includes/post-types.php:241
+msgid "Schedule"
+msgstr "الجدولة"
+
+#: includes/post-types.php:242
+msgid "Name"
+msgstr "الاسم"
+
+#: includes/post-types.php:243
+msgid "Actions"
+msgstr "الإجراءات"
+
+#: includes/post-types.php:244
+msgid "Compares"
+msgstr "تقارن"
+
+#: includes/post-types.php:245
+msgid "Looks in"
+msgstr "تبحث في"
+
+#: includes/post-types.php:246
+msgid "Copies go to"
+msgstr "تذهب النسخ إلى"
+
+#: includes/post-types.php:247
+msgid "Last run"
+msgstr "آخر تشغيل"
+
+#: includes/post-types.php:248
+msgid "Next run"
+msgstr "التشغيل التالي"
+
+#: includes/post-types.php:274
+msgid "On"
+msgstr "مفعّل"
+
+#: includes/post-types.php:274
+msgid "Off"
+msgstr "متوقف"
+
+#: includes/post-types.php:281
+msgid "Run “%s” automatically"
+msgstr "تشغيل “%s” تلقائيًا"
+
+#: includes/post-types.php:291
+msgid "Add-on not active"
+msgstr "الملحق غير مفعّل"
+
+#: includes/post-types.php:292
+msgid "Removes nothing until the add-on is active"
+msgstr "لا تزيل أي شيء حتى يُفعّل الملحق"
+
+#: includes/post-types.php:313
+msgid "Title and content"
+msgstr "العنوان والمحتوى"
+
+#: includes/post-types.php:313
+msgid "Content"
+msgstr "المحتوى"
+
+#: includes/post-types.php:313 includes/run-campaign.php:358
+msgid "Title"
+msgstr "العنوان"
+
+#: includes/post-types.php:318
+msgid "Keeps: %s"
+msgstr "تبقى: %s"
+
+#: includes/post-types.php:332
+msgid "some categories"
+msgstr "بعض التصنيفات"
+
+#: includes/post-types.php:336
+msgid "Deleted permanently"
+msgstr "تُحذف بشكل دائم"
+
+#: includes/post-types.php:338
+msgid "Trash"
+msgstr "سلة المهملات"
+
+#: includes/post-types.php:344
+msgid "Never"
+msgstr "لم يحدث"
+
+#: includes/post-types.php:366
+msgid "%1$s removed, %2$s ago"
+msgstr "أُزيلت %1$s، منذ %2$s"
+
+#: includes/post-types.php:418
+msgid "Cron: %s"
+msgstr "Cron: %s"
+
+#: includes/post-types.php:46 includes/post-types.php:47
+msgid "Add New Rule"
+msgstr "إضافة قاعدة جديدة"
+
+#: includes/post-types.php:462
+msgid "Copies removed, last 30 days"
+msgstr "النسخ المُزالة، آخر 30 يومًا"
+
+#: includes/post-types.php:463
+msgid "Runs with errors, last 30 days"
+msgstr "عمليات تشغيل فيها أخطاء، آخر 30 يومًا"
+
+#: includes/post-types.php:464
+msgid "Next scheduled run"
+msgstr "التشغيل المجدول التالي"
+
+#: includes/post-types.php:464
+msgid "None"
+msgstr "لا يوجد"
+
+#: includes/post-types.php:465
+msgid "Rules running automatically"
+msgstr "القواعد التي تعمل تلقائيًا"
+
+#: includes/post-types.php:468
+msgid "of %s"
+msgstr "من %s"
+
+#: includes/post-types.php:48
+msgid "Edit Rule"
+msgstr "تحرير القاعدة"
+
+#: includes/post-types.php:482
+msgid "No clean-up rules yet"
+msgstr "لا توجد قواعد تنظيف بعد"
+
+#: includes/post-types.php:483
+msgid "Find posts with the same title or content and decide which copy to keep. Nothing is removed until you review the results."
+msgstr "اعثر على المقالات التي لها العنوان نفسه أو المحتوى نفسه وقرر أي نسخة تحتفظ بها. لا يُزال أي شيء حتى تراجع النتائج."
+
+#: includes/post-types.php:487 includes/post-types.php:511
+msgid "Quick scan"
+msgstr "فحص سريع"
+
+#: includes/post-types.php:488
+msgid "Checks published posts for the same title and keeps the oldest copy. You see the results first; copies go to the Trash."
+msgstr "يبحث عن العنوان نفسه في المقالات المنشورة ويحتفظ بأقدم نسخة. ترى النتائج أولًا، وتذهب النسخ إلى سلة المهملات."
+
+#: includes/post-types.php:489
+msgid "Run a quick scan"
+msgstr "بدء فحص سريع"
+
+#: includes/post-types.php:492 includes/post-types.php:494
+msgid "Create a rule"
+msgstr "إنشاء قاعدة"
+
+#: includes/post-types.php:493
+msgid "Choose the post types, what counts as a duplicate, which copy stays and whether it runs on a schedule."
+msgstr "اختر أنواع المحتوى، وما الذي يُعد مكررًا، وأي نسخة تبقى، وهل تعمل القاعدة وفق جدولة."
+
+#: includes/post-types.php:51
+msgid "View Rule"
+msgstr "عرض القاعدة"
+
+#: includes/post-types.php:52
+msgid "Search Rules"
+msgstr "البحث في القواعد"
+
+#: includes/post-types.php:53
+msgid "No rules found"
+msgstr "لم يُعثر على قواعد"
+
+#: includes/post-types.php:54
+msgid "No rules found in Trash"
+msgstr "لم يُعثر على قواعد في سلة المهملات"
+
+#: includes/post-types.php:56
+msgid "Duplicate Posts"
+msgstr "المقالات المكررة"
+
+#: includes/post-types.php:576
+msgid "No rule ID has been supplied."
+msgstr "لم يُقدَّم معرّف قاعدة."
+
+#: includes/post-types.php:583 includes/run-campaign.php:259
+msgid "The supplied ID is not a rule."
+msgstr "المعرّف المقدَّم ليس لقاعدة."
+
+#: includes/post-types.php:598
+msgid "Automatic runs turned off for"
+msgstr "تم إيقاف عمليات التشغيل التلقائية للقاعدة"
+
+#: includes/post-types.php:604
+msgid "Automatic runs turned on for"
+msgstr "تم تفعيل عمليات التشغيل التلقائية للقاعدة"
+
+#: includes/post-types.php:607
+msgid "The schedule could not be changed. Reload the page and try again:"
+msgstr "تعذّر تغيير الجدولة. أعد تحميل الصفحة وحاول مرة أخرى:"
+
+#: includes/post-types.php:620
+msgid "History cleared for"
+msgstr "تم مسح سجل القاعدة"
+
+#: includes/post-types.php:665
+msgid "Edit"
+msgstr "تحرير"
+
+#: includes/post-types.php:667
+msgid "Clear the history of this rule? This cannot be undone. The copies in the Trash stay there."
+msgstr "هل تريد مسح سجل هذه القاعدة؟ لا يمكن التراجع عن ذلك. تبقى النسخ الموجودة في سلة المهملات هناك."
+
+#: includes/post-types.php:667
+msgid "Clear history"
+msgstr "مسح السجل"
+
+#: includes/review-actions.php:168
+msgid "The database could not finish the search. Try again with fewer post types or categories, or comparing only the title."
+msgstr "تعذّر على قاعدة البيانات إكمال البحث. حاول مرة أخرى بأنواع محتوى أو تصنيفات أقل، أو بمقارنة العنوان فقط."
+
+#: includes/review-actions.php:234
+msgid "This rule was made with an add-on that is not active. It removes nothing until the add-on is active again."
+msgstr "أُنشئت هذه القاعدة باستخدام ملحق غير مفعّل. لن تزيل أي شيء حتى يُفعّل ذلك الملحق مرة أخرى."
+
+#: includes/review-actions.php:295
+msgid "Select at least one copy to clean up."
+msgstr "حدد نسخة واحدة على الأقل لتنظيفها."
+
+#: includes/review-actions.php:345
+msgid "This clean-up was stopped or has expired."
+msgstr "توقّف هذا التنظيف أو انتهت صلاحيته."
+
+#: includes/review-actions.php:349 includes/run-campaign.php:273
+msgid "This rule is running right now. Wait a moment and try again."
+msgstr "تعمل هذه القاعدة الآن. انتظر لحظة وحاول مرة أخرى."
+
+#: includes/review-actions.php:366
+msgid "The database could not check which files are used by other posts. Try again in a moment."
+msgstr "تعذّر على قاعدة البيانات التحقق من الملفات التي تستخدمها مقالات أخرى. حاول مرة أخرى بعد لحظات."
+
+#: includes/review-actions.php:458
+msgid "“%s” restored."
+msgstr "تمت استعادة “%s”."
+
+#: includes/review-actions.php:502
+msgid "Scheduled"
+msgstr "مجدول"
+
+#: includes/review-actions.php:502
+msgid "Manual"
+msgstr "يدوي"
+
+#: includes/review-actions.php:53
+msgid "Your session expired. Reload the page and try again."
+msgstr "انتهت صلاحية جلستك. أعد تحميل الصفحة وحاول مرة أخرى."
+
+#: includes/review-actions.php:68 includes/review-actions.php:523
+msgid "This rule does not exist."
+msgstr "هذه القاعدة غير موجودة."
+
+#: includes/review-actions.php:92
+msgid "These results are too old. Scan again to clean up."
+msgstr "هذه النتائج قديمة جدًا. افحص مرة أخرى للتنظيف."
+
+#: includes/run-campaign.php:100
+msgid "-- Media kept: the post goes to the Trash, so its files are not touched."
+msgstr "-- تم الاحتفاظ بالوسائط: تذهب المقالة إلى سلة المهملات، لذا لا تُمس ملفاتها."
+
+#: includes/run-campaign.php:172
+msgid "-- Image %s kept: it is not in the uploads folder."
+msgstr "-- تم الاحتفاظ بالصورة %s: ليست في مجلد الملفات المرفوعة."
+
+#: includes/run-campaign.php:177
+msgid "-- Image %s kept: file not found in the uploads folder."
+msgstr "-- تم الاحتفاظ بالصورة %s: لم يُعثر على الملف في مجلد الملفات المرفوعة."
+
+#: includes/run-campaign.php:190
+msgid "-- Image %s kept: another post uses it."
+msgstr "-- تم الاحتفاظ بالصورة %s: تستخدمها مقالة أخرى."
+
+#: includes/run-campaign.php:197
+msgid "-- Image %1$s deleted (attachment %2$d)."
+msgstr "-- تم حذف الصورة %1$s (المرفق %2$d)."
+
+#: includes/run-campaign.php:204
+msgid "-- Image file %s deleted."
+msgstr "-- تم حذف ملف الصورة %s."
+
+#: includes/run-campaign.php:229
+msgid "History cleared."
+msgstr "تم مسح السجل."
+
+#: includes/run-campaign.php:231
+msgid "The history could not be cleared."
+msgstr "تعذّر مسح السجل."
+
+#: includes/run-campaign.php:30
+msgid "-- Post %d skipped: not found or protected."
+msgstr "-- تم تخطي المقالة %d: لم يُعثر عليها أو أنها محمية."
+
+#: includes/run-campaign.php:308
+msgid "Deleting:"
+msgstr "جارٍ الحذف:"
+
+#: includes/run-campaign.php:353
+msgid "Posts to delete"
+msgstr "المقالات التي ستُحذف"
+
+#: includes/run-campaign.php:357
+msgid "Post ID"
+msgstr "معرّف المقالة"
+
+#: includes/run-campaign.php:359
+msgid "Category"
+msgstr "التصنيف"
+
+#: includes/run-campaign.php:360
+msgid "Post date"
+msgstr "تاريخ المقالة"
+
+#: includes/run-campaign.php:362
+msgid "ID of the kept post"
+msgstr "معرّف المقالة المحتفظ بها"
+
+#: includes/run-campaign.php:363
+msgid "Date of the kept post"
+msgstr "تاريخ المقالة المحتفظ بها"
+
+#: includes/run-campaign.php:396
+msgid "Attached file"
+msgstr "ملف مرفق"
+
+#: includes/run-campaign.php:405
+msgid "Image in the text"
+msgstr "صورة في النص"
+
+#: includes/run-campaign.php:406
+msgid "(in uploads: may be deleted if no other post uses it)"
+msgstr "(في مجلد الملفات المرفوعة: يمكن حذفها إذا لم تستخدمها مقالة أخرى)"
+
+#: includes/run-campaign.php:406
+msgid "(outside uploads: never deleted)"
+msgstr "(خارج مجلد الملفات المرفوعة: لا تُحذف أبدًا)"
+
+#: includes/run-campaign.php:418
+msgid "Custom field"
+msgstr "حقل مخصص"
+
+#: includes/run-campaign.php:425
+msgid "Open the post in a new tab"
+msgstr "فتح المقالة في علامة تبويب جديدة"
+
+#: includes/run-campaign.php:426
+msgid "View details"
+msgstr "عرض التفاصيل"
+
+#: includes/run-campaign.php:438
+msgid "Total"
+msgstr "الإجمالي"
+
+#: includes/run-campaign.php:534
+msgid "Post %1$s (%2$s) could not be deleted."
+msgstr "تعذّر حذف المقالة %1$s (%2$s)."
+
+#: includes/run-campaign.php:538
+msgid "\"%1$s\" (ID #%2$s) deleted."
+msgstr "تم حذف \"%1$s\" (المعرّف #%2$s)."
+
+#: includes/run-campaign.php:55
+msgid "-- Post %d skipped: it does not match the rule any more."
+msgstr "-- تم تخطي المقالة %d: لم تعد تطابق القاعدة."
+
+#: includes/run-campaign.php:565
+msgid "%s copy removed."
+msgid_plural "%s copies removed."
+msgstr[0] "أُزيلت: %s نسخ."
+msgstr[1] "أُزيلت: %s نسخة."
+msgstr[2] "أُزيلت: نسختان (%s)."
+msgstr[3] "أُزيلت: %s نسخ."
+msgstr[4] "أُزيلت: %s نسخة."
+msgstr[5] "أُزيلت: %s نسخة."
+
+#: includes/run-campaign.php:568 includes/run-campaign.php:571
+msgid "%s copy would be removed."
+msgid_plural "%s copies would be removed."
+msgstr[0] "ستُزال: %s نسخ."
+msgstr[1] "ستُزال: %s نسخة."
+msgstr[2] "ستُزال: نسختان (%s)."
+msgstr[3] "ستُزال: %s نسخ."
+msgstr[4] "ستُزال: %s نسخة."
+msgstr[5] "ستُزال: %s نسخة."
+
+#: includes/run-campaign.php:64
+msgid "-- Post %d is already in the Trash."
+msgstr "-- المقالة %d موجودة بالفعل في سلة المهملات."
+
+#: includes/run-campaign.php:72
+msgid "-- Post %d skipped: the Trash is turned off on this site."
+msgstr "-- تم تخطي المقالة %d: سلة المهملات معطّلة في هذا الموقع."
+
+#: includes/run-campaign.php:86
+msgid "-- Attachment %d kept: another post uses it."
+msgstr "-- تم الاحتفاظ بالمرفق %d: تستخدمه مقالة أخرى."
+
+#: includes/run-campaign.php:92
+msgid "-- Attachment %d deleted."
+msgstr "-- تم حذف المرفق %d."
+
+#: includes/settings/licenses-settings.php:107
+msgid "Enter the license key to receive updates."
+msgstr "أدخل مفتاح الترخيص للحصول على التحديثات."
+
+#: includes/settings/licenses-settings.php:110 includes/settings/wpedpc_settings.php:91
+msgid "Learn more"
+msgstr "معرفة المزيد"
+
+#: includes/settings/licenses-settings.php:113
+msgid "Get this extension"
+msgstr "الحصول على هذا الملحق"
+
+#: includes/settings/licenses-settings.php:125
+msgid "The license key of an add-on goes here, once the add-on is active."
+msgstr "يُدخَل هنا مفتاح ترخيص الملحق بعد تفعيله."
+
+#: includes/settings/licenses-settings.php:21
+msgid "Add-on for WP Delete Post Copies that also removes old posts: everything before a date, or older than a number of days, weeks, months or years."
+msgstr "ملحق لإضافة WP Delete Post Copies يزيل المقالات القديمة أيضًا: كل ما هو قبل تاريخ معين، أو أقدم من عدد من الأيام أو الأسابيع أو الأشهر أو السنوات."
+
+#: includes/settings/licenses-settings.php:93
+msgid "WP Delete Post Copies PRO"
+msgstr "WP Delete Post Copies PRO"
+
+#: includes/settings/licenses-settings.php:99
+msgid "Installed"
+msgstr "مُنصَّب"
+
+#: includes/settings/wpedpc_settings.php:119
+msgid "The link has expired. Go back, reload the page and try again."
+msgstr "انتهت صلاحية الرابط. ارجع وأعد تحميل الصفحة وحاول مرة أخرى."
+
+#: includes/settings/wpedpc_settings.php:133 includes/settings/wpedpc_settings.php:138
+msgid "Settings saved."
+msgstr "تم حفظ الإعدادات."
+
+#: includes/settings/wpedpc_settings.php:29
+msgid "Posts no rule may touch"
+msgstr "المقالات التي لا يجوز لأي قاعدة المساس بها"
+
+#: includes/settings/wpedpc_settings.php:30
+msgid "Use this for pages and posts that must never be removed, like your home page or legal notices."
+msgstr "استخدمها للصفحات والمقالات التي يجب ألا تُزال أبدًا، مثل صفحتك الرئيسية أو الإشعارات القانونية."
+
+#: includes/settings/wpedpc_settings.php:52
+msgid "Always protected, without adding them here: %s (front page, posts page, privacy policy and shop pages)."
+msgstr "محمية دائمًا من دون إضافتها هنا: %s (الصفحة الأمامية، وصفحة المقالات، وسياسة الخصوصية، وصفحات المتجر)."
+
+#: includes/settings/wpedpc_settings.php:54
+msgid "The front page, the posts page and the privacy policy page are always protected, once they are set in Settings › Reading and Settings › Privacy."
+msgstr "الصفحة الأمامية وصفحة المقالات وصفحة سياسة الخصوصية محمية دائمًا بعد تعيينها في الإعدادات › قراءة والإعدادات › الخصوصية."
+
+#: includes/settings/wpedpc_settings.php:67
+msgid "When the plugin is deleted"
+msgstr "عند حذف الإضافة"
+
+#: includes/settings/wpedpc_settings.php:68
+msgid "Deactivating the plugin always keeps your rules and history."
+msgstr "تعطيل الإضافة يحتفظ دائمًا بقواعدك وسجلك."
+
+#: includes/settings/wpedpc_settings.php:73
+msgid "Delete all rules, history and settings"
+msgstr "حذف كل القواعد والسجل والإعدادات"
+
+#: includes/settings/wpedpc_settings.php:75
+msgid "Takes effect only when you delete the plugin from the Plugins screen. Nothing is removed when you save this page."
+msgstr "لا ينطبق إلا عندما تحذف الإضافة من شاشة الإضافات. لا يُزال أي شيء عند حفظ هذه الصفحة."
+
+#: includes/settings/wpedpc_settings.php:82
+msgid "Save Changes"
+msgstr "حفظ التغييرات"
+
+#: includes/settings/wpedpc_settings.php:86
+msgid "PRO add-on"
+msgstr "ملحق PRO"
+
+#: includes/settings/wpedpc_settings.php:88
+msgid "Delete posts by date"
+msgstr "حذف المقالات حسب التاريخ"
+
+#: includes/settings/wpedpc_settings.php:89
+msgid "The PRO add-on adds rules for old posts: remove what was published or last edited before a date, or keep only the last few months."
+msgstr "يضيف ملحق PRO قواعد للمقالات القديمة: إزالة ما نُشر أو حُرّر آخر مرة قبل تاريخ معين، أو الاحتفاظ بآخر بضعة أشهر فقط."
+
+#. translators: %s: link to the reviews page.
+#: includes/settings/wpedpc_settings.php:98
+msgid "Does this plugin help you? %s"
+msgstr "هل تساعدك هذه الإضافة؟ %s"
+
+#: includes/settings/wpedpc_settings.php:99
+msgid "Leave a review on WordPress.org"
+msgstr "اترك مراجعة على WordPress.org"
+
+#: includes/update-gate.php:104
+msgid "Update WP Delete Post Copies to %s first. The PRO update becomes available right after."
+msgstr "حدّث WP Delete Post Copies إلى %s أولًا. يتوفر تحديث PRO بعد ذلك مباشرة."

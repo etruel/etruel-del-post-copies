@@ -1,0 +1,3210 @@
+# Copyright (C) 2026 etruel Developments
+# This file is distributed under the same license as the WP Delete Post Copies plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Delete Post Copies 7.0.0\n"
+"Report-Msgid-Bugs-To: https://etruel.com/my-account/support/\n"
+"POT-Creation-Date: 2026-12-25 23:35+0000\n"
+"PO-Revision-Date: 2026-12-25 23:35+0000\n"
+"Last-Translator: Etruel Developments <translations@etruel.com>\n"
+"Language-Team: Etruel Developments <translations@etruel.com>\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: "
+"__;_e;_x:1,2c;_ex:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c\n"
+"X-Poedit-Basepath: ..\n"
+"X-Textdomain-Support: yes\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: lang\n"
+"X-Poedit-SearchPathExcluded-1: tools\n"
+"X-Domain: etruel-del-post-copies\n"
+
+#: edel-post-copies.php:168 edel-post-copies.php:169 edel-post-copies.php:245
+#: includes/meta-boxes-campaign.php:741 includes/post-types.php:394
+#: includes/post-types.php:666
+msgid "History"
+msgstr "Cronologia"
+
+#: edel-post-copies.php:177 edel-post-copies.php:178
+#: includes/meta-boxes-campaign.php:1080
+#: includes/settings/display-settings.php:22
+#: includes/settings/display-settings.php:40
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: edel-post-copies.php:188
+msgid "Every Five Minutes"
+msgstr "Ogni cinque minuti"
+
+#: edel-post-copies.php:246
+msgid "Download CSV"
+msgstr "Scarica CSV"
+
+#: edel-post-copies.php:248
+msgid ""
+"Every run of every rule. Copies still in the Trash can be restored from here."
+msgstr ""
+"Tutte le esecuzioni di tutte le regole. Le copie ancora nel cestino possono "
+"essere ripristinate da qui."
+
+#: edel-post-copies.php:250
+msgid "Filter by rule"
+msgstr "Filtra per regola"
+
+#: edel-post-copies.php:252
+msgid "All rules"
+msgstr "Tutte le regole"
+
+#: edel-post-copies.php:257
+msgid "Filter by result"
+msgstr "Filtra per risultato"
+
+#: edel-post-copies.php:259
+msgid "All results"
+msgstr "Tutti i risultati"
+
+#: edel-post-copies.php:260 includes/meta-boxes-campaign.php:344
+#: includes/post-types.php:354
+msgid "Completed"
+msgstr "Completata"
+
+#: edel-post-copies.php:261 includes/meta-boxes-campaign.php:345
+msgid "Nothing to clean up"
+msgstr "Niente da pulire"
+
+#: edel-post-copies.php:262 includes/meta-boxes-campaign.php:346
+#: includes/post-types.php:352
+msgid "Stopped"
+msgstr "Interrotta"
+
+#: edel-post-copies.php:263
+msgid "With errors"
+msgstr "Con errori"
+
+#: edel-post-copies.php:278
+msgid "- WordPress 6.2 or higher needed!"
+msgstr "- È necessario WordPress 6.2 o superiore!"
+
+#: edel-post-copies.php:282
+msgid "- PHP 7.4 or higher needed!"
+msgstr "- È necessario PHP 7.4 o superiore!"
+
+#: edel-post-copies.php:68 edel-post-copies.php:73
+msgid "Cheatin&#8217; huh?"
+msgstr "Stai barando?"
+
+#: includes/admin-footer.php:28
+msgid ""
+"Thank you for using <a href=\"%1$s\" target=\"_blank\">WP Delete Post "
+"Copies</a>! Please <a href=\"%2$s\" target=\"_blank\">rate us</a> on <a "
+"href=\"%2$s\" target=\"_blank\">WordPress.org</a>"
+msgstr ""
+"Grazie per aver usato <a href=\"%1$s\" target=\"_blank\">WP Delete Post "
+"Copies</a>! <a href=\"%2$s\" target=\"_blank\">Valutaci</a> su <a "
+"href=\"%2$s\" target=\"_blank\">WordPress.org</a>"
+
+#: includes/class-wpedpc-campaign.php:242
+msgid "Can't get property %s"
+msgstr "Impossibile leggere la proprietà %s"
+
+#: includes/class-wpedpc-campaign.php:263 includes/post-types.php:49
+msgid "New Rule"
+msgstr "Nuova regola"
+
+#: includes/class-wpedpc-cleaner.php:271
+msgid "This post is not in the Trash any more."
+msgstr "Questo articolo non è più nel cestino."
+
+#: includes/class-wpedpc-cleaner.php:274
+msgid "This post was not moved to the Trash by Duplicate Posts."
+msgstr "Questo articolo non è stato spostato nel cestino da Duplicate Posts."
+
+#: includes/class-wpedpc-cleaner.php:277
+msgid "You are not allowed to restore this post."
+msgstr "Non hai i permessi per ripristinare questo articolo."
+
+#: includes/class-wpedpc-cleaner.php:284
+msgid "The post could not be restored."
+msgstr "Non è stato possibile ripristinare l'articolo."
+
+#: includes/class-wpedpc-finder.php:32
+msgid "The oldest post"
+msgstr "L'articolo più vecchio"
+
+#: includes/class-wpedpc-finder.php:33
+msgid "The newest post"
+msgstr "L'articolo più recente"
+
+#: includes/class-wpedpc-finder.php:34
+msgid "The most recently edited post"
+msgstr "L'articolo modificato più di recente"
+
+#: includes/class-wpedpc-finder.php:35
+msgid "The post with most comments"
+msgstr "L'articolo con più commenti"
+
+#: includes/class-wpedpc-finder.php:36
+msgid "The post with a featured image"
+msgstr "L'articolo con un'immagine in evidenza"
+
+#: includes/class-wpedpc-finder.php:64
+msgid "Duplicate posts"
+msgstr "Articoli duplicati"
+
+#: includes/class-wpedpc-finder.php:65
+msgid "Posts with the same title or content. One post of each group is kept."
+msgstr ""
+"Articoli con lo stesso titolo o contenuto. Viene mantenuto un articolo per "
+"ogni gruppo."
+
+#: includes/class-wpedpc-help.php:125
+msgid "Example:"
+msgstr "Esempio:"
+
+#: includes/class-wpedpc-help.php:130
+msgid "Tip:"
+msgstr "Suggerimento:"
+
+#: includes/class-wpedpc-help.php:136
+msgid "Start here"
+msgstr "Inizia da qui"
+
+#: includes/class-wpedpc-help.php:137
+msgid ""
+"This plugin finds posts that are repeated on your site and removes the extra "
+"copies. You keep one, the others go away."
+msgstr ""
+"Questo plugin trova gli articoli ripetuti nel tuo sito e rimuove le copie in "
+"eccesso. Ne tieni uno, gli altri spariscono."
+
+#: includes/class-wpedpc-help.php:138
+msgid ""
+"You tell it what to look for with a “rule”. A rule is a short list of "
+"instructions, like a note you leave for the plugin: “look at my posts, find "
+"the ones with the same title, keep the oldest one and move the rest to the "
+"Trash”."
+msgstr ""
+"Gli dici cosa cercare con una “regola”. Una regola è un breve elenco di "
+"istruzioni, come un appunto lasciato al plugin: “guarda i miei articoli, "
+"trova quelli con lo stesso titolo, tieni il più vecchio e sposta gli altri "
+"nel cestino”."
+
+#: includes/class-wpedpc-help.php:139
+msgid "Your first clean-up in 4 steps"
+msgstr "La tua prima pulizia in 4 passaggi"
+
+#: includes/class-wpedpc-help.php:141
+msgid "Click “Add New Rule” at the top of this page."
+msgstr "Fai clic su “Aggiungi nuova regola” in alto in questa pagina."
+
+#: includes/class-wpedpc-help.php:142
+msgid ""
+"Give it a name you will recognize, for example “Repeated news from feeds”. "
+"Leave the other options as they are: they are the safest ones."
+msgstr ""
+"Dalle un nome che riconoscerai, per esempio “Notizie ripetute dai feed”. "
+"Lascia le altre opzioni come sono: sono le più sicure."
+
+#: includes/class-wpedpc-help.php:143
+msgid ""
+"Click “Scan”. Nothing is removed yet: you only see a list of what the rule "
+"found."
+msgstr ""
+"Fai clic su “Scansiona”. Non viene ancora rimosso nulla: vedi solo un elenco "
+"di ciò che la regola ha trovato."
+
+#: includes/class-wpedpc-help.php:144
+msgid ""
+"Look at the list. If it looks right, go to step 3 and click the clean-up "
+"button. The copies go to the Trash, so you can get them back."
+msgstr ""
+"Guarda l'elenco. Se va bene, vai al passaggio 3 e fai clic sul pulsante di "
+"pulizia. Le copie vanno nel cestino, quindi puoi recuperarle."
+
+#: includes/class-wpedpc-help.php:146
+msgid ""
+"You import news with a feed and the same story arrives three times. A rule "
+"that compares titles finds those three posts, keeps one and moves the other "
+"two to the Trash."
+msgstr ""
+"Importi notizie con un feed e la stessa notizia arriva tre volte. Una regola "
+"che confronta i titoli trova quei tre articoli, ne tiene uno e sposta gli "
+"altri due nel cestino."
+
+#: includes/class-wpedpc-help.php:151
+msgid "This list"
+msgstr "Questo elenco"
+
+#: includes/class-wpedpc-help.php:152
+msgid ""
+"Each row is one rule. The columns tell you, at a glance, what each rule does:"
+msgstr ""
+"Ogni riga è una regola. Le colonne ti dicono, a colpo d'occhio, cosa fa "
+"ciascuna:"
+
+#: includes/class-wpedpc-help.php:154
+msgid "Schedule:"
+msgstr "Pianificazione:"
+
+#: includes/class-wpedpc-help.php:154
+msgid ""
+"the On/Off switch. On means the rule runs by itself at the times you chose. "
+"Off means it only runs when you start it."
+msgstr ""
+"l'interruttore On/Off. On significa che la regola viene eseguita da sola "
+"negli orari che hai scelto. Off significa che viene eseguita solo quando la "
+"avvii tu."
+
+#: includes/class-wpedpc-help.php:155
+msgid "Name:"
+msgstr "Nome:"
+
+#: includes/class-wpedpc-help.php:155
+msgid "click it to open the rule and change it."
+msgstr "fai clic per aprire la regola e modificarla."
+
+#: includes/class-wpedpc-help.php:156
+msgid "Actions:"
+msgstr "Azioni:"
+
+#: includes/class-wpedpc-help.php:156
+msgid ""
+"“Scan” checks the rule right here, under its row. “History” shows what the "
+"rule removed before."
+msgstr ""
+"“Scansiona” controlla la regola proprio qui, sotto la sua riga. “Cronologia” "
+"mostra cosa ha rimosso la regola in precedenza."
+
+#: includes/class-wpedpc-help.php:157
+msgid "Compares:"
+msgstr "Confronta:"
+
+#: includes/class-wpedpc-help.php:157
+msgid ""
+"what makes two posts “the same” (title, content or both) and which copy is "
+"kept."
+msgstr ""
+"cosa rende due articoli “uguali” (titolo, contenuto o entrambi) e quale "
+"copia viene mantenuta."
+
+#: includes/class-wpedpc-help.php:158
+msgid "Looks in:"
+msgstr "Cerca in:"
+
+#: includes/class-wpedpc-help.php:158
+msgid ""
+"which kind of content the rule checks (posts, pages…) and in which state "
+"(published, draft…)."
+msgstr ""
+"quale tipo di contenuto controlla la regola (articoli, pagine…) e in quale "
+"stato (pubblicato, bozza…)."
+
+#: includes/class-wpedpc-help.php:159
+msgid "Copies go to:"
+msgstr "Le copie vanno in:"
+
+#: includes/class-wpedpc-help.php:159
+msgid ""
+"“Trash” (you can undo it) or “Deleted permanently” (red: it cannot be "
+"undone)."
+msgstr ""
+"“Cestino” (puoi annullare) o “Eliminate definitivamente” (in rosso: non si "
+"può annullare)."
+
+#: includes/class-wpedpc-help.php:160
+msgid "Last run:"
+msgstr "Ultima esecuzione:"
+
+#: includes/class-wpedpc-help.php:160
+msgid ""
+"how the last clean-up went. Click the colored label to see what it removed."
+msgstr ""
+"come è andata l'ultima pulizia. Fai clic sull'etichetta colorata per vedere "
+"cosa ha rimosso."
+
+#: includes/class-wpedpc-help.php:161
+msgid "Next run:"
+msgstr "Prossima esecuzione:"
+
+#: includes/class-wpedpc-help.php:161
+msgid "when the rule will run by itself, if its switch is On."
+msgstr ""
+"quando la regola verrà eseguita da sola, se il suo interruttore è su On."
+
+#: includes/class-wpedpc-help.php:163
+msgid ""
+"The boxes at the top add up every rule: how many copies were removed in the "
+"last 30 days, runs with errors, the next automatic run and how many rules "
+"are switched On."
+msgstr ""
+"I riquadri in alto riassumono tutte le regole: quante copie sono state "
+"rimosse negli ultimi 30 giorni, le esecuzioni con errori, la prossima "
+"esecuzione automatica e quante regole sono attive."
+
+#: includes/class-wpedpc-help.php:164
+msgid ""
+"To check several rules at once, tick their boxes, choose “Scan” in “Bulk "
+"actions” and click “Apply”."
+msgstr ""
+"Per controllare più regole insieme, seleziona le loro caselle, scegli "
+"“Scansiona” in “Azioni di gruppo” e fai clic su “Applica”."
+
+#: includes/class-wpedpc-help.php:169
+msgid "Scan from the list"
+msgstr "Scansione dall'elenco"
+
+#: includes/class-wpedpc-help.php:170
+msgid ""
+"The blue “Scan” button opens a small box under the rule. It tells you how "
+"many posts the rule would remove right now, without removing anything."
+msgstr ""
+"Il pulsante blu “Scansiona” apre un piccolo riquadro sotto la regola. Ti "
+"dice quanti articoli rimuoverebbe la regola in questo momento, senza "
+"rimuovere nulla."
+
+#: includes/class-wpedpc-help.php:171
+msgid "In that box you can:"
+msgstr "In quel riquadro puoi:"
+
+#: includes/class-wpedpc-help.php:173 includes/class-wpedpc-help.php:203
+#: includes/class-wpedpc-help.php:218
+msgid "Clean up:"
+msgstr "Pulire:"
+
+#: includes/class-wpedpc-help.php:173
+msgid ""
+"the first button does what the rule says. If the rule deletes permanently, "
+"the button is red and you must type the number of posts to confirm."
+msgstr ""
+"il primo pulsante fa quello che dice la regola. Se la regola elimina "
+"definitivamente, il pulsante è rosso e devi scrivere il numero di articoli "
+"per confermare."
+
+#: includes/class-wpedpc-help.php:174
+msgid "See the list:"
+msgstr "Vedere l'elenco:"
+
+#: includes/class-wpedpc-help.php:174
+msgid ""
+"opens a window with every post that would go, so you can read it before "
+"deciding."
+msgstr ""
+"apre una finestra con tutti gli articoli che verrebbero rimossi, così puoi "
+"leggerlo prima di decidere."
+
+#: includes/class-wpedpc-help.php:175
+msgid "Review and choose in the editor:"
+msgstr "Controllare e scegliere nell'editor:"
+
+#: includes/class-wpedpc-help.php:175
+msgid ""
+"opens the rule at step 2, where you can untick posts or choose another copy "
+"to keep."
+msgstr ""
+"apre la regola al passaggio 2, dove puoi deselezionare articoli o scegliere "
+"un'altra copia da mantenere."
+
+#: includes/class-wpedpc-help.php:177
+msgid ""
+"The box says “3 copies would be removed from 2 groups. The copies go to the "
+"Trash.” You click “See the list”, check the titles, close the window and "
+"click “Move 3 copies to Trash”. A green check tells you it is done."
+msgstr ""
+"Il riquadro dice “3 copie di 2 gruppi verrebbero rimosse. Le copie vanno nel "
+"cestino.” Fai clic su “Vedi l'elenco”, controlli i titoli, chiudi la "
+"finestra e fai clic su “Sposta 3 copie nel cestino”. Un segno di spunta "
+"verde ti dice che è fatto."
+
+#: includes/class-wpedpc-help.php:178
+msgid ""
+"If you want to keep one of those posts, do not clean up from the list: use "
+"“Review and choose in the editor”. The list always removes everything the "
+"rule found."
+msgstr ""
+"Se vuoi mantenere uno di quegli articoli, non pulire dall'elenco: usa "
+"“Controlla e scegli nell'editor”. L'elenco rimuove sempre tutto ciò che la "
+"regola ha trovato."
+
+#: includes/class-wpedpc-help.php:183
+msgid "Stay safe"
+msgstr "Lavora in sicurezza"
+
+#: includes/class-wpedpc-help.php:184
+msgid "The plugin is careful, but these habits keep you out of trouble:"
+msgstr "Il plugin è prudente, ma queste abitudini ti eviteranno problemi:"
+
+#: includes/class-wpedpc-help.php:186
+msgid ""
+"Use “Move to Trash”. If something goes wrong, you get the posts back from "
+"the Trash or from History. WordPress empties the Trash after 30 days."
+msgstr ""
+"Usa “Sposta nel cestino”. Se qualcosa va storto, recuperi gli articoli dal "
+"cestino o dalla cronologia. WordPress svuota il cestino dopo 30 giorni."
+
+#: includes/class-wpedpc-help.php:187
+msgid ""
+"Always look at the list (Scan) before cleaning up, above all the first time "
+"you use a rule."
+msgstr ""
+"Guarda sempre l'elenco (“Scansiona”) prima di pulire, soprattutto la prima "
+"volta che usi una regola."
+
+#: includes/class-wpedpc-help.php:188
+msgid ""
+"Make a backup of your site before a big clean-up, above all with “Delete "
+"permanently”."
+msgstr ""
+"Fai un backup del tuo sito prima di una grande pulizia, soprattutto con "
+"“Elimina definitivamente”."
+
+#: includes/class-wpedpc-help.php:189
+msgid ""
+"Protect the posts that must never go: in the rule (“Never touch these "
+"posts”) or for every rule in Settings."
+msgstr ""
+"Proteggi gli articoli che non devono mai sparire: nella regola (“Non toccare "
+"mai questi articoli”) o per tutte le regole nelle impostazioni."
+
+#: includes/class-wpedpc-help.php:191
+msgid ""
+"The plugin never touches: your front page, your posts page, your privacy "
+"policy page, the posts you protect, posts already in the Trash, and the copy "
+"that is kept in each group."
+msgstr ""
+"Il plugin non tocca mai: la tua home page, la pagina articoli, la pagina "
+"della privacy policy, gli articoli che proteggi, quelli già nel cestino e la "
+"copia mantenuta in ogni gruppo."
+
+#: includes/class-wpedpc-help.php:192
+msgid ""
+"Your “Contact” page has the same title as an old draft. Add “Contact” to the "
+"protected posts in Settings and no rule will ever remove it."
+msgstr ""
+"La tua pagina “Contatti” ha lo stesso titolo di una vecchia bozza. Aggiungi "
+"“Contatti” agli articoli protetti nelle impostazioni e nessuna regola la "
+"rimuoverà mai."
+
+#: includes/class-wpedpc-help.php:197
+msgid "Words used here"
+msgstr "Parole usate qui"
+
+#: includes/class-wpedpc-help.php:199
+msgid "Rule:"
+msgstr "Regola:"
+
+#: includes/class-wpedpc-help.php:199
+msgid ""
+"your instructions: what to compare, where to look and what to do with the "
+"copies."
+msgstr ""
+"le tue istruzioni: cosa confrontare, dove cercare e cosa fare con le copie."
+
+#: includes/class-wpedpc-help.php:200
+msgid "Copy (or duplicate):"
+msgstr "Copia (o duplicato):"
+
+#: includes/class-wpedpc-help.php:200
+msgid ""
+"a post that is the same as another one, by title, by content or by both."
+msgstr ""
+"un articolo uguale a un altro, per titolo, per contenuto o per entrambi."
+
+#: includes/class-wpedpc-help.php:201
+msgid "Group:"
+msgstr "Gruppo:"
+
+#: includes/class-wpedpc-help.php:201
+msgid ""
+"all the posts that are the same as each other. One stays, the rest are "
+"copies."
+msgstr "tutti gli articoli uguali tra loro. Uno resta, gli altri sono copie."
+
+#: includes/class-wpedpc-help.php:202
+msgid "Scan:"
+msgstr "Scansione:"
+
+#: includes/class-wpedpc-help.php:202
+msgid "look for copies and show them. It never removes anything."
+msgstr "cercare le copie e mostrarle. Non rimuove mai nulla."
+
+#: includes/class-wpedpc-help.php:203
+msgid "remove the copies: to the Trash or permanently, as the rule says."
+msgstr ""
+"rimuovere le copie: nel cestino o definitivamente, come dice la regola."
+
+#: includes/class-wpedpc-help.php:204
+msgid "Run:"
+msgstr "Esecuzione:"
+
+#: includes/class-wpedpc-help.php:204
+msgid "one clean-up, started by you (Manual) or by the schedule (Scheduled)."
+msgstr ""
+"una pulizia, avviata da te (Manuale) o dalla pianificazione (Programmata)."
+
+#: includes/class-wpedpc-help.php:205
+msgid "Trash:"
+msgstr "Cestino:"
+
+#: includes/class-wpedpc-help.php:205
+msgid "the WordPress recycle bin. Posts there can be restored."
+msgstr ""
+"il cestino di WordPress. Gli articoli che contiene possono essere "
+"ripristinati."
+
+#: includes/class-wpedpc-help.php:213
+msgid "The 3 steps"
+msgstr "I 3 passaggi"
+
+#: includes/class-wpedpc-help.php:214
+msgid ""
+"A rule is made in three steps. You can go back to any step at any time with "
+"the numbers at the top."
+msgstr ""
+"Una regola si crea in tre passaggi. Puoi tornare a qualsiasi passaggio in "
+"ogni momento con i numeri in alto."
+
+#: includes/class-wpedpc-help.php:216
+msgid "What to compare:"
+msgstr "Cosa confrontare:"
+
+#: includes/class-wpedpc-help.php:216
+msgid ""
+"you choose what makes two posts “the same”, where to look, which copy stays "
+"and what happens to the others. Click “Save” to keep the rule, or “Scan” to "
+"save it and see the results."
+msgstr ""
+"scegli cosa rende due articoli “uguali”, dove cercare, quale copia resta e "
+"cosa succede alle altre. Fai clic su “Salva” per conservare la regola, o su "
+"“Scansiona” per salvarla e vedere i risultati."
+
+#: includes/class-wpedpc-help.php:217
+msgid "Review:"
+msgstr "Controlla:"
+
+#: includes/class-wpedpc-help.php:217
+msgid ""
+"the list of what was found. Nothing has been removed yet. Here you can "
+"untick posts, keep a different copy or skip one."
+msgstr ""
+"l'elenco di ciò che è stato trovato. Non è stato ancora rimosso nulla. Qui "
+"puoi deselezionare articoli, mantenere un'altra copia o saltarne una."
+
+#: includes/class-wpedpc-help.php:218
+msgid "a summary and the button that removes the selected posts right away."
+msgstr ""
+"un riepilogo e il pulsante che rimuove subito gli articoli selezionati."
+
+#: includes/class-wpedpc-help.php:220
+msgid ""
+"If the rule has a schedule, you do not have to clean up now: “Save and "
+"close” saves the rule and goes back to the list, and the next automatic run "
+"does the work."
+msgstr ""
+"Se la regola ha una pianificazione, non devi pulire adesso: “Salva e chiudi” "
+"salva la regola e torna all'elenco, e la prossima esecuzione automatica fa "
+"il lavoro."
+
+#: includes/class-wpedpc-help.php:221
+msgid ""
+"You create “Repeated news”, compare by title, click “Scan”, see 12 copies in "
+"5 groups, untick one you want to keep, go to step 3 and click “Move 11 "
+"copies to Trash”."
+msgstr ""
+"Crei “Notizie ripetute”, confronti per titolo, fai clic su “Scansiona”, vedi "
+"12 copie in 5 gruppi, ne deselezioni una che vuoi mantenere, vai al "
+"passaggio 3 e fai clic su “Sposta 11 copie nel cestino”."
+
+#: includes/class-wpedpc-help.php:226
+msgid ""
+"First choose what the rule removes. Without add-ons, it removes duplicate "
+"posts. With WP Delete Post Copies PRO you can also choose “Old posts”, which "
+"removes posts older than a date."
+msgstr ""
+"Prima scegli cosa rimuove la regola. Senza add-on, rimuove gli articoli "
+"duplicati. Con WP Delete Post Copies PRO puoi scegliere anche “Articoli "
+"vecchi”, che rimuove gli articoli precedenti a una data."
+
+#: includes/class-wpedpc-help.php:227 includes/meta-boxes-campaign.php:804
+msgid "What counts as a duplicate"
+msgstr "Cosa conta come duplicato"
+
+#: includes/class-wpedpc-help.php:229
+msgid "Same title:"
+msgstr "Stesso titolo:"
+
+#: includes/class-wpedpc-help.php:229
+msgid ""
+"posts with exactly the same title, even if the text is different. The most "
+"common choice for feeds."
+msgstr ""
+"articoli con esattamente lo stesso titolo, anche se il testo è diverso. La "
+"scelta più comune per i feed."
+
+#: includes/class-wpedpc-help.php:230
+msgid "Same content:"
+msgstr "Stesso contenuto:"
+
+#: includes/class-wpedpc-help.php:230
+msgid "posts with exactly the same text, even if the titles are different."
+msgstr ""
+"articoli con esattamente lo stesso testo, anche se i titoli sono diversi."
+
+#: includes/class-wpedpc-help.php:231
+msgid "Same title and content:"
+msgstr "Stesso titolo e contenuto:"
+
+#: includes/class-wpedpc-help.php:231
+msgid ""
+"only exact copies. The safest choice: it finds fewer posts, but never two "
+"different posts."
+msgstr ""
+"solo copie esatte. La scelta più sicura: trova meno articoli, ma mai due "
+"articoli diversi."
+
+#: includes/class-wpedpc-help.php:233
+msgid ""
+"“Ignore capitalization and extra spaces” treats “Big News” and “big  news ” "
+"as the same title."
+msgstr ""
+"“Ignora maiuscole e spazi in più” considera “Grande Notizia” e “grande  "
+"notizia ” come lo stesso titolo."
+
+#: includes/class-wpedpc-help.php:234
+msgid ""
+"“Rain in Madrid” (Monday) and “Rain in Madrid” (Tuesday) with different "
+"text: “Same title” finds them, “Same title and content” does not."
+msgstr ""
+"“Pioggia a Madrid” (lunedì) e “Pioggia a Madrid” (martedì) con testo "
+"diverso: “Stesso titolo” li trova, “Stesso titolo e contenuto” no."
+
+#: includes/class-wpedpc-help.php:235 includes/meta-boxes-campaign.php:748
+msgid "What to compare"
+msgstr "Cosa confrontare"
+
+#: includes/class-wpedpc-help.php:239 includes/meta-boxes-campaign.php:826
+msgid "Which copy stays"
+msgstr "Quale copia resta"
+
+#: includes/class-wpedpc-help.php:240
+msgid ""
+"In each group, one post stays and the others are removed. You choose which "
+"one stays:"
+msgstr ""
+"In ogni gruppo un articolo resta e gli altri vengono rimossi. Scegli tu "
+"quale resta:"
+
+#: includes/class-wpedpc-help.php:242
+msgid "The oldest post:"
+msgstr "L'articolo più vecchio:"
+
+#: includes/class-wpedpc-help.php:242
+msgid ""
+"the first one published. Good to keep the original link that Google already "
+"knows."
+msgstr ""
+"il primo pubblicato. Utile per mantenere il link originale che Google "
+"conosce già."
+
+#: includes/class-wpedpc-help.php:243
+msgid "The newest post:"
+msgstr "L'articolo più recente:"
+
+#: includes/class-wpedpc-help.php:243
+msgid "the last one published."
+msgstr "l'ultimo pubblicato."
+
+#: includes/class-wpedpc-help.php:244
+msgid "The most recently edited post:"
+msgstr "L'articolo modificato più di recente:"
+
+#: includes/class-wpedpc-help.php:244
+msgid "the one someone changed last, probably the most up to date."
+msgstr ""
+"quello che qualcuno ha modificato per ultimo, probabilmente il più "
+"aggiornato."
+
+#: includes/class-wpedpc-help.php:245
+msgid "The post with most comments:"
+msgstr "L'articolo con più commenti:"
+
+#: includes/class-wpedpc-help.php:245
+msgid "so you do not lose the conversation."
+msgstr "così non perdi la conversazione."
+
+#: includes/class-wpedpc-help.php:246
+msgid "The post with a featured image:"
+msgstr "L'articolo con un'immagine in evidenza:"
+
+#: includes/class-wpedpc-help.php:246
+msgid "keeps the copy that has a picture."
+msgstr "mantiene la copia che ha un'immagine."
+
+#: includes/class-wpedpc-help.php:248
+msgid ""
+"Three copies of “Summer sale”: one from May with 8 comments, two from June "
+"without comments. With “The post with most comments”, the May post stays and "
+"the two June posts go."
+msgstr ""
+"Tre copie di “Saldi estivi”: una di maggio con 8 commenti, due di giugno "
+"senza commenti. Con “L'articolo con più commenti” resta quello di maggio e i "
+"due di giugno spariscono."
+
+#: includes/class-wpedpc-help.php:249
+msgid ""
+"In step 2 you can still choose another copy in any group with “Keep this "
+"one”."
+msgstr ""
+"Nel passaggio 2 puoi ancora scegliere un'altra copia in qualsiasi gruppo con "
+"“Mantieni questo”."
+
+#: includes/class-wpedpc-help.php:254 includes/meta-boxes-campaign.php:796
+msgid "Where to look"
+msgstr "Dove cercare"
+
+#: includes/class-wpedpc-help.php:256
+msgid "Post types:"
+msgstr "Tipi di contenuto:"
+
+#: includes/class-wpedpc-help.php:256
+msgid ""
+"posts, pages, products… The number next to each one is how many are "
+"published. Internal types are hidden behind “Show internal types” because "
+"you rarely need them."
+msgstr ""
+"articoli, pagine, prodotti… Il numero accanto a ciascuno indica quanti sono "
+"pubblicati. I tipi interni sono nascosti dietro “Mostra i tipi interni” "
+"perché servono raramente."
+
+#: includes/class-wpedpc-help.php:257
+msgid "Statuses:"
+msgstr "Stati:"
+
+#: includes/class-wpedpc-help.php:257
+msgid ""
+"published, drafts, scheduled, pending or private. Only posts in the ticked "
+"statuses are checked."
+msgstr ""
+"pubblicati, bozze, programmati, in attesa o privati. Vengono controllati "
+"solo gli articoli negli stati selezionati."
+
+#: includes/class-wpedpc-help.php:258
+msgid "Categories:"
+msgstr "Categorie:"
+
+#: includes/class-wpedpc-help.php:258
+msgid ""
+"“All categories” or only some. With “only some”, a post must be in one of "
+"them to be checked."
+msgstr ""
+"“Tutte le categorie” o solo alcune. Con solo alcune, un articolo deve essere "
+"in una di esse per essere controllato."
+
+#: includes/class-wpedpc-help.php:259
+msgid "Never touch these posts:"
+msgstr "Non toccare mai questi articoli:"
+
+#: includes/class-wpedpc-help.php:259
+msgid "type a title and pick the post. This rule will never remove it."
+msgstr ""
+"scrivi un titolo e scegli l'articolo. Questa regola non lo rimuoverà mai."
+
+#: includes/class-wpedpc-help.php:261
+msgid ""
+"Your feeds only write in the “News” category. Choose “only some categories” "
+"and tick “News”: the rule will not look at the rest of your blog."
+msgstr ""
+"I tuoi feed scrivono solo nella categoria “Notizie”. Scegli “Solo articoli "
+"in queste categorie” e seleziona “Notizie”: la regola non guarderà il resto "
+"del tuo blog."
+
+#: includes/class-wpedpc-help.php:266
+msgid "Trash or delete"
+msgstr "Cestino o eliminazione"
+
+#: includes/class-wpedpc-help.php:268
+msgid "Move to Trash (recommended):"
+msgstr "Sposta nel cestino (consigliato):"
+
+#: includes/class-wpedpc-help.php:268
+msgid ""
+"the copies go to the WordPress Trash. You can restore them from there or "
+"from History for 30 days."
+msgstr ""
+"le copie vanno nel cestino di WordPress. Puoi ripristinarle da lì o dalla "
+"cronologia per 30 giorni."
+
+#: includes/class-wpedpc-help.php:269
+msgid "Delete permanently:"
+msgstr "Elimina definitivamente:"
+
+#: includes/class-wpedpc-help.php:269
+msgid ""
+"the copies, their comments and their custom fields are erased at once. There "
+"is no way back."
+msgstr ""
+"le copie, i loro commenti e i loro campi personalizzati vengono cancellati "
+"subito. Non si torna indietro."
+
+#: includes/class-wpedpc-help.php:271 includes/meta-boxes-campaign.php:858
+msgid "Attached files"
+msgstr "File allegati"
+
+#: includes/class-wpedpc-help.php:272
+msgid ""
+"Only with “Delete permanently” you can also delete the files (images, PDFs…) "
+"attached to the removed copies. A file that another post still uses is never "
+"deleted, and History tells you which files went and which stayed."
+msgstr ""
+"Solo con “Elimina definitivamente” puoi eliminare anche i file (immagini, "
+"PDF…) allegati alle copie rimosse. Un file ancora usato da un altro articolo "
+"non viene mai eliminato, e la cronologia ti dice quali file sono stati "
+"eliminati e quali sono rimasti."
+
+#: includes/class-wpedpc-help.php:273
+msgid ""
+"“Advanced” can also delete images found inside the text of the removed "
+"copies, only if they are in your uploads folder and nobody else uses them."
+msgstr ""
+"“Avanzate” può eliminare anche le immagini trovate nel testo delle copie "
+"rimosse, solo se sono nella tua cartella dei caricamenti e nessun altro le "
+"usa."
+
+#: includes/class-wpedpc-help.php:274
+msgid ""
+"A copy has photo.jpg attached and the kept post uses logo.png, which the "
+"copy also shows. With “Delete files attached only to the removed posts”, "
+"photo.jpg is deleted and logo.png stays."
+msgstr ""
+"Una copia ha foto.jpg allegata e l'articolo mantenuto usa logo.png, che "
+"anche la copia mostra. Con “Elimina i file allegati solo agli articoli "
+"rimossi”, foto.jpg viene eliminata e logo.png resta."
+
+#: includes/class-wpedpc-help.php:279 includes/meta-boxes-campaign.php:1102
+msgid "Run automatically"
+msgstr "Esegui automaticamente"
+
+#: includes/class-wpedpc-help.php:280
+msgid ""
+"Switch on “Run automatically” and choose when. The preview under the options "
+"shows, in words, when the next runs will be."
+msgstr ""
+"Attiva “Esegui automaticamente” e scegli quando. L'anteprima sotto le "
+"opzioni mostra, a parole, quando saranno le prossime esecuzioni."
+
+#: includes/class-wpedpc-help.php:282
+msgid "At regular intervals:"
+msgstr "A intervalli regolari:"
+
+#: includes/class-wpedpc-help.php:282
+msgid "for example every 30 minutes or every 6 hours."
+msgstr "per esempio ogni 30 minuti o ogni 6 ore."
+
+#: includes/class-wpedpc-help.php:283
+msgid "On certain days of the week:"
+msgstr "In certi giorni della settimana:"
+
+#: includes/class-wpedpc-help.php:283
+msgid ""
+"tick the days and add up to 4 times. Example: Monday to Friday at 03:00."
+msgstr ""
+"seleziona i giorni e aggiungi fino a 4 orari. Esempio: dal lunedì al venerdì "
+"alle 03:00."
+
+#: includes/class-wpedpc-help.php:284
+msgid "Once a month:"
+msgstr "Una volta al mese:"
+
+#: includes/class-wpedpc-help.php:284
+msgid "a day of the month and a time. Example: day 1 at 02:30."
+msgstr "un giorno del mese e un orario. Esempio: giorno 1 alle 02:30."
+
+#: includes/class-wpedpc-help.php:285
+msgid "Advanced:"
+msgstr "Avanzate:"
+
+#: includes/class-wpedpc-help.php:285
+msgid ""
+"a cron expression, for people who know them. Example: “0 3 * * 1-5” means "
+"03:00 from Monday to Friday."
+msgstr ""
+"un'espressione cron, per chi le conosce. Esempio: “0 3 * * 1-5” significa "
+"03:00 dal lunedì al venerdì."
+
+#: includes/class-wpedpc-help.php:287
+msgid ""
+"Automatic runs follow the saved rule: what to compare, which copy stays and "
+"Trash or delete. They do not use the posts you untick in step 2. To keep a "
+"post forever, add it to “Never touch these posts”."
+msgstr ""
+"Le esecuzioni automatiche seguono la regola salvata: cosa confrontare, quale "
+"copia resta e cestino o eliminazione. Non usano gli articoli che deselezioni "
+"nel passaggio 2. Per mantenere un articolo per sempre, aggiungilo a “Non "
+"toccare mai questi articoli”."
+
+#: includes/class-wpedpc-help.php:288
+msgid ""
+"WordPress runs scheduled tasks when someone visits the site. On a site with "
+"very few visits, a run may start a little late."
+msgstr ""
+"WordPress esegue le attività programmate quando qualcuno visita il sito. Su "
+"un sito con pochissime visite, un'esecuzione può iniziare un po' in ritardo."
+
+#: includes/class-wpedpc-help.php:293 includes/meta-boxes-campaign.php:897
+msgid "Step 2: Review"
+msgstr "Passaggio 2: Controlla"
+
+#: includes/class-wpedpc-help.php:294
+msgid "Here you see every group of copies. Nothing is removed until step 3."
+msgstr ""
+"Qui vedi tutti i gruppi di copie. Non viene rimosso nulla fino al passaggio "
+"3."
+
+#: includes/class-wpedpc-help.php:296
+msgid "Checkbox of a group:"
+msgstr "Casella di un gruppo:"
+
+#: includes/class-wpedpc-help.php:296
+msgid "untick it to leave that whole group as it is."
+msgstr "deselezionala per lasciare tutto quel gruppo com'è."
+
+#: includes/class-wpedpc-help.php:297
+msgid "Keep this one:"
+msgstr "Mantieni questo:"
+
+#: includes/class-wpedpc-help.php:297
+msgid "makes that post the one that stays in its group."
+msgstr "fa di quell'articolo quello che resta nel suo gruppo."
+
+#: includes/class-wpedpc-help.php:298
+msgid "Skip:"
+msgstr "Salta:"
+
+#: includes/class-wpedpc-help.php:298
+msgid "leaves one copy alone this time."
+msgstr "lascia in pace una copia per questa volta."
+
+#: includes/class-wpedpc-help.php:299
+msgid "View:"
+msgstr "Visualizza:"
+
+#: includes/class-wpedpc-help.php:299
+msgid "opens the post in a new tab, to compare."
+msgstr "apre l'articolo in una nuova scheda, per confrontare."
+
+#: includes/class-wpedpc-help.php:300
+msgid "Filter by title:"
+msgstr "Filtra per titolo:"
+
+#: includes/class-wpedpc-help.php:300
+msgid "type a few words or a post ID to find a group quickly."
+msgstr ""
+"scrivi alcune parole o l'ID di un articolo per trovare rapidamente un gruppo."
+
+#: includes/class-wpedpc-help.php:301
+msgid "Save and close:"
+msgstr "Salva e chiudi:"
+
+#: includes/class-wpedpc-help.php:301
+msgid ""
+"saves the rule and goes back to the list without cleaning up. If the rule "
+"runs on a schedule and you unticked posts, it offers to protect them so the "
+"automatic run keeps them."
+msgstr ""
+"salva la regola e torna all'elenco senza pulire. Se la regola ha una "
+"pianificazione e hai deselezionato degli articoli, propone di proteggerli "
+"così l'esecuzione automatica li mantiene."
+
+#: includes/class-wpedpc-help.php:303
+msgid ""
+"In the group “Weekly menu” the rule keeps the oldest post, but you prefer "
+"the newest one because it has the new prices. Click “Keep this one” on the "
+"newest post."
+msgstr ""
+"Nel gruppo “Menu della settimana” la regola mantiene l'articolo più vecchio, "
+"ma tu preferisci il più recente perché ha i prezzi nuovi. Fai clic su "
+"“Mantieni questo” sull'articolo più recente."
+
+#: includes/class-wpedpc-help.php:310
+msgid "Reading History"
+msgstr "Come leggere la cronologia"
+
+#: includes/class-wpedpc-help.php:311
+msgid ""
+"Every clean-up of every rule is listed here, the newest first. Each line is "
+"one run."
+msgstr ""
+"Qui è elencata ogni pulizia di ogni regola, dalla più recente. Ogni riga è "
+"un'esecuzione."
+
+#: includes/class-wpedpc-help.php:313
+msgid "When:"
+msgstr "Quando:"
+
+#: includes/class-wpedpc-help.php:313
+msgid "click the date to open the list of posts of that run."
+msgstr ""
+"fai clic sulla data per aprire l'elenco degli articoli di quell'esecuzione."
+
+#: includes/class-wpedpc-help.php:314
+msgid "Started by:"
+msgstr "Avviata da:"
+
+#: includes/class-wpedpc-help.php:314
+msgid ""
+"“Manual” if a person clicked the button, “Scheduled” if the rule ran by "
+"itself."
+msgstr ""
+"“Manuale” se una persona ha fatto clic sul pulsante, “Programmata” se la "
+"regola è stata eseguita da sola."
+
+#: includes/class-wpedpc-help.php:315
+msgid "Result:"
+msgstr "Risultato:"
+
+#: includes/class-wpedpc-help.php:315
+msgid ""
+"green “Completed”, gray “Nothing to clean up”, yellow “Stopped” or red with "
+"the number of errors."
+msgstr ""
+"verde “Completata”, grigio “Niente da pulire”, giallo “Interrotta” o rosso "
+"con il numero di errori."
+
+#: includes/class-wpedpc-help.php:316
+msgid "Removed:"
+msgstr "Rimossi:"
+
+#: includes/class-wpedpc-help.php:316
+msgid ""
+"how many posts went to the Trash or were deleted, and how many attached "
+"files were deleted."
+msgstr ""
+"quanti articoli sono andati nel cestino o sono stati eliminati, e quanti "
+"file allegati sono stati eliminati."
+
+#: includes/class-wpedpc-help.php:317
+msgid "Took:"
+msgstr "Durata:"
+
+#: includes/class-wpedpc-help.php:317
+msgid "how long the run lasted."
+msgstr "quanto è durata l'esecuzione."
+
+#: includes/class-wpedpc-help.php:319
+msgid ""
+"Inside a run, each post shows its title, the post it was a copy of, the "
+"files deleted or kept with it, and its state today (In Trash, Restored, "
+"Deleted…)."
+msgstr ""
+"Dentro un'esecuzione, ogni articolo mostra il suo titolo, l'articolo di cui "
+"era copia, i file eliminati o mantenuti con esso e il suo stato attuale (Nel "
+"cestino, Ripristinato, Eliminato…)."
+
+#: includes/class-wpedpc-help.php:320
+msgid ""
+"Use the filters at the top to see only one rule or only the runs with errors."
+msgstr ""
+"Usa i filtri in alto per vedere solo una regola o solo le esecuzioni con "
+"errori."
+
+#: includes/class-wpedpc-help.php:325
+msgid "Undo a clean-up"
+msgstr "Annullare una pulizia"
+
+#: includes/class-wpedpc-help.php:326
+msgid ""
+"Posts that went to the Trash can come back. Open the run, find the post and "
+"click “Restore”. It goes back to the state it had before (published, draft…)."
+msgstr ""
+"Gli articoli finiti nel cestino possono tornare. Apri l'esecuzione, trova "
+"l'articolo e fai clic su “Ripristina”. Torna allo stato che aveva prima "
+"(pubblicato, bozza…)."
+
+#: includes/class-wpedpc-help.php:328
+msgid "“In Trash”: it can be restored."
+msgstr "“Nel cestino”: può essere ripristinato."
+
+#: includes/class-wpedpc-help.php:329
+msgid "“Restored”: it is back on your site."
+msgstr "“Ripristinato”: è di nuovo nel tuo sito."
+
+#: includes/class-wpedpc-help.php:330
+msgid ""
+"“Deleted” or “Trash emptied”: it is gone for good. Only a backup of your "
+"site can bring it back."
+msgstr ""
+"“Eliminato” o “Cestino svuotato”: è sparito per sempre. Solo un backup del "
+"tuo sito può riportarlo indietro."
+
+#: includes/class-wpedpc-help.php:332
+msgid ""
+"Yesterday a rule moved 40 copies to the Trash and today you notice one of "
+"them was a different event with the same name. Open yesterday’s run, find it "
+"and click “Restore”. Then add it to “Never touch these posts” in that rule."
+msgstr ""
+"Ieri una regola ha spostato 40 copie nel cestino e oggi noti che una di esse "
+"era un evento diverso con lo stesso nome. Apri l'esecuzione di ieri, trovala "
+"e fai clic su “Ripristina”. Poi aggiungila a “Non toccare mai questi "
+"articoli” in quella regola."
+
+#: includes/class-wpedpc-help.php:337
+msgid "CSV report"
+msgstr "Rapporto CSV"
+
+#: includes/class-wpedpc-help.php:338
+msgid ""
+"“Download CSV” saves the history as a spreadsheet file that opens in Excel, "
+"Google Sheets or LibreOffice. There is one for all the history (top of this "
+"page) and one per run (inside each run)."
+msgstr ""
+"“Scarica CSV” salva la cronologia come foglio di calcolo che si apre in "
+"Excel, Google Sheets o LibreOffice. Ce n'è uno per tutta la cronologia (in "
+"alto in questa pagina) e uno per ogni esecuzione (dentro ciascuna "
+"esecuzione)."
+
+#: includes/class-wpedpc-help.php:339
+msgid ""
+"Each line is one removed post: date, rule, who started it, post ID and "
+"title, the post that was kept, the result, its state today, and the files "
+"deleted or kept with it."
+msgstr ""
+"Ogni riga è un articolo rimosso: data, regola, chi l'ha avviata, ID e titolo "
+"dell'articolo, l'articolo mantenuto, il risultato, il suo stato attuale e i "
+"file eliminati o mantenuti con esso."
+
+#: includes/class-wpedpc-help.php:340
+msgid ""
+"Your client asks what was removed last month. Download the CSV, filter by "
+"date in your spreadsheet and send it."
+msgstr ""
+"Il tuo cliente chiede cosa è stato rimosso il mese scorso. Scarica il CSV, "
+"filtra per data nel foglio di calcolo e invialo."
+
+#: includes/class-wpedpc-help.php:347
+msgid "Protected posts"
+msgstr "Articoli protetti"
+
+#: includes/class-wpedpc-help.php:348
+msgid ""
+"“Posts no rule may touch” is a list of posts that no rule will ever remove, "
+"not even a scheduled one."
+msgstr ""
+"“Articoli che nessuna regola può toccare” è un elenco di articoli che "
+"nessuna regola rimuoverà mai, nemmeno una programmata."
+
+#: includes/class-wpedpc-help.php:350
+msgid "Click the box and type part of a title."
+msgstr "Fai clic nel riquadro e scrivi parte di un titolo."
+
+#: includes/class-wpedpc-help.php:351
+msgid "Pick the post from the list. You can add as many as you want."
+msgstr "Scegli l'articolo dall'elenco. Puoi aggiungerne quanti ne vuoi."
+
+#: includes/class-wpedpc-help.php:352
+msgid "Click “Save Changes”."
+msgstr "Fai clic su “Salva le modifiche”."
+
+#: includes/class-wpedpc-help.php:354
+msgid ""
+"To take a post off the list, click the small × next to its name and save."
+msgstr ""
+"Per togliere un articolo dall'elenco, fai clic sulla piccola × accanto al "
+"suo nome e salva."
+
+#: includes/class-wpedpc-help.php:355
+msgid ""
+"Your front page, your posts page and your privacy policy page are always "
+"protected, so you do not need to add them."
+msgstr ""
+"La tua home page, la pagina articoli e la pagina della privacy policy sono "
+"sempre protette, quindi non devi aggiungerle."
+
+#: includes/class-wpedpc-help.php:356
+msgid ""
+"You have “Terms of service” and an old draft with the same title. Add “Terms "
+"of service” here and every rule will skip it."
+msgstr ""
+"Hai “Termini di servizio” e una vecchia bozza con lo stesso titolo. Aggiungi "
+"“Termini di servizio” qui e ogni regola la salterà."
+
+#: includes/class-wpedpc-help.php:357
+msgid ""
+"To protect a post from only one rule, use “Never touch these posts” inside "
+"that rule instead."
+msgstr ""
+"Per proteggere un articolo da una sola regola, usa invece “Non toccare mai "
+"questi articoli” dentro quella regola."
+
+#: includes/class-wpedpc-help.php:362
+msgid "Removing the plugin"
+msgstr "Rimuovere il plugin"
+
+#: includes/class-wpedpc-help.php:363
+msgid ""
+"Deactivating the plugin never deletes anything: your rules and their history "
+"wait for you."
+msgstr ""
+"Disattivare il plugin non elimina mai nulla: le tue regole e la loro "
+"cronologia ti aspettano."
+
+#: includes/class-wpedpc-help.php:364
+msgid ""
+"“Delete all rules, history and settings” only matters when you delete the "
+"plugin from the Plugins screen:"
+msgstr ""
+"“Elimina tutte le regole, la cronologia e le impostazioni” conta solo quando "
+"elimini il plugin dalla schermata Plugin:"
+
+#: includes/class-wpedpc-help.php:366
+msgid ""
+"Unticked (default): the plugin files are deleted, your rules and history "
+"stay in the database, ready if you install it again."
+msgstr ""
+"Non selezionata (predefinito): i file del plugin vengono eliminati, le "
+"regole e la cronologia restano nel database, pronte se lo installi di nuovo."
+
+#: includes/class-wpedpc-help.php:367
+msgid ""
+"Ticked: the rules, the history and the settings of this plugin are deleted "
+"too. Your posts are not touched."
+msgstr ""
+"Selezionata: vengono eliminate anche le regole, la cronologia e le "
+"impostazioni di questo plugin. I tuoi articoli non vengono toccati."
+
+#: includes/class-wpedpc-help.php:369
+msgid ""
+"Saving this page with the box ticked does not delete anything by itself."
+msgstr ""
+"Salvare questa pagina con la casella selezionata non elimina nulla di per sé."
+
+#: includes/class-wpedpc-help.php:374 includes/settings/display-settings.php:23
+msgid "License"
+msgstr "Licenza"
+
+#: includes/class-wpedpc-help.php:375
+msgid ""
+"This tab is for add-ons you bought, like WP Delete Post Copies PRO. The free "
+"plugin does not need a license."
+msgstr ""
+"Questa scheda è per gli add-on che hai acquistato, come WP Delete Post "
+"Copies PRO. Il plugin gratuito non ha bisogno di licenza."
+
+#: includes/class-wpedpc-help.php:377
+msgid ""
+"Copy the license key from your purchase email or from your account on "
+"etruel.com."
+msgstr ""
+"Copia la chiave della licenza dall'email di acquisto o dal tuo account su "
+"etruel.com."
+
+#: includes/class-wpedpc-help.php:378
+msgid "Paste it in the field of the add-on and click to activate it."
+msgstr "Incollala nel campo dell'add-on e fai clic per attivarla."
+
+#: includes/class-wpedpc-help.php:379
+msgid ""
+"With an active license you get updates of the add-on in the Plugins screen, "
+"like any other plugin."
+msgstr ""
+"Con una licenza attiva ricevi gli aggiornamenti dell'add-on nella schermata "
+"Plugin, come qualsiasi altro plugin."
+
+#: includes/class-wpedpc-help.php:381
+msgid ""
+"Moving to a new site? Deactivate the license here first, then activate it on "
+"the new site."
+msgstr ""
+"Ti sposti su un nuovo sito? Disattiva prima la licenza qui, poi attivala sul "
+"nuovo sito."
+
+#: includes/class-wpedpc-help.php:391
+msgid "More help"
+msgstr "Altro aiuto"
+
+#: includes/class-wpedpc-help.php:392
+msgid "Plugin page"
+msgstr "Pagina del plugin"
+
+#: includes/class-wpedpc-help.php:393
+msgid "Support forum"
+msgstr "Forum di supporto"
+
+#: includes/class-wpedpc-help.php:394
+msgid "History of all rules"
+msgstr "Cronologia di tutte le regole"
+
+#: includes/class-wpedpc-schedule.php:122
+msgid ""
+"A cron expression has 5 parts separated by spaces: minute, hour, day of the "
+"month, month and day of the week."
+msgstr ""
+"Un'espressione cron ha 5 parti separate da spazi: minuto, ora, giorno del "
+"mese, mese e giorno della settimana."
+
+#: includes/class-wpedpc-schedule.php:137
+msgid "The %1$s part (“%2$s”) is not valid."
+msgstr "La parte “%1$s” (“%2$s”) non è valida."
+
+#: includes/class-wpedpc-schedule.php:159
+msgid "The %1$s must be between %2$d and %3$d."
+msgstr "Il valore di “%1$s” deve essere compreso tra %2$d e %3$d."
+
+#: includes/class-wpedpc-schedule.php:209
+msgid "This schedule never runs (for example, 31 February)."
+msgstr ""
+"Questa pianificazione non viene mai eseguita (per esempio, il 31 febbraio)."
+
+#: includes/class-wpedpc-schedule.php:317
+msgid "%1$s, at minute %2$d"
+msgstr "%1$s, al minuto %2$d"
+
+#: includes/class-wpedpc-schedule.php:331
+msgid "%s time a day"
+msgid_plural "%s times a day"
+msgstr[0] "%s volta al giorno"
+msgstr[1] "%s volte al giorno"
+
+#: includes/class-wpedpc-schedule.php:338
+msgid "on weekdays"
+msgstr "dal lunedì al venerdì"
+
+#: includes/class-wpedpc-schedule.php:340
+msgid "on weekends"
+msgstr "nei fine settimana"
+
+#: includes/class-wpedpc-schedule.php:347
+msgid "on %l"
+msgstr "ogni %l"
+
+#: includes/class-wpedpc-schedule.php:353
+msgid "on day %l of the month"
+msgid_plural "on days %l of the month"
+msgstr[0] "il giorno %l del mese"
+msgstr[1] "i giorni %l del mese"
+
+#: includes/class-wpedpc-schedule.php:357
+msgid "%1$s or %2$s"
+msgstr "%1$s o %2$s"
+
+#: includes/class-wpedpc-schedule.php:368
+msgid "in %l"
+msgstr "a %l"
+
+#: includes/class-wpedpc-schedule.php:374
+msgid "%1$s at %2$s"
+msgstr "%1$s alle %2$s"
+
+#: includes/class-wpedpc-schedule.php:377
+msgid "every day at %s"
+msgstr "ogni giorno alle %s"
+
+#: includes/class-wpedpc-schedule.php:381
+#: includes/class-wpedpc-schedule.php:385
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"
+
+#: includes/class-wpedpc-schedule.php:515
+msgid "Choose how often the rule runs."
+msgstr "Scegli ogni quanto viene eseguita la regola."
+
+#: includes/class-wpedpc-schedule.php:533
+msgid "Choose a day of the month between 1 and 28."
+msgstr "Scegli un giorno del mese tra 1 e 28."
+
+#: includes/class-wpedpc-schedule.php:546
+msgid "Choose at least one day."
+msgstr "Scegli almeno un giorno."
+
+#: includes/class-wpedpc-schedule.php:572
+msgid "Enter the times as hours and minutes, for example 03:00."
+msgstr "Inserisci gli orari con ore e minuti, per esempio 03:00."
+
+#: includes/class-wpedpc-schedule.php:575
+msgid "All the times must use the same minutes, for example 09:30 and 18:30."
+msgstr ""
+"Tutti gli orari devono usare gli stessi minuti, per esempio 09:30 e 18:30."
+
+#: includes/class-wpedpc-schedule.php:582
+msgid "Enter at least one time."
+msgstr "Inserisci almeno un orario."
+
+#: includes/class-wpedpc-schedule.php:586
+msgid "Use at most %d times a day."
+msgstr "Usa al massimo %d orari al giorno."
+
+#: includes/class-wpedpc-schedule.php:609
+msgid ""
+"Rules are checked every 5 minutes, so the shortest interval is 5 minutes."
+msgstr ""
+"Le regole vengono controllate ogni 5 minuti, quindi l'intervallo più breve è "
+"di 5 minuti."
+
+#: includes/class-wpedpc-schedule.php:68 includes/class-wpedpc-schedule.php:306
+msgid "Every %s minute"
+msgid_plural "Every %s minutes"
+msgstr[0] "Ogni %s minuto"
+msgstr[1] "Ogni %s minuti"
+
+#: includes/class-wpedpc-schedule.php:71 includes/class-wpedpc-schedule.php:310
+msgid "Every hour"
+msgstr "Ogni ora"
+
+#: includes/class-wpedpc-schedule.php:74 includes/class-wpedpc-schedule.php:313
+msgid "Every %s hour"
+msgid_plural "Every %s hours"
+msgstr[0] "Ogni %s ora"
+msgstr[1] "Ogni %s ore"
+
+#: includes/class-wpedpc-schedule.php:84
+msgid "minute"
+msgstr "minuto"
+
+#: includes/class-wpedpc-schedule.php:85
+msgid "hour"
+msgstr "ora"
+
+#: includes/class-wpedpc-schedule.php:86
+msgid "day of the month"
+msgstr "giorno del mese"
+
+#: includes/class-wpedpc-schedule.php:87
+msgid "month"
+msgstr "mese"
+
+#: includes/class-wpedpc-schedule.php:88
+msgid "day of the week"
+msgstr "giorno della settimana"
+
+#: includes/class-wpedpc-select2.php:26
+msgid "Insufficient permissions"
+msgstr "Permessi insufficienti"
+
+#: includes/meta-boxes-campaign.php:1027
+msgid "Post status"
+msgstr "Stato dell'articolo"
+
+#: includes/meta-boxes-campaign.php:1028
+msgid "Published"
+msgstr "Pubblicato"
+
+#: includes/meta-boxes-campaign.php:1029
+msgid "More statuses"
+msgstr "Altri stati"
+
+#: includes/meta-boxes-campaign.php:1045
+msgid "Categories"
+msgstr "Categorie"
+
+#: includes/meta-boxes-campaign.php:1046
+msgid "All categories"
+msgstr "Tutte le categorie"
+
+#: includes/meta-boxes-campaign.php:1047
+msgid "Only posts in these categories"
+msgstr "Solo articoli in queste categorie"
+
+#: includes/meta-boxes-campaign.php:1069
+#: includes/settings/wpedpc_settings.php:33
+msgid "Search posts by title"
+msgstr "Cerca articoli per titolo"
+
+#. translators: %s: link to the Settings screen.
+#: includes/meta-boxes-campaign.php:1079
+msgid ""
+"These posts are never removed by this rule. Posts protected in %s are "
+"skipped by every rule, and so are the front page, the posts page and the "
+"privacy policy page."
+msgstr ""
+"Questi articoli non vengono mai rimossi da questa regola. Gli articoli "
+"protetti in %s vengono saltati da ogni regola, così come la home page, la "
+"pagina articoli e la pagina della privacy policy."
+
+#: includes/meta-boxes-campaign.php:1082
+msgid "Advanced: protect by ID"
+msgstr "Avanzate: proteggi per ID"
+
+#: includes/meta-boxes-campaign.php:1083
+msgid "Post IDs separated by commas"
+msgstr "ID degli articoli separati da virgole"
+
+#: includes/meta-boxes-campaign.php:1108
+msgid ""
+"Optional. Automatic runs skip the review step and do what you chose above "
+"for the removed posts."
+msgstr ""
+"Facoltativo. Le esecuzioni automatiche saltano il passaggio di controllo e "
+"fanno ciò che hai scelto sopra per gli articoli rimossi."
+
+#: includes/meta-boxes-campaign.php:1110
+msgid ""
+"The new schedule was not valid, so it was not saved. The rule keeps its "
+"previous schedule, shown below."
+msgstr ""
+"La nuova pianificazione non era valida, quindi non è stata salvata. La "
+"regola mantiene la pianificazione precedente, mostrata sotto."
+
+#: includes/meta-boxes-campaign.php:1114
+msgid "How often"
+msgstr "Ogni quanto"
+
+#: includes/meta-boxes-campaign.php:1116
+msgid "At regular intervals"
+msgstr "A intervalli regolari"
+
+#: includes/meta-boxes-campaign.php:1117
+msgid "On certain days of the week"
+msgstr "In certi giorni della settimana"
+
+#: includes/meta-boxes-campaign.php:1118
+msgid "Once a month"
+msgstr "Una volta al mese"
+
+#: includes/meta-boxes-campaign.php:1119
+msgid "Advanced: cron expression"
+msgstr "Avanzate: espressione cron"
+
+#: includes/meta-boxes-campaign.php:1122
+msgid "Interval"
+msgstr "Intervallo"
+
+#: includes/meta-boxes-campaign.php:1130
+msgid "on day"
+msgstr "il giorno"
+
+#: includes/meta-boxes-campaign.php:1136
+msgid "of every month"
+msgstr "di ogni mese"
+
+#: includes/meta-boxes-campaign.php:1140
+msgid "Days"
+msgstr "Giorni"
+
+#: includes/meta-boxes-campaign.php:1147
+msgid "Every day"
+msgstr "Ogni giorno"
+
+#: includes/meta-boxes-campaign.php:1148
+msgid "Weekdays"
+msgstr "Dal lunedì al venerdì"
+
+#: includes/meta-boxes-campaign.php:1149
+msgid "Weekends"
+msgstr "Fine settimana"
+
+#: includes/meta-boxes-campaign.php:1153
+msgctxt "time of the day"
+msgid "At"
+msgstr "Alle"
+
+#: includes/meta-boxes-campaign.php:1158
+msgid "Remove this time"
+msgstr "Rimuovi questo orario"
+
+#: includes/meta-boxes-campaign.php:1162
+msgid "+ Add a time"
+msgstr "+ Aggiungi un orario"
+
+#: includes/meta-boxes-campaign.php:1165
+msgid "Cron expression"
+msgstr "Espressione cron"
+
+#: includes/meta-boxes-campaign.php:1171
+msgid ""
+"Five parts separated by spaces: minute, hour, day of the month, month and "
+"day of the week. For example, %1$s runs every Monday at 02:30 and %2$s runs "
+"on the 1st and 15th of every month at 06:00."
+msgstr ""
+"Cinque parti separate da spazi: minuto, ora, giorno del mese, mese e giorno "
+"della settimana. Per esempio, %1$s viene eseguita ogni lunedì alle 02:30 e "
+"%2$s il 1° e il 15 di ogni mese alle 06:00."
+
+#. translators: 1: time zone name; 2: link to Settings > General.
+#: includes/meta-boxes-campaign.php:1183
+msgid "Times use the site time zone (%1$s). %2$s"
+msgstr "Gli orari usano il fuso orario del sito (%1$s). %2$s"
+
+#: includes/meta-boxes-campaign.php:1185
+msgid "Change it"
+msgstr "Cambialo"
+
+#: includes/meta-boxes-campaign.php:1192
+msgid "Up to"
+msgstr "Fino a"
+
+#: includes/meta-boxes-campaign.php:1194
+msgid "copies per run"
+msgstr "copie per esecuzione"
+
+#: includes/meta-boxes-campaign.php:184
+msgid "Scanning %s posts…"
+msgstr "Scansione di %s articoli…"
+
+#: includes/meta-boxes-campaign.php:185
+msgid "The scan could not finish."
+msgstr "Non è stato possibile completare la scansione."
+
+#: includes/meta-boxes-campaign.php:186
+msgid "Try again"
+msgstr "Riprova"
+
+#: includes/meta-boxes-campaign.php:187
+msgid "duplicate group"
+msgid_plural "duplicate groups"
+msgstr[0] "gruppo duplicato"
+msgstr[1] "gruppi duplicati"
+
+#: includes/meta-boxes-campaign.php:188
+msgid "extra copy"
+msgid_plural "extra copies"
+msgstr[0] "copia in eccesso"
+msgstr[1] "copie in eccesso"
+
+#: includes/meta-boxes-campaign.php:189
+msgid "attached file"
+msgid_plural "attached files"
+msgstr[0] "file allegato"
+msgstr[1] "file allegati"
+
+#: includes/meta-boxes-campaign.php:190
+msgid "copy to remove"
+msgid_plural "copies to remove"
+msgstr[0] "copia da rimuovere"
+msgstr[1] "copie da rimuovere"
+
+#: includes/meta-boxes-campaign.php:191 includes/meta-boxes-campaign.php:192
+msgid "post to remove"
+msgid_plural "posts to remove"
+msgstr[0] "articolo da rimuovere"
+msgstr[1] "articoli da rimuovere"
+
+#: includes/meta-boxes-campaign.php:193
+msgid "post kept"
+msgid_plural "posts kept"
+msgstr[0] "articolo mantenuto"
+msgstr[1] "articoli mantenuti"
+
+#: includes/meta-boxes-campaign.php:194
+msgid "1 file"
+msgstr "1 file"
+
+#: includes/meta-boxes-campaign.php:196
+msgid "%s files"
+msgstr "%s file"
+
+#: includes/meta-boxes-campaign.php:198
+msgid "Scanned %1$s posts by %2$s in %3$s s."
+msgstr "%1$s articoli scansionati per %2$s in %3$s s."
+
+#: includes/meta-boxes-campaign.php:199
+msgid "title"
+msgstr "titolo"
+
+#: includes/meta-boxes-campaign.php:200
+msgid "content"
+msgstr "contenuto"
+
+#: includes/meta-boxes-campaign.php:201
+msgid "title and content"
+msgstr "titolo e contenuto"
+
+#: includes/meta-boxes-campaign.php:202
+msgid "Scan again"
+msgstr "Scansiona di nuovo"
+
+#: includes/meta-boxes-campaign.php:203
+msgid "Select all"
+msgstr "Seleziona tutto"
+
+#: includes/meta-boxes-campaign.php:204
+msgid "Keep"
+msgstr "Mantieni"
+
+#: includes/meta-boxes-campaign.php:205
+msgid "Remove"
+msgstr "Rimuovi"
+
+#: includes/meta-boxes-campaign.php:206
+msgid "Skipped"
+msgstr "Saltato"
+
+#: includes/meta-boxes-campaign.php:207
+msgid "Skip"
+msgstr "Salta"
+
+#: includes/meta-boxes-campaign.php:208
+msgid "Undo skip"
+msgstr "Non saltare"
+
+#: includes/meta-boxes-campaign.php:209
+msgid "Keep this one"
+msgstr "Mantieni questo"
+
+#: includes/meta-boxes-campaign.php:210
+msgid "View"
+msgstr "Visualizza"
+
+#: includes/meta-boxes-campaign.php:211
+msgid "Filter by title"
+msgstr "Filtra per titolo"
+
+#: includes/meta-boxes-campaign.php:212
+msgid "Expand all"
+msgstr "Espandi tutto"
+
+#: includes/meta-boxes-campaign.php:213
+msgid "Collapse all"
+msgstr "Comprimi tutto"
+
+#: includes/meta-boxes-campaign.php:215
+msgid "%s copy"
+msgid_plural "%s copies"
+msgstr[0] "%s copia"
+msgstr[1] "%s copie"
+
+#: includes/meta-boxes-campaign.php:217
+msgid "keep %1$s, remove %2$s"
+msgstr "mantieni %1$s, rimuovi %2$s"
+
+#: includes/meta-boxes-campaign.php:218
+msgid "No duplicates found with these settings."
+msgstr "Nessun duplicato trovato con queste impostazioni."
+
+#: includes/meta-boxes-campaign.php:219
+msgid "Try comparing by title only, or include more post types or statuses."
+msgstr ""
+"Prova a confrontare solo per titolo, o includi altri tipi di contenuto o "
+"stati."
+
+#: includes/meta-boxes-campaign.php:220
+msgid "Change settings"
+msgstr "Cambia le impostazioni"
+
+#: includes/meta-boxes-campaign.php:221
+msgid "No groups match this filter."
+msgstr "Nessun gruppo corrisponde a questo filtro."
+
+#: includes/meta-boxes-campaign.php:222
+msgid "copy selected"
+msgid_plural "copies selected"
+msgstr[0] "copia selezionata"
+msgstr[1] "copie selezionate"
+
+#: includes/meta-boxes-campaign.php:223
+msgid "post selected"
+msgid_plural "posts selected"
+msgstr[0] "articolo selezionato"
+msgstr[1] "articoli selezionati"
+
+#: includes/meta-boxes-campaign.php:225
+msgid "from %s group"
+msgid_plural "from %s groups"
+msgstr[0] "da %s gruppo"
+msgstr[1] "da %s gruppi"
+
+#: includes/meta-boxes-campaign.php:227
+msgid "Clean up %s copy"
+msgid_plural "Clean up %s copies"
+msgstr[0] "Pulisci %s copia"
+msgstr[1] "Pulisci %s copie"
+
+#: includes/meta-boxes-campaign.php:229
+msgid "Clean up %s post"
+msgid_plural "Clean up %s posts"
+msgstr[0] "Pulisci %s articolo"
+msgstr[1] "Pulisci %s articoli"
+
+#: includes/meta-boxes-campaign.php:231
+msgid "Checked %1$s posts in %3$s s."
+msgstr "%1$s articoli controllati in %3$s s."
+
+#: includes/meta-boxes-campaign.php:232
+msgid "No posts match this rule."
+msgstr "Nessun articolo corrisponde a questa regola."
+
+#: includes/meta-boxes-campaign.php:233
+msgid "Try another date, or include more post types, statuses or categories."
+msgstr ""
+"Prova un'altra data, o includi altri tipi di contenuto, stati o categorie."
+
+#: includes/meta-boxes-campaign.php:234
+msgid "Posts selected by date (PRO)"
+msgstr "Articoli selezionati per data (PRO)"
+
+#: includes/meta-boxes-campaign.php:235
+msgid "These posts were chosen by their date: there is no kept copy."
+msgstr ""
+"Questi articoli sono stati scelti in base alla data: non c'è una copia "
+"mantenuta."
+
+#: includes/meta-boxes-campaign.php:236
+msgid ""
+"These are the first 1,000 posts to remove. Clean them up and scan again to "
+"continue with the rest."
+msgstr ""
+"Questi sono i primi 1.000 articoli da rimuovere. Puliscili e scansiona di "
+"nuovo per continuare con gli altri."
+
+#: includes/meta-boxes-campaign.php:237
+msgid "Page"
+msgstr "Pagina"
+
+#: includes/meta-boxes-campaign.php:238
+msgid "of"
+msgstr "di"
+
+#: includes/meta-boxes-campaign.php:239
+msgid "Previous page"
+msgstr "Pagina precedente"
+
+#: includes/meta-boxes-campaign.php:240
+msgid "Next page"
+msgstr "Pagina successiva"
+
+#: includes/meta-boxes-campaign.php:242
+msgid "%1$s of %2$s"
+msgstr "%1$s di %2$s"
+
+#: includes/meta-boxes-campaign.php:243
+msgid "Moving copies to the Trash…"
+msgstr "Spostamento delle copie nel cestino…"
+
+#: includes/meta-boxes-campaign.php:244
+msgid "Deleting copies permanently…"
+msgstr "Eliminazione definitiva delle copie…"
+
+#: includes/meta-boxes-campaign.php:245
+msgid "Checking which files other posts use…"
+msgstr "Controllo dei file usati da altri articoli…"
+
+#: includes/meta-boxes-campaign.php:246
+msgid "Stop"
+msgstr "Interrompi"
+
+#: includes/meta-boxes-campaign.php:247
+msgid "Stopping after this batch…"
+msgstr "Interruzione dopo questo gruppo…"
+
+#: includes/meta-boxes-campaign.php:249
+msgid "%s copy moved to Trash"
+msgid_plural "%s copies moved to Trash"
+msgstr[0] "%s copia spostata nel cestino"
+msgstr[1] "%s copie spostate nel cestino"
+
+#: includes/meta-boxes-campaign.php:251
+msgid "%s post moved to Trash"
+msgid_plural "%s posts moved to Trash"
+msgstr[0] "%s articolo spostato nel cestino"
+msgstr[1] "%s articoli spostati nel cestino"
+
+#: includes/meta-boxes-campaign.php:253
+msgid "%s post deleted permanently"
+msgid_plural "%s posts deleted permanently"
+msgstr[0] "%s articolo eliminato definitivamente"
+msgstr[1] "%s articoli eliminati definitivamente"
+
+#: includes/meta-boxes-campaign.php:255
+msgid "Stopped. %s post was removed before stopping."
+msgid_plural "Stopped. %s posts were removed before stopping."
+msgstr[0] "Interrotta. È stato rimosso %s articolo prima dell'interruzione."
+msgstr[1] "Interrotta. Sono stati rimossi %s articoli prima dell'interruzione."
+
+#: includes/meta-boxes-campaign.php:257
+msgid "%s copy deleted permanently"
+msgid_plural "%s copies deleted permanently"
+msgstr[0] "%s copia eliminata definitivamente"
+msgstr[1] "%s copie eliminate definitivamente"
+
+#: includes/meta-boxes-campaign.php:259
+msgid "Stopped. %s copy was removed before stopping."
+msgid_plural "Stopped. %s copies were removed before stopping."
+msgstr[0] "Interrotta. È stata rimossa %s copia prima dell'interruzione."
+msgstr[1] "Interrotta. Sono state rimosse %s copie prima dell'interruzione."
+
+#: includes/meta-boxes-campaign.php:261 includes/meta-boxes-campaign.php:348
+#: includes/post-types.php:350
+msgid "%s error"
+msgid_plural "%s errors"
+msgstr[0] "%s errore"
+msgstr[1] "%s errori"
+
+#: includes/meta-boxes-campaign.php:263
+msgid "%s post kept"
+msgid_plural "%s posts kept"
+msgstr[0] "%s articolo mantenuto"
+msgstr[1] "%s articoli mantenuti"
+
+#: includes/meta-boxes-campaign.php:265
+msgid "took %s second"
+msgid_plural "took %s seconds"
+msgstr[0] "durata: %s secondo"
+msgstr[1] "durata: %s secondi"
+
+#: includes/meta-boxes-campaign.php:266
+msgid "View Trash"
+msgstr "Visualizza il cestino"
+
+#: includes/meta-boxes-campaign.php:267
+msgid "Download report (CSV)"
+msgstr "Scarica il rapporto (CSV)"
+
+#: includes/meta-boxes-campaign.php:268
+msgid "See history"
+msgstr "Vedi la cronologia"
+
+#: includes/meta-boxes-campaign.php:269
+msgid "Delete copies permanently?"
+msgstr "Eliminare definitivamente le copie?"
+
+#: includes/meta-boxes-campaign.php:271
+msgid ""
+"%s post will be deleted with its comments and custom fields. This cannot be "
+"undone."
+msgid_plural ""
+"%s posts will be deleted with their comments and custom fields. This cannot "
+"be undone."
+msgstr[0] ""
+"%s articolo verrà eliminato con i suoi commenti e campi personalizzati. Non "
+"si può annullare."
+msgstr[1] ""
+"%s articoli verranno eliminati con i loro commenti e campi personalizzati. "
+"Non si può annullare."
+
+#: includes/meta-boxes-campaign.php:273
+msgid "Files used only by these copies will be deleted too: up to %s file."
+msgid_plural ""
+"Files used only by these copies will be deleted too: up to %s files."
+msgstr[0] ""
+"Verranno eliminati anche i file usati solo da queste copie: fino a %s file."
+msgstr[1] ""
+"Verranno eliminati anche i file usati solo da queste copie: fino a %s file."
+
+#: includes/meta-boxes-campaign.php:275
+msgid "Type %s to confirm"
+msgstr "Scrivi %s per confermare"
+
+#: includes/meta-boxes-campaign.php:276 includes/meta-boxes-campaign.php:941
+msgid "Cancel"
+msgstr "Annulla"
+
+#: includes/meta-boxes-campaign.php:278
+msgid "Delete %s copy permanently"
+msgid_plural "Delete %s copies permanently"
+msgstr[0] "Elimina definitivamente %s copia"
+msgstr[1] "Elimina definitivamente %s copie"
+
+#: includes/meta-boxes-campaign.php:280
+msgid "Move %s copy to Trash"
+msgid_plural "Move %s copies to Trash"
+msgstr[0] "Sposta %s copia nel cestino"
+msgstr[1] "Sposta %s copie nel cestino"
+
+#: includes/meta-boxes-campaign.php:282
+msgid "Move %s post to Trash"
+msgid_plural "Move %s posts to Trash"
+msgstr[0] "Sposta %s articolo nel cestino"
+msgstr[1] "Sposta %s articoli nel cestino"
+
+#: includes/meta-boxes-campaign.php:284
+msgid "Delete %s post permanently"
+msgid_plural "Delete %s posts permanently"
+msgstr[0] "Elimina definitivamente %s articolo"
+msgstr[1] "Elimina definitivamente %s articoli"
+
+#: includes/meta-boxes-campaign.php:285
+msgid "Delete posts permanently?"
+msgstr "Eliminare definitivamente gli articoli?"
+
+#: includes/meta-boxes-campaign.php:286
+msgid "Unsaved changes"
+msgstr "Modifiche non salvate"
+
+#: includes/meta-boxes-campaign.php:287 includes/meta-boxes-campaign.php:888
+msgid "All changes saved"
+msgstr "Tutte le modifiche salvate"
+
+#: includes/meta-boxes-campaign.php:288 includes/meta-boxes-campaign.php:919
+msgid "Save and close"
+msgstr "Salva e chiudi"
+
+#: includes/meta-boxes-campaign.php:289
+msgid "Back to Rules"
+msgstr "Torna alle regole"
+
+#: includes/meta-boxes-campaign.php:291
+msgid "No duplicates to remove right now."
+msgstr "Nessun duplicato da rimuovere in questo momento."
+
+#: includes/meta-boxes-campaign.php:292
+msgid "No posts to remove right now."
+msgstr "Nessun articolo da rimuovere in questo momento."
+
+#: includes/meta-boxes-campaign.php:294
+msgid "%s copy would be removed"
+msgid_plural "%s copies would be removed"
+msgstr[0] "%s copia verrebbe rimossa"
+msgstr[1] "%s copie verrebbero rimosse"
+
+#: includes/meta-boxes-campaign.php:296
+msgid "%s post would be removed"
+msgid_plural "%s posts would be removed"
+msgstr[0] "%s articolo verrebbe rimosso"
+msgstr[1] "%s articoli verrebbero rimossi"
+
+#: includes/meta-boxes-campaign.php:297
+msgid "Checking what this rule would remove…"
+msgstr "Controllo di ciò che questa regola rimuoverebbe…"
+
+#: includes/meta-boxes-campaign.php:298
+msgid "See the list"
+msgstr "Vedi l'elenco"
+
+#: includes/meta-boxes-campaign.php:299
+msgid "Review and choose in the editor"
+msgstr "Controlla e scegli nell'editor"
+
+#: includes/meta-boxes-campaign.php:300
+msgid "Close"
+msgstr "Chiudi"
+
+#: includes/meta-boxes-campaign.php:302
+msgid "What “%s” would remove"
+msgstr "Cosa rimuoverebbe “%s”"
+
+#: includes/meta-boxes-campaign.php:303
+msgid ""
+"One line per group of duplicates: the post that stays and the copies that go."
+msgstr ""
+"Una riga per ogni gruppo di duplicati: l'articolo che resta e le copie che "
+"spariscono."
+
+#: includes/meta-boxes-campaign.php:305
+msgid "Keeps #%1$s · removes %2$s"
+msgstr "Mantiene #%1$s · rimuove %2$s"
+
+#: includes/meta-boxes-campaign.php:307
+msgid "And %s more. The editor shows them all."
+msgstr "E altri %s. L'editor li mostra tutti."
+
+#: includes/meta-boxes-campaign.php:309
+msgid "Last run of “%s”"
+msgstr "Ultima esecuzione di “%s”"
+
+#: includes/meta-boxes-campaign.php:310
+msgid "Open the full history"
+msgstr "Apri la cronologia completa"
+
+#: includes/meta-boxes-campaign.php:312
+msgid "%s removed, just now"
+msgid_plural "%s removed, just now"
+msgstr[0] "%s rimosso, proprio ora"
+msgstr[1] "%s rimossi, proprio ora"
+
+#: includes/meta-boxes-campaign.php:314
+msgid "%s file deleted"
+msgid_plural "%s files deleted"
+msgstr[0] "%s file eliminato"
+msgstr[1] "%s file eliminati"
+
+#: includes/meta-boxes-campaign.php:316
+msgid "%s file kept (another post uses it)"
+msgid_plural "%s files kept (another post uses them)"
+msgstr[0] "%s file mantenuto (lo usa un altro articolo)"
+msgstr[1] "%s file mantenuti (li usa un altro articolo)"
+
+#: includes/meta-boxes-campaign.php:317
+msgid ""
+"This rule also runs on its schedule. You do not have to clean up now: “Save "
+"and close” leaves the copies to the next automatic run."
+msgstr ""
+"Questa regola viene eseguita anche secondo la sua pianificazione. Non devi "
+"pulire adesso: “Salva e chiudi” lascia le copie alla prossima esecuzione "
+"automatica."
+
+#: includes/meta-boxes-campaign.php:318
+msgid ""
+"This rule also runs on its schedule. You do not have to clean up now: “Save "
+"and close” leaves these posts to the next automatic run."
+msgstr ""
+"Questa regola viene eseguita anche secondo la sua pianificazione. Non devi "
+"pulire adesso: “Salva e chiudi” lascia questi articoli alla prossima "
+"esecuzione automatica."
+
+#: includes/meta-boxes-campaign.php:319
+msgid "Automatic runs do not use the choices you made here"
+msgstr "Le esecuzioni automatiche non usano le scelte fatte qui"
+
+#: includes/meta-boxes-campaign.php:321
+msgid ""
+"You chose to keep %s post that the rule removes. The next automatic run "
+"would remove it."
+msgid_plural ""
+"You chose to keep %s posts that the rule removes. The next automatic run "
+"would remove them."
+msgstr[0] ""
+"Hai scelto di mantenere %s articolo che la regola rimuove. La prossima "
+"esecuzione automatica lo rimuoverebbe."
+msgstr[1] ""
+"Hai scelto di mantenere %s articoli che la regola rimuove. La prossima "
+"esecuzione automatica li rimuoverebbe."
+
+#: includes/meta-boxes-campaign.php:323
+msgid "Add %s post to “Never touch these posts” so this rule always keeps it"
+msgid_plural ""
+"Add these %s posts to “Never touch these posts” so this rule always keeps "
+"them"
+msgstr[0] ""
+"Aggiungi %s articolo a “Non toccare mai questi articoli” così questa regola "
+"lo mantiene sempre"
+msgstr[1] ""
+"Aggiungi questi %s articoli a “Non toccare mai questi articoli” così questa "
+"regola li mantiene sempre"
+
+#: includes/meta-boxes-campaign.php:324
+msgid "The copies go to the Trash"
+msgstr "Le copie vanno nel cestino"
+
+#: includes/meta-boxes-campaign.php:325
+msgid "You can restore them from the Trash or from the History of this rule."
+msgstr "Puoi ripristinarli dal cestino o dalla cronologia di questa regola."
+
+#: includes/meta-boxes-campaign.php:326
+msgid "The copies are deleted permanently"
+msgstr "Le copie vengono eliminate definitivamente"
+
+#: includes/meta-boxes-campaign.php:327
+msgid "The posts go to the Trash"
+msgstr "Gli articoli vanno nel cestino"
+
+#: includes/meta-boxes-campaign.php:328
+msgid "The posts are deleted permanently"
+msgstr "Gli articoli vengono eliminati definitivamente"
+
+#: includes/meta-boxes-campaign.php:329
+msgid ""
+"Their comments and custom fields are deleted too. This cannot be undone."
+msgstr ""
+"Vengono eliminati anche i loro commenti e campi personalizzati. Non si può "
+"annullare."
+
+#: includes/meta-boxes-campaign.php:330
+msgid "Files attached only to them are deleted too."
+msgstr "Vengono eliminati anche i file allegati solo a loro."
+
+#: includes/meta-boxes-campaign.php:331
+msgid "Images found in their text are deleted too."
+msgstr "Vengono eliminate anche le immagini trovate nel loro testo."
+
+#: includes/meta-boxes-campaign.php:332 includes/meta-boxes-campaign.php:1213
+msgid "Next runs:"
+msgstr "Prossime esecuzioni:"
+
+#. translators: %s: number of the time.
+#: includes/meta-boxes-campaign.php:334 includes/meta-boxes-campaign.php:1157
+msgid "Time %s"
+msgstr "Orario %s"
+
+#: includes/meta-boxes-campaign.php:335
+msgid "The schedule is not valid. Fix it before saving."
+msgstr "La pianificazione non è valida. Correggila prima di salvare."
+
+#: includes/meta-boxes-campaign.php:336
+msgid "A clean-up is running. If you leave, it stops after the current batch."
+msgstr "È in corso una pulizia. Se esci, si interrompe dopo il gruppo attuale."
+
+#: includes/meta-boxes-campaign.php:337
+msgid "No runs yet. They appear here after the first clean-up."
+msgstr "Ancora nessuna esecuzione. Appariranno qui dopo la prima pulizia."
+
+#: includes/meta-boxes-campaign.php:338
+msgid "When"
+msgstr "Quando"
+
+#: includes/meta-boxes-campaign.php:339
+msgid "Started by"
+msgstr "Avviata da"
+
+#: includes/meta-boxes-campaign.php:340
+msgid "Result"
+msgstr "Risultato"
+
+#: includes/meta-boxes-campaign.php:341
+msgid "Removed"
+msgstr "Rimossi"
+
+#: includes/meta-boxes-campaign.php:342
+msgid "Took"
+msgstr "Durata"
+
+#: includes/meta-boxes-campaign.php:343 includes/meta-boxes-campaign.php:739
+#: includes/post-types.php:45 includes/post-types.php:93
+msgid "Rule"
+msgstr "Regola"
+
+#: includes/meta-boxes-campaign.php:349
+msgid "to Trash"
+msgstr "nel cestino"
+
+#: includes/meta-boxes-campaign.php:350
+msgid "deleted"
+msgstr "eliminati"
+
+#: includes/meta-boxes-campaign.php:351
+msgid "In Trash"
+msgstr "Nel cestino"
+
+#: includes/meta-boxes-campaign.php:352
+msgid "Restore"
+msgstr "Ripristina"
+
+#: includes/meta-boxes-campaign.php:353
+msgid "Restored"
+msgstr "Ripristinato"
+
+#: includes/meta-boxes-campaign.php:354
+msgid "Trash emptied"
+msgstr "Cestino svuotato"
+
+#: includes/meta-boxes-campaign.php:355
+msgid "Deleted"
+msgstr "Eliminato"
+
+#: includes/meta-boxes-campaign.php:356
+msgid "Error"
+msgstr "Errore"
+
+#: includes/meta-boxes-campaign.php:358
+msgid "duplicate of #%s"
+msgstr "duplicato di #%s"
+
+#: includes/meta-boxes-campaign.php:359
+msgid "The list of posts is only kept for the last 30 runs."
+msgstr ""
+"L'elenco degli articoli viene conservato solo per le ultime 30 esecuzioni."
+
+#: includes/meta-boxes-campaign.php:360
+msgid "The server did not answer. Check your connection and try again."
+msgstr "Il server non ha risposto. Controlla la connessione e riprova."
+
+#: includes/meta-boxes-campaign.php:361
+msgid "s"
+msgstr "s"
+
+#: includes/meta-boxes-campaign.php:454 includes/post-types.php:505
+#: includes/review-actions.php:56 includes/review-actions.php:557
+msgid "You are not allowed to do this."
+msgstr "Non hai i permessi per farlo."
+
+#: includes/meta-boxes-campaign.php:673
+msgid "Rule “%1$s” saved. Next automatic run: %2$s."
+msgstr "Regola “%1$s” salvata. Prossima esecuzione automatica: %2$s."
+
+#: includes/meta-boxes-campaign.php:676
+msgid "Rule “%s” saved. It runs only when you start it."
+msgstr "Regola “%s” salvata. Viene eseguita solo quando la avvii tu."
+
+#: includes/meta-boxes-campaign.php:692
+msgid "Scheduled, next run %s"
+msgstr "Programmata, prossima esecuzione: %s"
+
+#: includes/meta-boxes-campaign.php:695 includes/post-types.php:402
+msgid "Runs when you start it"
+msgstr "Viene eseguita quando la avvii"
+
+#: includes/meta-boxes-campaign.php:731 includes/post-types.php:44
+#: includes/post-types.php:50 includes/post-types.php:94
+msgid "Rules"
+msgstr "Regole"
+
+#: includes/meta-boxes-campaign.php:731 includes/meta-boxes-campaign.php:733
+msgid "New rule"
+msgstr "Nuova regola"
+
+#: includes/meta-boxes-campaign.php:738
+msgid "Rule sections"
+msgstr "Sezioni della regola"
+
+#: includes/meta-boxes-campaign.php:747
+msgid "Steps"
+msgstr "Passaggi"
+
+#: includes/meta-boxes-campaign.php:748
+msgid "What to remove"
+msgstr "Cosa rimuovere"
+
+#: includes/meta-boxes-campaign.php:749
+msgid "Review"
+msgstr "Controlla"
+
+#: includes/meta-boxes-campaign.php:750
+msgid "Clean up"
+msgstr "Pulisci"
+
+#: includes/meta-boxes-campaign.php:755
+msgid "Step 1: What to compare"
+msgstr "Passaggio 1: Cosa confrontare"
+
+#: includes/meta-boxes-campaign.php:757
+msgid "Rule name"
+msgstr "Nome della regola"
+
+#: includes/meta-boxes-campaign.php:759
+msgid "Only you see this name. Pick something that says what the rule cleans."
+msgstr ""
+"Solo tu vedi questo nome. Scegli qualcosa che dica cosa pulisce la regola."
+
+#: includes/meta-boxes-campaign.php:763
+msgid ""
+"This rule was made with an add-on that is not active (for example, WP Delete "
+"Post Copies PRO), so it removes nothing for now. Activate the add-on to use "
+"it as it was. If you save it here, it becomes a duplicates rule."
+msgstr ""
+"Questa regola è stata creata con un add-on che non è attivo (per esempio, WP "
+"Delete Post Copies PRO), quindi per ora non rimuove nulla. Attiva l'add-on "
+"per usarla com'era. Se la salvi qui, diventa una regola per i duplicati."
+
+#: includes/meta-boxes-campaign.php:768
+msgid "What should this rule remove?"
+msgstr "Cosa deve rimuovere questa regola?"
+
+#: includes/meta-boxes-campaign.php:808
+msgid "Same title"
+msgstr "Stesso titolo"
+
+#: includes/meta-boxes-campaign.php:808
+msgid ""
+"Posts with the same title, even if the text differs. The most common case "
+"with feeds."
+msgstr ""
+"Articoli con lo stesso titolo, anche se il testo è diverso. Il caso più "
+"comune con i feed."
+
+#: includes/meta-boxes-campaign.php:809
+msgid "Same content"
+msgstr "Stesso contenuto"
+
+#: includes/meta-boxes-campaign.php:809
+msgid "Posts with exactly the same text, even with different titles."
+msgstr "Articoli con esattamente lo stesso testo, anche con titoli diversi."
+
+#: includes/meta-boxes-campaign.php:810
+msgid "Same title and content"
+msgstr "Stesso titolo e contenuto"
+
+#: includes/meta-boxes-campaign.php:810
+msgid "Only exact copies. The safest choice."
+msgstr "Solo copie esatte. La scelta più sicura."
+
+#: includes/meta-boxes-campaign.php:822
+msgid "Ignore capitalization and extra spaces"
+msgstr "Ignora maiuscole e spazi in più"
+
+#: includes/meta-boxes-campaign.php:832
+msgid ""
+"You can still pick a different copy in any group when you review the results."
+msgstr ""
+"Potrai ancora scegliere un'altra copia in qualsiasi gruppo quando controlli "
+"i risultati."
+
+#: includes/meta-boxes-campaign.php:836
+msgid "Never touch these posts"
+msgstr "Non toccare mai questi articoli"
+
+#: includes/meta-boxes-campaign.php:842
+msgid "What happens to the copies"
+msgstr "Cosa succede alle copie"
+
+#: includes/meta-boxes-campaign.php:842
+msgid "What happens to the removed posts"
+msgstr "Cosa succede agli articoli rimossi"
+
+#: includes/meta-boxes-campaign.php:843
+msgid ""
+"Used when you clean up from step 3 and by the automatic runs of this rule."
+msgstr ""
+"Usato quando pulisci dal passaggio 3 e dalle esecuzioni automatiche di "
+"questa regola."
+
+#: includes/meta-boxes-campaign.php:846
+msgid "Move to Trash"
+msgstr "Sposta nel cestino"
+
+#: includes/meta-boxes-campaign.php:846
+msgid "Recommended"
+msgstr "Consigliato"
+
+#: includes/meta-boxes-campaign.php:847
+msgid ""
+"You can restore them from the Trash or from the History of this rule. "
+"WordPress empties the Trash after 30 days."
+msgstr ""
+"Puoi ripristinarli dal cestino o dalla cronologia di questa regola. "
+"WordPress svuota il cestino dopo 30 giorni."
+
+#: includes/meta-boxes-campaign.php:851
+msgid "Delete permanently"
+msgstr "Elimina definitivamente"
+
+#: includes/meta-boxes-campaign.php:852
+msgid ""
+"The posts, their comments and custom fields are erased. This cannot be "
+"undone."
+msgstr ""
+"Gli articoli, i loro commenti e i campi personalizzati vengono cancellati. "
+"Non si può annullare."
+
+#: includes/meta-boxes-campaign.php:861
+msgid "Keep files"
+msgstr "Mantieni i file"
+
+#: includes/meta-boxes-campaign.php:862
+msgid "Images and documents stay in the Media Library."
+msgstr "Le immagini e i documenti restano nella libreria dei media."
+
+#: includes/meta-boxes-campaign.php:866
+msgid "Delete files attached only to the removed posts"
+msgstr "Elimina i file allegati solo agli articoli rimossi"
+
+#: includes/meta-boxes-campaign.php:867
+msgid ""
+"Only with “Delete permanently”. Files also used by a kept post are never "
+"deleted."
+msgstr ""
+"Solo con “Elimina definitivamente”. I file usati anche da un articolo "
+"mantenuto non vengono mai eliminati."
+
+#: includes/meta-boxes-campaign.php:871
+msgid "Advanced"
+msgstr "Avanzate"
+
+#: includes/meta-boxes-campaign.php:872
+msgid "Also delete images found in the text of the removed posts"
+msgstr "Elimina anche le immagini trovate nel testo degli articoli rimossi"
+
+#: includes/meta-boxes-campaign.php:873
+msgid ""
+"Only with “Delete permanently”, only files inside your uploads folder, and "
+"only if no other post uses them."
+msgstr ""
+"Solo con “Elimina definitivamente”, solo i file nella tua cartella dei "
+"caricamenti e solo se nessun altro articolo li usa."
+
+#: includes/meta-boxes-campaign.php:876
+msgid "Back to Clean up"
+msgstr "Torna alla pulizia"
+
+#: includes/meta-boxes-campaign.php:883
+msgid "Delete by date (PRO)"
+msgstr "Elimina per data (PRO)"
+
+#: includes/meta-boxes-campaign.php:888
+msgid "Not saved yet"
+msgstr "Non ancora salvata"
+
+#: includes/meta-boxes-campaign.php:890
+msgid "Save"
+msgstr "Salva"
+
+#: includes/meta-boxes-campaign.php:891 includes/post-types.php:389
+#: includes/post-types.php:564
+msgid "Scan"
+msgstr "Scansiona"
+
+#: includes/meta-boxes-campaign.php:902
+msgid "Step 3: Clean up"
+msgstr "Passaggio 3: Pulisci"
+
+#: includes/meta-boxes-campaign.php:905
+msgid "Ready to clean up"
+msgstr "Tutto pronto per la pulizia"
+
+#: includes/meta-boxes-campaign.php:912
+msgid "Change"
+msgstr "Cambia"
+
+#: includes/meta-boxes-campaign.php:914
+msgid ""
+"The button below removes the selected posts right away. It does not wait for "
+"the automatic schedule and does not change it."
+msgstr ""
+"Il pulsante qui sotto rimuove subito gli articoli selezionati. Non aspetta "
+"la pianificazione automatica e non la modifica."
+
+#: includes/meta-boxes-campaign.php:917
+msgid "Back"
+msgstr "Indietro"
+
+#: includes/meta-boxes-campaign.php:920
+msgid "Clean up now"
+msgstr "Pulisci ora"
+
+#: includes/meta-boxes-campaign.php:969
+msgid "Post types"
+msgstr "Tipi di contenuto"
+
+#: includes/meta-boxes-campaign.php:974
+msgid "Show internal types"
+msgstr "Mostra i tipi interni"
+
+#: includes/meta-boxes-campaign.php:975
+msgid ""
+"Removing copies of these can break menus, templates or other plugins. Use "
+"them only if you know what they are."
+msgstr ""
+"Rimuovere copie di questi tipi può compromettere menu, template o altri "
+"plugin. Usali solo se sai cosa sono."
+
+#: includes/paused-rules.php:110
+msgid ""
+"WP Delete Post Copies: your automatic clean-ups are paused because of the "
+"update"
+msgstr ""
+"WP Delete Post Copies: le tue pulizie automatiche sono in pausa a causa "
+"dell'aggiornamento"
+
+#: includes/paused-rules.php:111
+msgid ""
+"This version searches the whole site and may find more copies than before. "
+"Open each rule to review what it would remove, then turn the automatic runs "
+"back on."
+msgstr ""
+"Questa versione cerca in tutto il sito e può trovare più copie di prima. "
+"Apri ogni regola per controllare cosa rimuoverebbe, poi riattiva le "
+"esecuzioni automatiche."
+
+#: includes/paused-rules.php:120
+msgid "See all the rules"
+msgstr "Vedi tutte le regole"
+
+#: includes/paused-rules.php:127
+msgid "Turn on %s rule"
+msgid_plural "Turn on all %s rules"
+msgstr[0] "Attiva %s regola"
+msgstr[1] "Attiva tutte le %s regole"
+
+#: includes/paused-rules.php:130
+msgid "Leave them paused"
+msgstr "Lasciale in pausa"
+
+#: includes/paused-rules.php:142 includes/post-types.php:580
+#: includes/settings/wpedpc_settings.php:114
+msgid "You do not have permission to perform this action."
+msgstr "Non hai i permessi per eseguire questa azione."
+
+#: includes/paused-rules.php:153
+msgid "Automatic runs turned on for %s rule."
+msgid_plural "Automatic runs turned on for %s rules."
+msgstr[0] "Esecuzioni automatiche attivate per %s regola."
+msgstr[1] "Esecuzioni automatiche attivate per %s regole."
+
+#: includes/plugins.php:25
+msgid "General Settings"
+msgstr "Impostazioni generali"
+
+#: includes/plugins.php:54
+msgid "View more plugins by etruel"
+msgstr "Visualizza altri plugin di etruel"
+
+#: includes/plugins.php:54
+msgid "etruel's Store"
+msgstr "Negozio di etruel"
+
+#: includes/post-types.php:129
+msgid "For example: News duplicates"
+msgstr "Per esempio: Duplicati delle notizie"
+
+#: includes/post-types.php:141
+msgid "Rule saved."
+msgstr "Regola salvata."
+
+#: includes/post-types.php:156
+msgid "%s rule updated."
+msgid_plural "%s rules updated."
+msgstr[0] "%s regola aggiornata."
+msgstr[1] "%s regole aggiornate."
+
+#: includes/post-types.php:158
+msgid "%s rule not updated, somebody is editing it."
+msgid_plural "%s rules not updated, somebody is editing them."
+msgstr[0] "%s regola non aggiornata, qualcuno la sta modificando."
+msgstr[1] "%s regole non aggiornate, qualcuno le sta modificando."
+
+#: includes/post-types.php:160
+msgid "%s rule permanently deleted."
+msgid_plural "%s rules permanently deleted."
+msgstr[0] "%s regola eliminata definitivamente."
+msgstr[1] "%s regole eliminate definitivamente."
+
+#: includes/post-types.php:162
+msgid "%s rule moved to the Trash."
+msgid_plural "%s rules moved to the Trash."
+msgstr[0] "%s regola spostata nel cestino."
+msgstr[1] "%s regole spostate nel cestino."
+
+#: includes/post-types.php:164
+msgid "%s rule restored from the Trash."
+msgid_plural "%s rules restored from the Trash."
+msgstr[0] "%s regola ripristinata dal cestino."
+msgstr[1] "%s regole ripristinate dal cestino."
+
+#: includes/post-types.php:241
+msgid "Schedule"
+msgstr "Pianificazione"
+
+#: includes/post-types.php:242
+msgid "Name"
+msgstr "Nome"
+
+#: includes/post-types.php:243
+msgid "Actions"
+msgstr "Azioni"
+
+#: includes/post-types.php:244
+msgid "Compares"
+msgstr "Confronta"
+
+#: includes/post-types.php:245
+msgid "Looks in"
+msgstr "Cerca in"
+
+#: includes/post-types.php:246
+msgid "Copies go to"
+msgstr "Le copie vanno in"
+
+#: includes/post-types.php:247
+msgid "Last run"
+msgstr "Ultima esecuzione"
+
+#: includes/post-types.php:248
+msgid "Next run"
+msgstr "Prossima esecuzione"
+
+#: includes/post-types.php:274
+msgid "On"
+msgstr "On"
+
+#: includes/post-types.php:274
+msgid "Off"
+msgstr "Off"
+
+#: includes/post-types.php:281
+msgid "Run “%s” automatically"
+msgstr "Esegui “%s” automaticamente"
+
+#: includes/post-types.php:291
+msgid "Add-on not active"
+msgstr "Add-on non attivo"
+
+#: includes/post-types.php:292
+msgid "Removes nothing until the add-on is active"
+msgstr "Non rimuove nulla finché l'add-on non è attivo"
+
+#: includes/post-types.php:313
+msgid "Title and content"
+msgstr "Titolo e contenuto"
+
+#: includes/post-types.php:313
+msgid "Content"
+msgstr "Contenuto"
+
+#: includes/post-types.php:313 includes/run-campaign.php:358
+msgid "Title"
+msgstr "Titolo"
+
+#: includes/post-types.php:318
+msgid "Keeps: %s"
+msgstr "Mantiene: %s"
+
+#: includes/post-types.php:332
+msgid "some categories"
+msgstr "alcune categorie"
+
+#: includes/post-types.php:336
+msgid "Deleted permanently"
+msgstr "Eliminate definitivamente"
+
+#: includes/post-types.php:338
+msgid "Trash"
+msgstr "Cestino"
+
+#: includes/post-types.php:344
+msgid "Never"
+msgstr "Mai"
+
+#: includes/post-types.php:366
+msgid "%1$s removed, %2$s ago"
+msgstr "%1$s rimossi, %2$s fa"
+
+#: includes/post-types.php:418
+msgid "Cron: %s"
+msgstr "Cron: %s"
+
+#: includes/post-types.php:46 includes/post-types.php:47
+msgid "Add New Rule"
+msgstr "Aggiungi nuova regola"
+
+#: includes/post-types.php:462
+msgid "Copies removed, last 30 days"
+msgstr "Copie rimosse, ultimi 30 giorni"
+
+#: includes/post-types.php:463
+msgid "Runs with errors, last 30 days"
+msgstr "Esecuzioni con errori, ultimi 30 giorni"
+
+#: includes/post-types.php:464
+msgid "Next scheduled run"
+msgstr "Prossima esecuzione programmata"
+
+#: includes/post-types.php:464
+msgid "None"
+msgstr "Nessuna"
+
+#: includes/post-types.php:465
+msgid "Rules running automatically"
+msgstr "Regole eseguite automaticamente"
+
+#: includes/post-types.php:468
+msgid "of %s"
+msgstr "di %s"
+
+#: includes/post-types.php:48
+msgid "Edit Rule"
+msgstr "Modifica regola"
+
+#: includes/post-types.php:482
+msgid "No clean-up rules yet"
+msgstr "Ancora nessuna regola di pulizia"
+
+#: includes/post-types.php:483
+msgid ""
+"Find posts with the same title or content and decide which copy to keep. "
+"Nothing is removed until you review the results."
+msgstr ""
+"Trova gli articoli con lo stesso titolo o contenuto e decidi quale copia "
+"mantenere. Non viene rimosso nulla finché non controlli i risultati."
+
+#: includes/post-types.php:487 includes/post-types.php:511
+msgid "Quick scan"
+msgstr "Scansione rapida"
+
+#: includes/post-types.php:488
+msgid ""
+"Checks published posts for the same title and keeps the oldest copy. You see "
+"the results first; copies go to the Trash."
+msgstr ""
+"Cerca lo stesso titolo negli articoli pubblicati e mantiene la copia più "
+"vecchia. Prima vedi i risultati; le copie vanno nel cestino."
+
+#: includes/post-types.php:489
+msgid "Run a quick scan"
+msgstr "Esegui una scansione rapida"
+
+#: includes/post-types.php:492 includes/post-types.php:494
+msgid "Create a rule"
+msgstr "Crea una regola"
+
+#: includes/post-types.php:493
+msgid ""
+"Choose the post types, what counts as a duplicate, which copy stays and "
+"whether it runs on a schedule."
+msgstr ""
+"Scegli i tipi di contenuto, cosa conta come duplicato, quale copia resta e "
+"se viene eseguita secondo una pianificazione."
+
+#: includes/post-types.php:51
+msgid "View Rule"
+msgstr "Visualizza regola"
+
+#: includes/post-types.php:52
+msgid "Search Rules"
+msgstr "Cerca regole"
+
+#: includes/post-types.php:53
+msgid "No rules found"
+msgstr "Nessuna regola trovata"
+
+#: includes/post-types.php:54
+msgid "No rules found in Trash"
+msgstr "Nessuna regola trovata nel cestino"
+
+#: includes/post-types.php:56
+msgid "Duplicate Posts"
+msgstr "Articoli duplicati"
+
+#: includes/post-types.php:576
+msgid "No rule ID has been supplied."
+msgstr "Non è stato fornito alcun ID di regola."
+
+#: includes/post-types.php:583 includes/run-campaign.php:259
+msgid "The supplied ID is not a rule."
+msgstr "L'ID fornito non è di una regola."
+
+#: includes/post-types.php:598
+msgid "Automatic runs turned off for"
+msgstr "Esecuzioni automatiche disattivate per"
+
+#: includes/post-types.php:604
+msgid "Automatic runs turned on for"
+msgstr "Esecuzioni automatiche attivate per"
+
+#: includes/post-types.php:607
+msgid "The schedule could not be changed. Reload the page and try again:"
+msgstr ""
+"Non è stato possibile cambiare la pianificazione. Ricarica la pagina e "
+"riprova:"
+
+#: includes/post-types.php:620
+msgid "History cleared for"
+msgstr "Cronologia cancellata per"
+
+#: includes/post-types.php:665
+msgid "Edit"
+msgstr "Modifica"
+
+#: includes/post-types.php:667
+msgid ""
+"Clear the history of this rule? This cannot be undone. The copies in the "
+"Trash stay there."
+msgstr ""
+"Cancellare la cronologia di questa regola? Non si può annullare. Le copie "
+"nel cestino restano lì."
+
+#: includes/post-types.php:667
+msgid "Clear history"
+msgstr "Cancella la cronologia"
+
+#: includes/review-actions.php:168
+msgid ""
+"The database could not finish the search. Try again with fewer post types or "
+"categories, or comparing only the title."
+msgstr ""
+"Il database non è riuscito a completare la ricerca. Riprova con meno tipi di "
+"contenuto o categorie, o confrontando solo il titolo."
+
+#: includes/review-actions.php:234
+msgid ""
+"This rule was made with an add-on that is not active. It removes nothing "
+"until the add-on is active again."
+msgstr ""
+"Questa regola è stata creata con un add-on che non è attivo. Non rimuove "
+"nulla finché l'add-on non è di nuovo attivo."
+
+#: includes/review-actions.php:295
+msgid "Select at least one copy to clean up."
+msgstr "Seleziona almeno una copia da pulire."
+
+#: includes/review-actions.php:345
+msgid "This clean-up was stopped or has expired."
+msgstr "Questa pulizia è stata interrotta o è scaduta."
+
+#: includes/review-actions.php:349 includes/run-campaign.php:273
+msgid "This rule is running right now. Wait a moment and try again."
+msgstr ""
+"Questa regola è in esecuzione in questo momento. Aspetta un attimo e riprova."
+
+#: includes/review-actions.php:366
+msgid ""
+"The database could not check which files are used by other posts. Try again "
+"in a moment."
+msgstr ""
+"Il database non è riuscito a controllare quali file sono usati da altri "
+"articoli. Riprova tra un attimo."
+
+#: includes/review-actions.php:458
+msgid "“%s” restored."
+msgstr "“%s” ripristinato."
+
+#: includes/review-actions.php:502
+msgid "Scheduled"
+msgstr "Programmata"
+
+#: includes/review-actions.php:502
+msgid "Manual"
+msgstr "Manuale"
+
+#: includes/review-actions.php:53
+msgid "Your session expired. Reload the page and try again."
+msgstr "La tua sessione è scaduta. Ricarica la pagina e riprova."
+
+#: includes/review-actions.php:68 includes/review-actions.php:523
+msgid "This rule does not exist."
+msgstr "Questa regola non esiste."
+
+#: includes/review-actions.php:92
+msgid "These results are too old. Scan again to clean up."
+msgstr "Questi risultati sono troppo vecchi. Scansiona di nuovo per pulire."
+
+#: includes/run-campaign.php:100
+msgid ""
+"-- Media kept: the post goes to the Trash, so its files are not touched."
+msgstr ""
+"-- Media mantenuti: l'articolo va nel cestino, quindi i suoi file non "
+"vengono toccati."
+
+#: includes/run-campaign.php:172
+msgid "-- Image %s kept: it is not in the uploads folder."
+msgstr "-- Immagine %s mantenuta: non è nella cartella dei caricamenti."
+
+#: includes/run-campaign.php:177
+msgid "-- Image %s kept: file not found in the uploads folder."
+msgstr ""
+"-- Immagine %s mantenuta: file non trovato nella cartella dei caricamenti."
+
+#: includes/run-campaign.php:190
+msgid "-- Image %s kept: another post uses it."
+msgstr "-- Immagine %s mantenuta: la usa un altro articolo."
+
+#: includes/run-campaign.php:197
+msgid "-- Image %1$s deleted (attachment %2$d)."
+msgstr "-- Immagine %1$s eliminata (allegato %2$d)."
+
+#: includes/run-campaign.php:204
+msgid "-- Image file %s deleted."
+msgstr "-- File immagine %s eliminato."
+
+#: includes/run-campaign.php:229
+msgid "History cleared."
+msgstr "Cronologia cancellata."
+
+#: includes/run-campaign.php:231
+msgid "The history could not be cleared."
+msgstr "Non è stato possibile cancellare la cronologia."
+
+#: includes/run-campaign.php:30
+msgid "-- Post %d skipped: not found or protected."
+msgstr "-- Articolo %d saltato: non trovato o protetto."
+
+#: includes/run-campaign.php:308
+msgid "Deleting:"
+msgstr "Eliminazione:"
+
+#: includes/run-campaign.php:353
+msgid "Posts to delete"
+msgstr "Articoli da eliminare"
+
+#: includes/run-campaign.php:357
+msgid "Post ID"
+msgstr "ID dell'articolo"
+
+#: includes/run-campaign.php:359
+msgid "Category"
+msgstr "Categoria"
+
+#: includes/run-campaign.php:360
+msgid "Post date"
+msgstr "Data dell'articolo"
+
+#: includes/run-campaign.php:362
+msgid "ID of the kept post"
+msgstr "ID dell'articolo mantenuto"
+
+#: includes/run-campaign.php:363
+msgid "Date of the kept post"
+msgstr "Data dell'articolo mantenuto"
+
+#: includes/run-campaign.php:396
+msgid "Attached file"
+msgstr "File allegato"
+
+#: includes/run-campaign.php:405
+msgid "Image in the text"
+msgstr "Immagine nel testo"
+
+#: includes/run-campaign.php:406
+msgid "(in uploads: may be deleted if no other post uses it)"
+msgstr ""
+"(nella cartella dei caricamenti: può essere eliminata se nessun altro "
+"articolo la usa)"
+
+#: includes/run-campaign.php:406
+msgid "(outside uploads: never deleted)"
+msgstr "(fuori dalla cartella dei caricamenti: mai eliminata)"
+
+#: includes/run-campaign.php:418
+msgid "Custom field"
+msgstr "Campo personalizzato"
+
+#: includes/run-campaign.php:425
+msgid "Open the post in a new tab"
+msgstr "Apri l'articolo in una nuova scheda"
+
+#: includes/run-campaign.php:426
+msgid "View details"
+msgstr "Visualizza i dettagli"
+
+#: includes/run-campaign.php:438
+msgid "Total"
+msgstr "Totale"
+
+#: includes/run-campaign.php:534
+msgid "Post %1$s (%2$s) could not be deleted."
+msgstr "Non è stato possibile eliminare l'articolo %1$s (%2$s)."
+
+#: includes/run-campaign.php:538
+msgid "\"%1$s\" (ID #%2$s) deleted."
+msgstr "\"%1$s\" (ID #%2$s) eliminato."
+
+#: includes/run-campaign.php:55
+msgid "-- Post %d skipped: it does not match the rule any more."
+msgstr "-- Articolo %d saltato: non corrisponde più alla regola."
+
+#: includes/run-campaign.php:565
+msgid "%s copy removed."
+msgid_plural "%s copies removed."
+msgstr[0] "%s copia rimossa."
+msgstr[1] "%s copie rimosse."
+
+#: includes/run-campaign.php:568 includes/run-campaign.php:571
+msgid "%s copy would be removed."
+msgid_plural "%s copies would be removed."
+msgstr[0] "%s copia verrebbe rimossa."
+msgstr[1] "%s copie verrebbero rimosse."
+
+#: includes/run-campaign.php:64
+msgid "-- Post %d is already in the Trash."
+msgstr "-- L'articolo %d è già nel cestino."
+
+#: includes/run-campaign.php:72
+msgid "-- Post %d skipped: the Trash is turned off on this site."
+msgstr "-- Articolo %d saltato: il cestino è disattivato in questo sito."
+
+#: includes/run-campaign.php:86
+msgid "-- Attachment %d kept: another post uses it."
+msgstr "-- Allegato %d mantenuto: lo usa un altro articolo."
+
+#: includes/run-campaign.php:92
+msgid "-- Attachment %d deleted."
+msgstr "-- Allegato %d eliminato."
+
+#: includes/settings/licenses-settings.php:107
+msgid "Enter the license key to receive updates."
+msgstr "Inserisci la chiave della licenza per ricevere gli aggiornamenti."
+
+#: includes/settings/licenses-settings.php:110
+#: includes/settings/wpedpc_settings.php:91
+msgid "Learn more"
+msgstr "Approfondisci"
+
+#: includes/settings/licenses-settings.php:113
+msgid "Get this extension"
+msgstr "Ottieni questa estensione"
+
+#: includes/settings/licenses-settings.php:125
+msgid "The license key of an add-on goes here, once the add-on is active."
+msgstr ""
+"La chiave della licenza di un add-on va qui, una volta che l'add-on è attivo."
+
+#: includes/settings/licenses-settings.php:21
+msgid ""
+"Add-on for WP Delete Post Copies that also removes old posts: everything "
+"before a date, or older than a number of days, weeks, months or years."
+msgstr ""
+"Add-on per WP Delete Post Copies che rimuove anche gli articoli vecchi: "
+"tutto ciò che precede una data, o che ha più di un certo numero di giorni, "
+"settimane, mesi o anni."
+
+#: includes/settings/licenses-settings.php:93
+msgid "WP Delete Post Copies PRO"
+msgstr "WP Delete Post Copies PRO"
+
+#: includes/settings/licenses-settings.php:99
+msgid "Installed"
+msgstr "Installato"
+
+#: includes/settings/wpedpc_settings.php:119
+msgid "The link has expired. Go back, reload the page and try again."
+msgstr "Il link è scaduto. Torna indietro, ricarica la pagina e riprova."
+
+#: includes/settings/wpedpc_settings.php:133
+#: includes/settings/wpedpc_settings.php:138
+msgid "Settings saved."
+msgstr "Impostazioni salvate."
+
+#: includes/settings/wpedpc_settings.php:29
+msgid "Posts no rule may touch"
+msgstr "Articoli che nessuna regola può toccare"
+
+#: includes/settings/wpedpc_settings.php:30
+msgid ""
+"Use this for pages and posts that must never be removed, like your home page "
+"or legal notices."
+msgstr ""
+"Usalo per pagine e articoli che non devono mai essere rimossi, come la tua "
+"homepage o le note legali."
+
+#: includes/settings/wpedpc_settings.php:52
+msgid ""
+"Always protected, without adding them here: %s (front page, posts page, "
+"privacy policy and shop pages)."
+msgstr ""
+"Sempre protette, senza aggiungerle qui: %s (home page, pagina articoli, "
+"privacy policy e pagine del negozio)."
+
+#: includes/settings/wpedpc_settings.php:54
+msgid ""
+"The front page, the posts page and the privacy policy page are always "
+"protected, once they are set in Settings › Reading and Settings › Privacy."
+msgstr ""
+"La home page, la pagina articoli e la pagina della privacy policy sono "
+"sempre protette, una volta impostate in Impostazioni › Lettura e "
+"Impostazioni › Privacy."
+
+#: includes/settings/wpedpc_settings.php:67
+msgid "When the plugin is deleted"
+msgstr "Quando il plugin viene eliminato"
+
+#: includes/settings/wpedpc_settings.php:68
+msgid "Deactivating the plugin always keeps your rules and history."
+msgstr "Disattivare il plugin mantiene sempre le tue regole e la cronologia."
+
+#: includes/settings/wpedpc_settings.php:73
+msgid "Delete all rules, history and settings"
+msgstr "Elimina tutte le regole, la cronologia e le impostazioni"
+
+#: includes/settings/wpedpc_settings.php:75
+msgid ""
+"Takes effect only when you delete the plugin from the Plugins screen. "
+"Nothing is removed when you save this page."
+msgstr ""
+"Ha effetto solo quando elimini il plugin dalla schermata Plugin. Non viene "
+"rimosso nulla quando salvi questa pagina."
+
+#: includes/settings/wpedpc_settings.php:82
+msgid "Save Changes"
+msgstr "Salva le modifiche"
+
+#: includes/settings/wpedpc_settings.php:86
+msgid "PRO add-on"
+msgstr "Add-on PRO"
+
+#: includes/settings/wpedpc_settings.php:88
+msgid "Delete posts by date"
+msgstr "Elimina articoli per data"
+
+#: includes/settings/wpedpc_settings.php:89
+msgid ""
+"The PRO add-on adds rules for old posts: remove what was published or last "
+"edited before a date, or keep only the last few months."
+msgstr ""
+"L'add-on PRO aggiunge regole per gli articoli vecchi: rimuovi ciò che è "
+"stato pubblicato o modificato per l'ultima volta prima di una data, o "
+"mantieni solo gli ultimi mesi."
+
+#. translators: %s: link to the reviews page.
+#: includes/settings/wpedpc_settings.php:98
+msgid "Does this plugin help you? %s"
+msgstr "Questo plugin ti è utile? %s"
+
+#: includes/settings/wpedpc_settings.php:99
+msgid "Leave a review on WordPress.org"
+msgstr "Lascia una recensione su WordPress.org"
+
+#: includes/update-gate.php:104
+msgid ""
+"Update WP Delete Post Copies to %s first. The PRO update becomes available "
+"right after."
+msgstr ""
+"Aggiorna prima WP Delete Post Copies alla versione %s. L'aggiornamento PRO "
+"sarà disponibile subito dopo."

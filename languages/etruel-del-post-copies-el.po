@@ -1,0 +1,2578 @@
+# Copyright (C) 2026 etruel Developments
+# This file is distributed under the same license as the WP Delete Post Copies plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Delete Post Copies 7.0.0\n"
+"Report-Msgid-Bugs-To: https://etruel.com/my-account/support/\n"
+"POT-Creation-Date: 2026-12-25 23:35+0000\n"
+"PO-Revision-Date: 2026-12-25 23:35+0000\n"
+"Last-Translator: Etruel Developments <translations@etruel.com>\n"
+"Language-Team: Etruel Developments <translations@etruel.com>\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_x:1,2c;_ex:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c\n"
+"X-Poedit-Basepath: ..\n"
+"X-Textdomain-Support: yes\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: lang\n"
+"X-Poedit-SearchPathExcluded-1: tools\n"
+"X-Domain: etruel-del-post-copies\n"
+
+#: edel-post-copies.php:168 edel-post-copies.php:169 edel-post-copies.php:245 includes/meta-boxes-campaign.php:741 includes/post-types.php:394 includes/post-types.php:666
+msgid "History"
+msgstr "Ιστορικό"
+
+#: edel-post-copies.php:177 edel-post-copies.php:178 includes/meta-boxes-campaign.php:1080 includes/settings/display-settings.php:22 includes/settings/display-settings.php:40
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+#: edel-post-copies.php:188
+msgid "Every Five Minutes"
+msgstr "Κάθε πέντε λεπτά"
+
+#: edel-post-copies.php:246
+msgid "Download CSV"
+msgstr "Λήψη CSV"
+
+#: edel-post-copies.php:248
+msgid "Every run of every rule. Copies still in the Trash can be restored from here."
+msgstr "Όλες οι εκτελέσεις όλων των κανόνων. Τα αντίγραφα που βρίσκονται ακόμη στα διαγραμμένα μπορούν να επαναφερθούν από εδώ."
+
+#: edel-post-copies.php:250
+msgid "Filter by rule"
+msgstr "Φιλτράρισμα ανά κανόνα"
+
+#: edel-post-copies.php:252
+msgid "All rules"
+msgstr "Όλοι οι κανόνες"
+
+#: edel-post-copies.php:257
+msgid "Filter by result"
+msgstr "Φιλτράρισμα ανά αποτέλεσμα"
+
+#: edel-post-copies.php:259
+msgid "All results"
+msgstr "Όλα τα αποτελέσματα"
+
+#: edel-post-copies.php:260 includes/meta-boxes-campaign.php:344 includes/post-types.php:354
+msgid "Completed"
+msgstr "Ολοκληρώθηκε"
+
+#: edel-post-copies.php:261 includes/meta-boxes-campaign.php:345
+msgid "Nothing to clean up"
+msgstr "Τίποτα για εκκαθάριση"
+
+#: edel-post-copies.php:262 includes/meta-boxes-campaign.php:346 includes/post-types.php:352
+msgid "Stopped"
+msgstr "Διακόπηκε"
+
+#: edel-post-copies.php:263
+msgid "With errors"
+msgstr "Με σφάλματα"
+
+#: edel-post-copies.php:278
+msgid "- WordPress 6.2 or higher needed!"
+msgstr "- Απαιτείται WordPress 6.2 ή νεότερη έκδοση!"
+
+#: edel-post-copies.php:282
+msgid "- PHP 7.4 or higher needed!"
+msgstr "- Απαιτείται PHP 7.4 ή νεότερη έκδοση!"
+
+#: edel-post-copies.php:68 edel-post-copies.php:73
+msgid "Cheatin&#8217; huh?"
+msgstr "Κάνετε ζαβολιές;"
+
+#: includes/admin-footer.php:28
+msgid "Thank you for using <a href=\"%1$s\" target=\"_blank\">WP Delete Post Copies</a>! Please <a href=\"%2$s\" target=\"_blank\">rate us</a> on <a href=\"%2$s\" target=\"_blank\">WordPress.org</a>"
+msgstr "Ευχαριστούμε που χρησιμοποιείτε το <a href=\"%1$s\" target=\"_blank\">WP Delete Post Copies</a>! Παρακαλούμε <a href=\"%2$s\" target=\"_blank\">αξιολογήστε μας</a> στο <a href=\"%2$s\" target=\"_blank\">WordPress.org</a>"
+
+#: includes/class-wpedpc-campaign.php:242
+msgid "Can't get property %s"
+msgstr "Αδυναμία λήψης της ιδιότητας %s"
+
+#: includes/class-wpedpc-campaign.php:263 includes/post-types.php:49
+msgid "New Rule"
+msgstr "Νέος κανόνας"
+
+#: includes/class-wpedpc-cleaner.php:271
+msgid "This post is not in the Trash any more."
+msgstr "Αυτό το άρθρο δεν βρίσκεται πια στα διαγραμμένα."
+
+#: includes/class-wpedpc-cleaner.php:274
+msgid "This post was not moved to the Trash by Duplicate Posts."
+msgstr "Αυτό το άρθρο δεν μετακινήθηκε στα διαγραμμένα από το Duplicate Posts."
+
+#: includes/class-wpedpc-cleaner.php:277
+msgid "You are not allowed to restore this post."
+msgstr "Δεν έχετε δικαίωμα να επαναφέρετε αυτό το άρθρο."
+
+#: includes/class-wpedpc-cleaner.php:284
+msgid "The post could not be restored."
+msgstr "Το άρθρο δεν ήταν δυνατό να επαναφερθεί."
+
+#: includes/class-wpedpc-finder.php:32
+msgid "The oldest post"
+msgstr "Το παλαιότερο άρθρο"
+
+#: includes/class-wpedpc-finder.php:33
+msgid "The newest post"
+msgstr "Το νεότερο άρθρο"
+
+#: includes/class-wpedpc-finder.php:34
+msgid "The most recently edited post"
+msgstr "Το πιο πρόσφατα τροποποιημένο άρθρο"
+
+#: includes/class-wpedpc-finder.php:35
+msgid "The post with most comments"
+msgstr "Το άρθρο με τα περισσότερα σχόλια"
+
+#: includes/class-wpedpc-finder.php:36
+msgid "The post with a featured image"
+msgstr "Το άρθρο με χαρακτηριστική εικόνα"
+
+#: includes/class-wpedpc-finder.php:64
+msgid "Duplicate posts"
+msgstr "Διπλότυπα άρθρα"
+
+#: includes/class-wpedpc-finder.php:65
+msgid "Posts with the same title or content. One post of each group is kept."
+msgstr "Άρθρα με τον ίδιο τίτλο ή περιεχόμενο. Διατηρείται ένα άρθρο από κάθε ομάδα."
+
+#: includes/class-wpedpc-help.php:125
+msgid "Example:"
+msgstr "Παράδειγμα:"
+
+#: includes/class-wpedpc-help.php:130
+msgid "Tip:"
+msgstr "Συμβουλή:"
+
+#: includes/class-wpedpc-help.php:136
+msgid "Start here"
+msgstr "Ξεκινήστε εδώ"
+
+#: includes/class-wpedpc-help.php:137
+msgid "This plugin finds posts that are repeated on your site and removes the extra copies. You keep one, the others go away."
+msgstr "Αυτό το πρόσθετο βρίσκει άρθρα που επαναλαμβάνονται στον ιστότοπό σας και αφαιρεί τα επιπλέον αντίγραφα. Κρατάτε ένα, τα υπόλοιπα φεύγουν."
+
+#: includes/class-wpedpc-help.php:138
+msgid "You tell it what to look for with a “rule”. A rule is a short list of instructions, like a note you leave for the plugin: “look at my posts, find the ones with the same title, keep the oldest one and move the rest to the Trash”."
+msgstr "Του λέτε τι να αναζητήσει με έναν «κανόνα». Ο κανόνας είναι μια σύντομη λίστα οδηγιών, σαν ένα σημείωμα που αφήνετε στο πρόσθετο: «κοίτα τα άρθρα μου, βρες όσα έχουν τον ίδιο τίτλο, κράτησε το παλαιότερο και μετακίνησε τα υπόλοιπα στα διαγραμμένα»."
+
+#: includes/class-wpedpc-help.php:139
+msgid "Your first clean-up in 4 steps"
+msgstr "Η πρώτη σας εκκαθάριση σε 4 βήματα"
+
+#: includes/class-wpedpc-help.php:141
+msgid "Click “Add New Rule” at the top of this page."
+msgstr "Κάντε κλικ στο «Προσθήκη νέου κανόνα» στο πάνω μέρος αυτής της σελίδας."
+
+#: includes/class-wpedpc-help.php:142
+msgid "Give it a name you will recognize, for example “Repeated news from feeds”. Leave the other options as they are: they are the safest ones."
+msgstr "Δώστε του ένα όνομα που θα αναγνωρίζετε, για παράδειγμα «Επαναλαμβανόμενα νέα από ροές». Αφήστε τις άλλες επιλογές όπως είναι: είναι οι ασφαλέστερες."
+
+#: includes/class-wpedpc-help.php:143
+msgid "Click “Scan”. Nothing is removed yet: you only see a list of what the rule found."
+msgstr "Κάντε κλικ στο «Σάρωση». Δεν αφαιρείται τίποτα ακόμη: βλέπετε μόνο μια λίστα με όσα βρήκε ο κανόνας."
+
+#: includes/class-wpedpc-help.php:144
+msgid "Look at the list. If it looks right, go to step 3 and click the clean-up button. The copies go to the Trash, so you can get them back."
+msgstr "Δείτε τη λίστα. Αν είναι σωστή, πηγαίνετε στο βήμα 3 και κάντε κλικ στο κουμπί εκκαθάρισης. Τα αντίγραφα πηγαίνουν στα διαγραμμένα, οπότε μπορείτε να τα επαναφέρετε."
+
+#: includes/class-wpedpc-help.php:146
+msgid "You import news with a feed and the same story arrives three times. A rule that compares titles finds those three posts, keeps one and moves the other two to the Trash."
+msgstr "Εισάγετε νέα από μια ροή και η ίδια είδηση έρχεται τρεις φορές. Ένας κανόνας που συγκρίνει τίτλους βρίσκει αυτά τα τρία άρθρα, κρατά ένα και μετακινεί τα άλλα δύο στα διαγραμμένα."
+
+#: includes/class-wpedpc-help.php:151
+msgid "This list"
+msgstr "Αυτή η λίστα"
+
+#: includes/class-wpedpc-help.php:152
+msgid "Each row is one rule. The columns tell you, at a glance, what each rule does:"
+msgstr "Κάθε γραμμή είναι ένας κανόνας. Οι στήλες σας δείχνουν με μια ματιά τι κάνει ο καθένας:"
+
+#: includes/class-wpedpc-help.php:154
+msgid "Schedule:"
+msgstr "Πρόγραμμα:"
+
+#: includes/class-wpedpc-help.php:154
+msgid "the On/Off switch. On means the rule runs by itself at the times you chose. Off means it only runs when you start it."
+msgstr "ο διακόπτης Ναι/Όχι. Το «Ναι» σημαίνει ότι ο κανόνας εκτελείται μόνος του τις ώρες που επιλέξατε. Το «Όχι» σημαίνει ότι εκτελείται μόνο όταν τον ξεκινάτε εσείς."
+
+#: includes/class-wpedpc-help.php:155
+msgid "Name:"
+msgstr "Όνομα:"
+
+#: includes/class-wpedpc-help.php:155
+msgid "click it to open the rule and change it."
+msgstr "κάντε κλικ για να ανοίξετε τον κανόνα και να τον αλλάξετε."
+
+#: includes/class-wpedpc-help.php:156
+msgid "Actions:"
+msgstr "Ενέργειες:"
+
+#: includes/class-wpedpc-help.php:156
+msgid "“Scan” checks the rule right here, under its row. “History” shows what the rule removed before."
+msgstr "η «Σάρωση» ελέγχει τον κανόνα εδώ, κάτω από τη γραμμή του. Το «Ιστορικό» δείχνει τι έχει αφαιρέσει ο κανόνας έως τώρα."
+
+#: includes/class-wpedpc-help.php:157
+msgid "Compares:"
+msgstr "Συγκρίνει:"
+
+#: includes/class-wpedpc-help.php:157
+msgid "what makes two posts “the same” (title, content or both) and which copy is kept."
+msgstr "τι κάνει δύο άρθρα «ίδια» (τίτλος, περιεχόμενο ή και τα δύο) και ποιο αντίγραφο διατηρείται."
+
+#: includes/class-wpedpc-help.php:158
+msgid "Looks in:"
+msgstr "Αναζητά σε:"
+
+#: includes/class-wpedpc-help.php:158
+msgid "which kind of content the rule checks (posts, pages…) and in which state (published, draft…)."
+msgstr "τι είδους περιεχόμενο ελέγχει ο κανόνας (άρθρα, σελίδες…) και σε ποια κατάσταση (δημοσιευμένο, προσχέδιο…)."
+
+#: includes/class-wpedpc-help.php:159
+msgid "Copies go to:"
+msgstr "Τα αντίγραφα πηγαίνουν:"
+
+#: includes/class-wpedpc-help.php:159
+msgid "“Trash” (you can undo it) or “Deleted permanently” (red: it cannot be undone)."
+msgstr "«Στα διαγραμμένα» (μπορείτε να το αναιρέσετε) ή «Οριστική διαγραφή» (με κόκκινο: δεν αναιρείται)."
+
+#: includes/class-wpedpc-help.php:160
+msgid "Last run:"
+msgstr "Τελευταία εκτέλεση:"
+
+#: includes/class-wpedpc-help.php:160
+msgid "how the last clean-up went. Click the colored label to see what it removed."
+msgstr "πώς πήγε η τελευταία εκκαθάριση. Κάντε κλικ στη χρωματιστή ετικέτα για να δείτε τι αφαίρεσε."
+
+#: includes/class-wpedpc-help.php:161
+msgid "Next run:"
+msgstr "Επόμενη εκτέλεση:"
+
+#: includes/class-wpedpc-help.php:161
+msgid "when the rule will run by itself, if its switch is On."
+msgstr "πότε θα εκτελεστεί ο κανόνας μόνος του, αν ο διακόπτης του είναι στο «Ναι»."
+
+#: includes/class-wpedpc-help.php:163
+msgid "The boxes at the top add up every rule: how many copies were removed in the last 30 days, runs with errors, the next automatic run and how many rules are switched On."
+msgstr "Τα πλαίσια στο πάνω μέρος αθροίζουν όλους τους κανόνες: πόσα αντίγραφα αφαιρέθηκαν τις τελευταίες 30 ημέρες, τις εκτελέσεις με σφάλματα, την επόμενη αυτόματη εκτέλεση και πόσοι κανόνες είναι στο «Ναι»."
+
+#: includes/class-wpedpc-help.php:164
+msgid "To check several rules at once, tick their boxes, choose “Scan” in “Bulk actions” and click “Apply”."
+msgstr "Για να ελέγξετε πολλούς κανόνες μαζί, επιλέξτε τα πλαίσιά τους, διαλέξτε «Σάρωση» στις «Μαζικές ενέργειες» και κάντε κλικ στην «Εφαρμογή»."
+
+#: includes/class-wpedpc-help.php:169
+msgid "Scan from the list"
+msgstr "Σάρωση από τη λίστα"
+
+#: includes/class-wpedpc-help.php:170
+msgid "The blue “Scan” button opens a small box under the rule. It tells you how many posts the rule would remove right now, without removing anything."
+msgstr "Το μπλε κουμπί «Σάρωση» ανοίγει ένα μικρό πλαίσιο κάτω από τον κανόνα. Σας λέει πόσα άρθρα θα αφαιρούσε ο κανόνας αυτή τη στιγμή, χωρίς να αφαιρέσει τίποτα."
+
+#: includes/class-wpedpc-help.php:171
+msgid "In that box you can:"
+msgstr "Σε αυτό το πλαίσιο μπορείτε να κάνετε:"
+
+#: includes/class-wpedpc-help.php:173 includes/class-wpedpc-help.php:203 includes/class-wpedpc-help.php:218
+msgid "Clean up:"
+msgstr "Εκκαθάριση:"
+
+#: includes/class-wpedpc-help.php:173
+msgid "the first button does what the rule says. If the rule deletes permanently, the button is red and you must type the number of posts to confirm."
+msgstr "το πρώτο κουμπί κάνει ό,τι λέει ο κανόνας. Αν ο κανόνας διαγράφει οριστικά, το κουμπί είναι κόκκινο και πρέπει να πληκτρολογήσετε τον αριθμό των άρθρων για επιβεβαίωση."
+
+#: includes/class-wpedpc-help.php:174
+msgid "See the list:"
+msgstr "Προβολή της λίστας:"
+
+#: includes/class-wpedpc-help.php:174
+msgid "opens a window with every post that would go, so you can read it before deciding."
+msgstr "ανοίγει ένα παράθυρο με όλα τα άρθρα που θα έφευγαν, για να το διαβάσετε πριν αποφασίσετε."
+
+#: includes/class-wpedpc-help.php:175
+msgid "Review and choose in the editor:"
+msgstr "Έλεγχος και επιλογή στον επεξεργαστή:"
+
+#: includes/class-wpedpc-help.php:175
+msgid "opens the rule at step 2, where you can untick posts or choose another copy to keep."
+msgstr "ανοίγει τον κανόνα στο βήμα 2, όπου μπορείτε να αποεπιλέξετε άρθρα ή να διαλέξετε άλλο αντίγραφο για διατήρηση."
+
+#: includes/class-wpedpc-help.php:177
+msgid "The box says “3 copies would be removed from 2 groups. The copies go to the Trash.” You click “See the list”, check the titles, close the window and click “Move 3 copies to Trash”. A green check tells you it is done."
+msgstr "Το πλαίσιο λέει «3 αντίγραφα από 2 ομάδες θα αφαιρούνταν. Τα αντίγραφα πηγαίνουν στα διαγραμμένα.» Κάνετε κλικ στο «Προβολή της λίστας», ελέγχετε τους τίτλους, κλείνετε το παράθυρο και κάνετε κλικ στο «Μετακίνηση 3 αντιγράφων στα διαγραμμένα». Ένα πράσινο σημάδι σας λέει ότι ολοκληρώθηκε."
+
+#: includes/class-wpedpc-help.php:178
+msgid "If you want to keep one of those posts, do not clean up from the list: use “Review and choose in the editor”. The list always removes everything the rule found."
+msgstr "Αν θέλετε να κρατήσετε κάποιο από αυτά τα άρθρα, μην κάνετε εκκαθάριση από τη λίστα: χρησιμοποιήστε το «Έλεγχος και επιλογή στον επεξεργαστή». Η λίστα αφαιρεί πάντα όλα όσα βρήκε ο κανόνας."
+
+#: includes/class-wpedpc-help.php:183
+msgid "Stay safe"
+msgstr "Για την ασφάλειά σας"
+
+#: includes/class-wpedpc-help.php:184
+msgid "The plugin is careful, but these habits keep you out of trouble:"
+msgstr "Το πρόσθετο είναι προσεκτικό, αλλά αυτές οι συνήθειες θα σας γλιτώσουν από προβλήματα:"
+
+#: includes/class-wpedpc-help.php:186
+msgid "Use “Move to Trash”. If something goes wrong, you get the posts back from the Trash or from History. WordPress empties the Trash after 30 days."
+msgstr "Χρησιμοποιήστε το «Μετακίνηση στα διαγραμμένα». Αν κάτι πάει στραβά, επαναφέρετε τα άρθρα από τα διαγραμμένα ή από το ιστορικό. Το WordPress αδειάζει τα διαγραμμένα μετά από 30 ημέρες."
+
+#: includes/class-wpedpc-help.php:187
+msgid "Always look at the list (Scan) before cleaning up, above all the first time you use a rule."
+msgstr "Να βλέπετε πάντα τη λίστα («Σάρωση») πριν από την εκκαθάριση, ειδικά την πρώτη φορά που χρησιμοποιείτε έναν κανόνα."
+
+#: includes/class-wpedpc-help.php:188
+msgid "Make a backup of your site before a big clean-up, above all with “Delete permanently”."
+msgstr "Κρατήστε αντίγραφο ασφαλείας του ιστότοπού σας πριν από μια μεγάλη εκκαθάριση, ειδικά με την «Οριστική διαγραφή»."
+
+#: includes/class-wpedpc-help.php:189
+msgid "Protect the posts that must never go: in the rule (“Never touch these posts”) or for every rule in Settings."
+msgstr "Προστατέψτε τα άρθρα που δεν πρέπει ποτέ να φύγουν: στον κανόνα («Να μην πειραχτούν ποτέ αυτά τα άρθρα») ή για όλους τους κανόνες στις ρυθμίσεις."
+
+#: includes/class-wpedpc-help.php:191
+msgid "The plugin never touches: your front page, your posts page, your privacy policy page, the posts you protect, posts already in the Trash, and the copy that is kept in each group."
+msgstr "Το πρόσθετο δεν πειράζει ποτέ: την αρχική σας σελίδα, τη σελίδα άρθρων, τη σελίδα πολιτικής απορρήτου, τα άρθρα που προστατεύετε, τα άρθρα που είναι ήδη στα διαγραμμένα και το αντίγραφο που διατηρείται σε κάθε ομάδα."
+
+#: includes/class-wpedpc-help.php:192
+msgid "Your “Contact” page has the same title as an old draft. Add “Contact” to the protected posts in Settings and no rule will ever remove it."
+msgstr "Η σελίδα σας «Επικοινωνία» έχει τον ίδιο τίτλο με ένα παλιό προσχέδιο. Προσθέστε την «Επικοινωνία» στα προστατευμένα άρθρα στις ρυθμίσεις και κανένας κανόνας δεν θα την αφαιρέσει ποτέ."
+
+#: includes/class-wpedpc-help.php:197
+msgid "Words used here"
+msgstr "Λέξεις που χρησιμοποιούνται εδώ"
+
+#: includes/class-wpedpc-help.php:199
+msgid "Rule:"
+msgstr "Κανόνας:"
+
+#: includes/class-wpedpc-help.php:199
+msgid "your instructions: what to compare, where to look and what to do with the copies."
+msgstr "οι οδηγίες σας: τι να συγκριθεί, πού να γίνει αναζήτηση και τι να γίνει με τα αντίγραφα."
+
+#: includes/class-wpedpc-help.php:200
+msgid "Copy (or duplicate):"
+msgstr "Αντίγραφο (ή διπλότυπο):"
+
+#: includes/class-wpedpc-help.php:200
+msgid "a post that is the same as another one, by title, by content or by both."
+msgstr "ένα άρθρο ίδιο με κάποιο άλλο, ως προς τον τίτλο, το περιεχόμενο ή και τα δύο."
+
+#: includes/class-wpedpc-help.php:201
+msgid "Group:"
+msgstr "Ομάδα:"
+
+#: includes/class-wpedpc-help.php:201
+msgid "all the posts that are the same as each other. One stays, the rest are copies."
+msgstr "όλα τα άρθρα που είναι ίδια μεταξύ τους. Ένα μένει, τα υπόλοιπα είναι αντίγραφα."
+
+#: includes/class-wpedpc-help.php:202
+msgid "Scan:"
+msgstr "Σάρωση:"
+
+#: includes/class-wpedpc-help.php:202
+msgid "look for copies and show them. It never removes anything."
+msgstr "αναζήτηση αντιγράφων και εμφάνισή τους. Δεν αφαιρεί ποτέ τίποτα."
+
+#: includes/class-wpedpc-help.php:203
+msgid "remove the copies: to the Trash or permanently, as the rule says."
+msgstr "αφαίρεση των αντιγράφων: στα διαγραμμένα ή οριστικά, όπως λέει ο κανόνας."
+
+#: includes/class-wpedpc-help.php:204
+msgid "Run:"
+msgstr "Εκτέλεση:"
+
+#: includes/class-wpedpc-help.php:204
+msgid "one clean-up, started by you (Manual) or by the schedule (Scheduled)."
+msgstr "μία εκκαθάριση, που την ξεκινήσατε εσείς (Χειροκίνητα) ή το πρόγραμμα (Προγραμματισμένα)."
+
+#: includes/class-wpedpc-help.php:205
+msgid "Trash:"
+msgstr "Διαγραμμένα:"
+
+#: includes/class-wpedpc-help.php:205
+msgid "the WordPress recycle bin. Posts there can be restored."
+msgstr "τα διαγραμμένα του WordPress. Τα άρθρα που βρίσκονται εκεί μπορούν να επαναφερθούν."
+
+#: includes/class-wpedpc-help.php:213
+msgid "The 3 steps"
+msgstr "Τα 3 βήματα"
+
+#: includes/class-wpedpc-help.php:214
+msgid "A rule is made in three steps. You can go back to any step at any time with the numbers at the top."
+msgstr "Ένας κανόνας δημιουργείται σε τρία βήματα. Μπορείτε να επιστρέψετε σε οποιοδήποτε βήμα, οποτεδήποτε, με τους αριθμούς στο πάνω μέρος."
+
+#: includes/class-wpedpc-help.php:216
+msgid "What to compare:"
+msgstr "Τι να συγκριθεί:"
+
+#: includes/class-wpedpc-help.php:216
+msgid "you choose what makes two posts “the same”, where to look, which copy stays and what happens to the others. Click “Save” to keep the rule, or “Scan” to save it and see the results."
+msgstr "επιλέγετε τι κάνει δύο άρθρα «ίδια», πού να γίνει αναζήτηση, ποιο αντίγραφο μένει και τι γίνεται με τα υπόλοιπα. Κάντε κλικ στην «Αποθήκευση» για να κρατήσετε τον κανόνα ή στη «Σάρωση» για να τον αποθηκεύσετε και να δείτε τα αποτελέσματα."
+
+#: includes/class-wpedpc-help.php:217
+msgid "Review:"
+msgstr "Έλεγχος:"
+
+#: includes/class-wpedpc-help.php:217
+msgid "the list of what was found. Nothing has been removed yet. Here you can untick posts, keep a different copy or skip one."
+msgstr "η λίστα με όσα βρέθηκαν. Δεν έχει αφαιρεθεί τίποτα ακόμη. Εδώ μπορείτε να αποεπιλέξετε άρθρα, να κρατήσετε άλλο αντίγραφο ή να παραλείψετε κάποιο."
+
+#: includes/class-wpedpc-help.php:218
+msgid "a summary and the button that removes the selected posts right away."
+msgstr "μια σύνοψη και το κουμπί που αφαιρεί αμέσως τα επιλεγμένα άρθρα."
+
+#: includes/class-wpedpc-help.php:220
+msgid "If the rule has a schedule, you do not have to clean up now: “Save and close” saves the rule and goes back to the list, and the next automatic run does the work."
+msgstr "Αν ο κανόνας έχει πρόγραμμα, δεν χρειάζεται να κάνετε εκκαθάριση τώρα: η «Αποθήκευση και κλείσιμο» αποθηκεύει τον κανόνα και επιστρέφει στη λίστα, και η επόμενη αυτόματη εκτέλεση κάνει τη δουλειά."
+
+#: includes/class-wpedpc-help.php:221
+msgid "You create “Repeated news”, compare by title, click “Scan”, see 12 copies in 5 groups, untick one you want to keep, go to step 3 and click “Move 11 copies to Trash”."
+msgstr "Δημιουργείτε τον κανόνα «Επαναλαμβανόμενα νέα», συγκρίνετε με βάση τον τίτλο, κάνετε κλικ στη «Σάρωση», βλέπετε 12 αντίγραφα σε 5 ομάδες, αποεπιλέγετε ένα που θέλετε να κρατήσετε, πηγαίνετε στο βήμα 3 και κάνετε κλικ στο «Μετακίνηση 11 αντιγράφων στα διαγραμμένα»."
+
+#: includes/class-wpedpc-help.php:226
+msgid "First choose what the rule removes. Without add-ons, it removes duplicate posts. With WP Delete Post Copies PRO you can also choose “Old posts”, which removes posts older than a date."
+msgstr "Πρώτα επιλέξτε τι αφαιρεί ο κανόνας. Χωρίς επεκτάσεις, αφαιρεί διπλότυπα άρθρα. Με το WP Delete Post Copies PRO μπορείτε επίσης να επιλέξετε «Παλιά άρθρα», που αφαιρεί άρθρα παλαιότερα από μια ημερομηνία."
+
+#: includes/class-wpedpc-help.php:227 includes/meta-boxes-campaign.php:804
+msgid "What counts as a duplicate"
+msgstr "Τι θεωρείται διπλότυπο"
+
+#: includes/class-wpedpc-help.php:229
+msgid "Same title:"
+msgstr "Ίδιος τίτλος:"
+
+#: includes/class-wpedpc-help.php:229
+msgid "posts with exactly the same title, even if the text is different. The most common choice for feeds."
+msgstr "άρθρα με ακριβώς τον ίδιο τίτλο, ακόμη και αν το κείμενο είναι διαφορετικό. Η πιο συνηθισμένη επιλογή για ροές."
+
+#: includes/class-wpedpc-help.php:230
+msgid "Same content:"
+msgstr "Ίδιο περιεχόμενο:"
+
+#: includes/class-wpedpc-help.php:230
+msgid "posts with exactly the same text, even if the titles are different."
+msgstr "άρθρα με ακριβώς το ίδιο κείμενο, ακόμη και αν οι τίτλοι είναι διαφορετικοί."
+
+#: includes/class-wpedpc-help.php:231
+msgid "Same title and content:"
+msgstr "Ίδιος τίτλος και περιεχόμενο:"
+
+#: includes/class-wpedpc-help.php:231
+msgid "only exact copies. The safest choice: it finds fewer posts, but never two different posts."
+msgstr "μόνο ακριβή αντίγραφα. Η ασφαλέστερη επιλογή: βρίσκει λιγότερα άρθρα, αλλά ποτέ δύο διαφορετικά."
+
+#: includes/class-wpedpc-help.php:233
+msgid "“Ignore capitalization and extra spaces” treats “Big News” and “big  news ” as the same title."
+msgstr "Το «Αγνόηση κεφαλαίων και επιπλέον κενών» θεωρεί τα «Μεγάλη Είδηση» και «μεγάλη  είδηση » ως τον ίδιο τίτλο."
+
+#: includes/class-wpedpc-help.php:234
+msgid "“Rain in Madrid” (Monday) and “Rain in Madrid” (Tuesday) with different text: “Same title” finds them, “Same title and content” does not."
+msgstr "«Βροχή στη Μαδρίτη» (Δευτέρα) και «Βροχή στη Μαδρίτη» (Τρίτη) με διαφορετικό κείμενο: το «Ίδιος τίτλος» τα βρίσκει, το «Ίδιος τίτλος και περιεχόμενο» όχι."
+
+#: includes/class-wpedpc-help.php:235 includes/meta-boxes-campaign.php:748
+msgid "What to compare"
+msgstr "Τι να συγκριθεί"
+
+#: includes/class-wpedpc-help.php:239 includes/meta-boxes-campaign.php:826
+msgid "Which copy stays"
+msgstr "Ποιο αντίγραφο μένει"
+
+#: includes/class-wpedpc-help.php:240
+msgid "In each group, one post stays and the others are removed. You choose which one stays:"
+msgstr "Σε κάθε ομάδα μένει ένα άρθρο και τα υπόλοιπα αφαιρούνται. Εσείς επιλέγετε ποιο μένει:"
+
+#: includes/class-wpedpc-help.php:242
+msgid "The oldest post:"
+msgstr "Το παλαιότερο άρθρο:"
+
+#: includes/class-wpedpc-help.php:242
+msgid "the first one published. Good to keep the original link that Google already knows."
+msgstr "το πρώτο που δημοσιεύτηκε. Καλό για να κρατήσετε τον αρχικό σύνδεσμο που γνωρίζει ήδη η Google."
+
+#: includes/class-wpedpc-help.php:243
+msgid "The newest post:"
+msgstr "Το νεότερο άρθρο:"
+
+#: includes/class-wpedpc-help.php:243
+msgid "the last one published."
+msgstr "το τελευταίο που δημοσιεύτηκε."
+
+#: includes/class-wpedpc-help.php:244
+msgid "The most recently edited post:"
+msgstr "Το πιο πρόσφατα τροποποιημένο άρθρο:"
+
+#: includes/class-wpedpc-help.php:244
+msgid "the one someone changed last, probably the most up to date."
+msgstr "αυτό που άλλαξε κάποιος τελευταίο, πιθανότατα το πιο ενημερωμένο."
+
+#: includes/class-wpedpc-help.php:245
+msgid "The post with most comments:"
+msgstr "Το άρθρο με τα περισσότερα σχόλια:"
+
+#: includes/class-wpedpc-help.php:245
+msgid "so you do not lose the conversation."
+msgstr "για να μη χάσετε τη συζήτηση."
+
+#: includes/class-wpedpc-help.php:246
+msgid "The post with a featured image:"
+msgstr "Το άρθρο με χαρακτηριστική εικόνα:"
+
+#: includes/class-wpedpc-help.php:246
+msgid "keeps the copy that has a picture."
+msgstr "κρατά το αντίγραφο που έχει εικόνα."
+
+#: includes/class-wpedpc-help.php:248
+msgid "Three copies of “Summer sale”: one from May with 8 comments, two from June without comments. With “The post with most comments”, the May post stays and the two June posts go."
+msgstr "Τρία αντίγραφα του «Καλοκαιρινές εκπτώσεις»: ένα του Μαΐου με 8 σχόλια και δύο του Ιουνίου χωρίς σχόλια. Με το «Το άρθρο με τα περισσότερα σχόλια», μένει αυτό του Μαΐου και φεύγουν τα δύο του Ιουνίου."
+
+#: includes/class-wpedpc-help.php:249
+msgid "In step 2 you can still choose another copy in any group with “Keep this one”."
+msgstr "Στο βήμα 2 μπορείτε ακόμη να επιλέξετε άλλο αντίγραφο σε οποιαδήποτε ομάδα με το «Διατήρηση αυτού»."
+
+#: includes/class-wpedpc-help.php:254 includes/meta-boxes-campaign.php:796
+msgid "Where to look"
+msgstr "Πού να γίνει αναζήτηση"
+
+#: includes/class-wpedpc-help.php:256
+msgid "Post types:"
+msgstr "Τύποι περιεχομένου:"
+
+#: includes/class-wpedpc-help.php:256
+msgid "posts, pages, products… The number next to each one is how many are published. Internal types are hidden behind “Show internal types” because you rarely need them."
+msgstr "άρθρα, σελίδες, προϊόντα… Ο αριθμός δίπλα σε κάθε τύπο δείχνει πόσα είναι δημοσιευμένα. Οι εσωτερικοί τύποι κρύβονται πίσω από το «Εμφάνιση εσωτερικών τύπων», γιατί σπάνια τους χρειάζεστε."
+
+#: includes/class-wpedpc-help.php:257
+msgid "Statuses:"
+msgstr "Καταστάσεις:"
+
+#: includes/class-wpedpc-help.php:257
+msgid "published, drafts, scheduled, pending or private. Only posts in the ticked statuses are checked."
+msgstr "δημοσιευμένα, προσχέδια, προγραμματισμένα, σε εκκρεμότητα ή ιδιωτικά. Ελέγχονται μόνο άρθρα στις επιλεγμένες καταστάσεις."
+
+#: includes/class-wpedpc-help.php:258
+msgid "Categories:"
+msgstr "Κατηγορίες:"
+
+#: includes/class-wpedpc-help.php:258
+msgid "“All categories” or only some. With “only some”, a post must be in one of them to be checked."
+msgstr "«Όλες οι κατηγορίες» ή μόνο ορισμένες. Με ορισμένες, ένα άρθρο πρέπει να ανήκει σε μία από αυτές για να ελεγχθεί."
+
+#: includes/class-wpedpc-help.php:259
+msgid "Never touch these posts:"
+msgstr "Να μην πειραχτούν ποτέ αυτά τα άρθρα:"
+
+#: includes/class-wpedpc-help.php:259
+msgid "type a title and pick the post. This rule will never remove it."
+msgstr "πληκτρολογήστε έναν τίτλο και επιλέξτε το άρθρο. Αυτός ο κανόνας δεν θα το αφαιρέσει ποτέ."
+
+#: includes/class-wpedpc-help.php:261
+msgid "Your feeds only write in the “News” category. Choose “only some categories” and tick “News”: the rule will not look at the rest of your blog."
+msgstr "Οι ροές σας γράφουν μόνο στην κατηγορία «Νέα». Επιλέξτε «Μόνο άρθρα σε αυτές τις κατηγορίες» και σημειώστε τα «Νέα»: ο κανόνας δεν θα κοιτάξει το υπόλοιπο ιστολόγιο."
+
+#: includes/class-wpedpc-help.php:266
+msgid "Trash or delete"
+msgstr "Διαγραμμένα ή οριστική διαγραφή"
+
+#: includes/class-wpedpc-help.php:268
+msgid "Move to Trash (recommended):"
+msgstr "Μετακίνηση στα διαγραμμένα (συνιστάται):"
+
+#: includes/class-wpedpc-help.php:268
+msgid "the copies go to the WordPress Trash. You can restore them from there or from History for 30 days."
+msgstr "τα αντίγραφα πηγαίνουν στα διαγραμμένα του WordPress. Μπορείτε να τα επαναφέρετε από εκεί ή από το ιστορικό για 30 ημέρες."
+
+#: includes/class-wpedpc-help.php:269
+msgid "Delete permanently:"
+msgstr "Οριστική διαγραφή:"
+
+#: includes/class-wpedpc-help.php:269
+msgid "the copies, their comments and their custom fields are erased at once. There is no way back."
+msgstr "τα αντίγραφα, τα σχόλια και τα προσαρμοσμένα πεδία τους σβήνονται αμέσως. Δεν υπάρχει επιστροφή."
+
+#: includes/class-wpedpc-help.php:271 includes/meta-boxes-campaign.php:858
+msgid "Attached files"
+msgstr "Συνημμένα αρχεία"
+
+#: includes/class-wpedpc-help.php:272
+msgid "Only with “Delete permanently” you can also delete the files (images, PDFs…) attached to the removed copies. A file that another post still uses is never deleted, and History tells you which files went and which stayed."
+msgstr "Μόνο με την «Οριστική διαγραφή» μπορείτε να διαγράψετε και τα αρχεία (εικόνες, PDF…) που είναι συνημμένα στα αντίγραφα που αφαιρούνται. Ένα αρχείο που χρησιμοποιείται ακόμη από άλλο άρθρο δεν διαγράφεται ποτέ, και το ιστορικό σας λέει ποια αρχεία έφυγαν και ποια έμειναν."
+
+#: includes/class-wpedpc-help.php:273
+msgid "“Advanced” can also delete images found inside the text of the removed copies, only if they are in your uploads folder and nobody else uses them."
+msgstr "Τα «Για προχωρημένους» μπορούν επίσης να διαγράψουν εικόνες που βρίσκονται στο κείμενο των αντιγράφων που αφαιρούνται, μόνο αν βρίσκονται στον φάκελο μεταφορτώσεων και δεν τις χρησιμοποιεί κανείς άλλος."
+
+#: includes/class-wpedpc-help.php:274
+msgid "A copy has photo.jpg attached and the kept post uses logo.png, which the copy also shows. With “Delete files attached only to the removed posts”, photo.jpg is deleted and logo.png stays."
+msgstr "Ένα αντίγραφο έχει συνημμένο το foto.jpg και το άρθρο που διατηρείται χρησιμοποιεί το logo.png, που εμφανίζεται και στο αντίγραφο. Με το «Διαγραφή αρχείων που είναι συνημμένα μόνο στα άρθρα που αφαιρούνται», το foto.jpg διαγράφεται και το logo.png μένει."
+
+#: includes/class-wpedpc-help.php:279 includes/meta-boxes-campaign.php:1102
+msgid "Run automatically"
+msgstr "Αυτόματη εκτέλεση"
+
+#: includes/class-wpedpc-help.php:280
+msgid "Switch on “Run automatically” and choose when. The preview under the options shows, in words, when the next runs will be."
+msgstr "Ενεργοποιήστε την «Αυτόματη εκτέλεση» και επιλέξτε πότε. Η προεπισκόπηση κάτω από τις επιλογές δείχνει, με λόγια, πότε θα γίνουν οι επόμενες εκτελέσεις."
+
+#: includes/class-wpedpc-help.php:282
+msgid "At regular intervals:"
+msgstr "Σε τακτά διαστήματα:"
+
+#: includes/class-wpedpc-help.php:282
+msgid "for example every 30 minutes or every 6 hours."
+msgstr "για παράδειγμα κάθε 30 λεπτά ή κάθε 6 ώρες."
+
+#: includes/class-wpedpc-help.php:283
+msgid "On certain days of the week:"
+msgstr "Ορισμένες ημέρες της εβδομάδας:"
+
+#: includes/class-wpedpc-help.php:283
+msgid "tick the days and add up to 4 times. Example: Monday to Friday at 03:00."
+msgstr "σημειώστε τις ημέρες και προσθέστε έως 4 ώρες. Παράδειγμα: Δευτέρα έως Παρασκευή στις 03:00."
+
+#: includes/class-wpedpc-help.php:284
+msgid "Once a month:"
+msgstr "Μία φορά τον μήνα:"
+
+#: includes/class-wpedpc-help.php:284
+msgid "a day of the month and a time. Example: day 1 at 02:30."
+msgstr "μια ημέρα του μήνα και μια ώρα. Παράδειγμα: ημέρα 1 στις 02:30."
+
+#: includes/class-wpedpc-help.php:285
+msgid "Advanced:"
+msgstr "Για προχωρημένους:"
+
+#: includes/class-wpedpc-help.php:285
+msgid "a cron expression, for people who know them. Example: “0 3 * * 1-5” means 03:00 from Monday to Friday."
+msgstr "μια έκφραση cron, για όσους τις γνωρίζουν. Παράδειγμα: το «0 3 * * 1-5» σημαίνει 03:00 από Δευτέρα έως Παρασκευή."
+
+#: includes/class-wpedpc-help.php:287
+msgid "Automatic runs follow the saved rule: what to compare, which copy stays and Trash or delete. They do not use the posts you untick in step 2. To keep a post forever, add it to “Never touch these posts”."
+msgstr "Οι αυτόματες εκτελέσεις ακολουθούν τον αποθηκευμένο κανόνα: τι να συγκριθεί, ποιο αντίγραφο μένει και διαγραμμένα ή οριστική διαγραφή. Δεν λαμβάνουν υπόψη τα άρθρα που αποεπιλέγετε στο βήμα 2. Για να κρατήσετε ένα άρθρο για πάντα, προσθέστε το στο «Να μην πειραχτούν ποτέ αυτά τα άρθρα»."
+
+#: includes/class-wpedpc-help.php:288
+msgid "WordPress runs scheduled tasks when someone visits the site. On a site with very few visits, a run may start a little late."
+msgstr "Το WordPress εκτελεί τις προγραμματισμένες εργασίες όταν κάποιος επισκέπτεται τον ιστότοπο. Σε έναν ιστότοπο με ελάχιστες επισκέψεις, μια εκτέλεση μπορεί να ξεκινήσει λίγο αργότερα."
+
+#: includes/class-wpedpc-help.php:293 includes/meta-boxes-campaign.php:897
+msgid "Step 2: Review"
+msgstr "Βήμα 2: Έλεγχος"
+
+#: includes/class-wpedpc-help.php:294
+msgid "Here you see every group of copies. Nothing is removed until step 3."
+msgstr "Εδώ βλέπετε όλες τις ομάδες αντιγράφων. Δεν αφαιρείται τίποτα έως το βήμα 3."
+
+#: includes/class-wpedpc-help.php:296
+msgid "Checkbox of a group:"
+msgstr "Πλαίσιο επιλογής μιας ομάδας:"
+
+#: includes/class-wpedpc-help.php:296
+msgid "untick it to leave that whole group as it is."
+msgstr "αποεπιλέξτε το για να αφήσετε όλη την ομάδα όπως είναι."
+
+#: includes/class-wpedpc-help.php:297
+msgid "Keep this one:"
+msgstr "Διατήρηση αυτού:"
+
+#: includes/class-wpedpc-help.php:297
+msgid "makes that post the one that stays in its group."
+msgstr "κάνει αυτό το άρθρο να είναι εκείνο που μένει στην ομάδα του."
+
+#: includes/class-wpedpc-help.php:298
+msgid "Skip:"
+msgstr "Παράλειψη:"
+
+#: includes/class-wpedpc-help.php:298
+msgid "leaves one copy alone this time."
+msgstr "αφήνει ένα αντίγραφο ήσυχο αυτή τη φορά."
+
+#: includes/class-wpedpc-help.php:299
+msgid "View:"
+msgstr "Προβολή:"
+
+#: includes/class-wpedpc-help.php:299
+msgid "opens the post in a new tab, to compare."
+msgstr "ανοίγει το άρθρο σε νέα καρτέλα, για σύγκριση."
+
+#: includes/class-wpedpc-help.php:300
+msgid "Filter by title:"
+msgstr "Φιλτράρισμα ανά τίτλο:"
+
+#: includes/class-wpedpc-help.php:300
+msgid "type a few words or a post ID to find a group quickly."
+msgstr "πληκτρολογήστε μερικές λέξεις ή το ID ενός άρθρου για να βρείτε γρήγορα μια ομάδα."
+
+#: includes/class-wpedpc-help.php:301
+msgid "Save and close:"
+msgstr "Αποθήκευση και κλείσιμο:"
+
+#: includes/class-wpedpc-help.php:301
+msgid "saves the rule and goes back to the list without cleaning up. If the rule runs on a schedule and you unticked posts, it offers to protect them so the automatic run keeps them."
+msgstr "αποθηκεύει τον κανόνα και επιστρέφει στη λίστα χωρίς εκκαθάριση. Αν ο κανόνας εκτελείται με πρόγραμμα και αποεπιλέξατε άρθρα, προτείνει να τα προστατέψει ώστε η αυτόματη εκτέλεση να τα διατηρήσει."
+
+#: includes/class-wpedpc-help.php:303
+msgid "In the group “Weekly menu” the rule keeps the oldest post, but you prefer the newest one because it has the new prices. Click “Keep this one” on the newest post."
+msgstr "Στην ομάδα «Μενού της εβδομάδας» ο κανόνας κρατά το παλαιότερο άρθρο, αλλά εσείς προτιμάτε το νεότερο γιατί έχει τις νέες τιμές. Κάντε κλικ στο «Διατήρηση αυτού» στο νεότερο άρθρο."
+
+#: includes/class-wpedpc-help.php:310
+msgid "Reading History"
+msgstr "Πώς διαβάζεται το ιστορικό"
+
+#: includes/class-wpedpc-help.php:311
+msgid "Every clean-up of every rule is listed here, the newest first. Each line is one run."
+msgstr "Εδώ εμφανίζεται κάθε εκκαθάριση κάθε κανόνα, με τις νεότερες πρώτες. Κάθε γραμμή είναι μία εκτέλεση."
+
+#: includes/class-wpedpc-help.php:313
+msgid "When:"
+msgstr "Πότε:"
+
+#: includes/class-wpedpc-help.php:313
+msgid "click the date to open the list of posts of that run."
+msgstr "κάντε κλικ στην ημερομηνία για να ανοίξετε τη λίστα των άρθρων αυτής της εκτέλεσης."
+
+#: includes/class-wpedpc-help.php:314
+msgid "Started by:"
+msgstr "Εκκίνηση από:"
+
+#: includes/class-wpedpc-help.php:314
+msgid "“Manual” if a person clicked the button, “Scheduled” if the rule ran by itself."
+msgstr "«Χειροκίνητα» αν κάποιος έκανε κλικ στο κουμπί, «Προγραμματισμένα» αν ο κανόνας εκτελέστηκε μόνος του."
+
+#: includes/class-wpedpc-help.php:315
+msgid "Result:"
+msgstr "Αποτέλεσμα:"
+
+#: includes/class-wpedpc-help.php:315
+msgid "green “Completed”, gray “Nothing to clean up”, yellow “Stopped” or red with the number of errors."
+msgstr "πράσινο «Ολοκληρώθηκε», γκρι «Τίποτα για εκκαθάριση», κίτρινο «Διακόπηκε» ή κόκκινο με τον αριθμό των σφαλμάτων."
+
+#: includes/class-wpedpc-help.php:316
+msgid "Removed:"
+msgstr "Αφαιρέθηκαν:"
+
+#: includes/class-wpedpc-help.php:316
+msgid "how many posts went to the Trash or were deleted, and how many attached files were deleted."
+msgstr "πόσα άρθρα πήγαν στα διαγραμμένα ή διαγράφηκαν οριστικά και πόσα συνημμένα αρχεία διαγράφηκαν."
+
+#: includes/class-wpedpc-help.php:317
+msgid "Took:"
+msgstr "Διάρκεια:"
+
+#: includes/class-wpedpc-help.php:317
+msgid "how long the run lasted."
+msgstr "πόση ώρα κράτησε η εκτέλεση."
+
+#: includes/class-wpedpc-help.php:319
+msgid "Inside a run, each post shows its title, the post it was a copy of, the files deleted or kept with it, and its state today (In Trash, Restored, Deleted…)."
+msgstr "Μέσα σε μια εκτέλεση, κάθε άρθρο δείχνει τον τίτλο του, το άρθρο του οποίου ήταν αντίγραφο, τα αρχεία που διαγράφηκαν ή διατηρήθηκαν μαζί του και την τωρινή του κατάσταση (Στα διαγραμμένα, Επαναφέρθηκε, Διαγράφηκε…)."
+
+#: includes/class-wpedpc-help.php:320
+msgid "Use the filters at the top to see only one rule or only the runs with errors."
+msgstr "Χρησιμοποιήστε τα φίλτρα στο πάνω μέρος για να δείτε μόνο έναν κανόνα ή μόνο τις εκτελέσεις με σφάλματα."
+
+#: includes/class-wpedpc-help.php:325
+msgid "Undo a clean-up"
+msgstr "Αναίρεση μιας εκκαθάρισης"
+
+#: includes/class-wpedpc-help.php:326
+msgid "Posts that went to the Trash can come back. Open the run, find the post and click “Restore”. It goes back to the state it had before (published, draft…)."
+msgstr "Τα άρθρα που πήγαν στα διαγραμμένα μπορούν να επιστρέψουν. Ανοίξτε την εκτέλεση, βρείτε το άρθρο και κάντε κλικ στην «Επαναφορά». Επιστρέφει στην κατάσταση που είχε πριν (δημοσιευμένο, προσχέδιο…)."
+
+#: includes/class-wpedpc-help.php:328
+msgid "“In Trash”: it can be restored."
+msgstr "«Στα διαγραμμένα»: μπορεί να επαναφερθεί."
+
+#: includes/class-wpedpc-help.php:329
+msgid "“Restored”: it is back on your site."
+msgstr "«Επαναφέρθηκε»: βρίσκεται ξανά στον ιστότοπό σας."
+
+#: includes/class-wpedpc-help.php:330
+msgid "“Deleted” or “Trash emptied”: it is gone for good. Only a backup of your site can bring it back."
+msgstr "«Διαγράφηκε» ή «Τα διαγραμμένα άδειασαν»: έφυγε οριστικά. Μόνο ένα αντίγραφο ασφαλείας του ιστότοπού σας μπορεί να το φέρει πίσω."
+
+#: includes/class-wpedpc-help.php:332
+msgid "Yesterday a rule moved 40 copies to the Trash and today you notice one of them was a different event with the same name. Open yesterday’s run, find it and click “Restore”. Then add it to “Never touch these posts” in that rule."
+msgstr "Χθες ένας κανόνας μετακίνησε 40 αντίγραφα στα διαγραμμένα και σήμερα παρατηρείτε ότι ένα από αυτά ήταν άλλη εκδήλωση με το ίδιο όνομα. Ανοίξτε τη χθεσινή εκτέλεση, βρείτε το και κάντε κλικ στην «Επαναφορά». Έπειτα προσθέστε το στο «Να μην πειραχτούν ποτέ αυτά τα άρθρα» σε αυτόν τον κανόνα."
+
+#: includes/class-wpedpc-help.php:337
+msgid "CSV report"
+msgstr "Αναφορά CSV"
+
+#: includes/class-wpedpc-help.php:338
+msgid "“Download CSV” saves the history as a spreadsheet file that opens in Excel, Google Sheets or LibreOffice. There is one for all the history (top of this page) and one per run (inside each run)."
+msgstr "Η «Λήψη CSV» αποθηκεύει το ιστορικό ως αρχείο υπολογιστικού φύλλου που ανοίγει σε Excel, Google Sheets ή LibreOffice. Υπάρχει ένα για όλο το ιστορικό (στο πάνω μέρος αυτής της σελίδας) και ένα ανά εκτέλεση (μέσα σε κάθε εκτέλεση)."
+
+#: includes/class-wpedpc-help.php:339
+msgid "Each line is one removed post: date, rule, who started it, post ID and title, the post that was kept, the result, its state today, and the files deleted or kept with it."
+msgstr "Κάθε γραμμή είναι ένα άρθρο που αφαιρέθηκε: ημερομηνία, κανόνας, ποιος τον ξεκίνησε, ID και τίτλος του άρθρου, το άρθρο που διατηρήθηκε, το αποτέλεσμα, η τωρινή του κατάσταση και τα αρχεία που διαγράφηκαν ή διατηρήθηκαν μαζί του."
+
+#: includes/class-wpedpc-help.php:340
+msgid "Your client asks what was removed last month. Download the CSV, filter by date in your spreadsheet and send it."
+msgstr "Ο πελάτης σας ρωτά τι αφαιρέθηκε τον προηγούμενο μήνα. Κατεβάστε το CSV, φιλτράρετε ανά ημερομηνία στο υπολογιστικό φύλλο και στείλτε το."
+
+#: includes/class-wpedpc-help.php:347
+msgid "Protected posts"
+msgstr "Προστατευμένα άρθρα"
+
+#: includes/class-wpedpc-help.php:348
+msgid "“Posts no rule may touch” is a list of posts that no rule will ever remove, not even a scheduled one."
+msgstr "Τα «Άρθρα που δεν μπορεί να πειράξει κανένας κανόνας» είναι μια λίστα άρθρων που κανένας κανόνας δεν θα αφαιρέσει ποτέ, ούτε καν ένας προγραμματισμένος."
+
+#: includes/class-wpedpc-help.php:350
+msgid "Click the box and type part of a title."
+msgstr "Κάντε κλικ στο πλαίσιο και πληκτρολογήστε μέρος ενός τίτλου."
+
+#: includes/class-wpedpc-help.php:351
+msgid "Pick the post from the list. You can add as many as you want."
+msgstr "Επιλέξτε το άρθρο από τη λίστα. Μπορείτε να προσθέσετε όσα θέλετε."
+
+#: includes/class-wpedpc-help.php:352
+msgid "Click “Save Changes”."
+msgstr "Κάντε κλικ στην «Αποθήκευση αλλαγών»."
+
+#: includes/class-wpedpc-help.php:354
+msgid "To take a post off the list, click the small × next to its name and save."
+msgstr "Για να βγάλετε ένα άρθρο από τη λίστα, κάντε κλικ στο μικρό × δίπλα στο όνομά του και αποθηκεύστε."
+
+#: includes/class-wpedpc-help.php:355
+msgid "Your front page, your posts page and your privacy policy page are always protected, so you do not need to add them."
+msgstr "Η αρχική σας σελίδα, η σελίδα άρθρων και η σελίδα πολιτικής απορρήτου είναι πάντα προστατευμένες, οπότε δεν χρειάζεται να τις προσθέσετε."
+
+#: includes/class-wpedpc-help.php:356
+msgid "You have “Terms of service” and an old draft with the same title. Add “Terms of service” here and every rule will skip it."
+msgstr "Έχετε τους «Όρους χρήσης» και ένα παλιό προσχέδιο με τον ίδιο τίτλο. Προσθέστε τους «Όρους χρήσης» εδώ και κάθε κανόνας θα τους παραλείπει."
+
+#: includes/class-wpedpc-help.php:357
+msgid "To protect a post from only one rule, use “Never touch these posts” inside that rule instead."
+msgstr "Για να προστατέψετε ένα άρθρο από έναν μόνο κανόνα, χρησιμοποιήστε το «Να μην πειραχτούν ποτέ αυτά τα άρθρα» μέσα σε αυτόν τον κανόνα."
+
+#: includes/class-wpedpc-help.php:362
+msgid "Removing the plugin"
+msgstr "Αφαίρεση του πρόσθετου"
+
+#: includes/class-wpedpc-help.php:363
+msgid "Deactivating the plugin never deletes anything: your rules and their history wait for you."
+msgstr "Η απενεργοποίηση του πρόσθετου δεν διαγράφει ποτέ τίποτα: οι κανόνες και το ιστορικό τους σας περιμένουν."
+
+#: includes/class-wpedpc-help.php:364
+msgid "“Delete all rules, history and settings” only matters when you delete the plugin from the Plugins screen:"
+msgstr "Το «Διαγραφή όλων των κανόνων, του ιστορικού και των ρυθμίσεων» έχει σημασία μόνο όταν διαγράφετε το πρόσθετο από την οθόνη Πρόσθετα:"
+
+#: includes/class-wpedpc-help.php:366
+msgid "Unticked (default): the plugin files are deleted, your rules and history stay in the database, ready if you install it again."
+msgstr "Μη επιλεγμένο (προεπιλογή): τα αρχεία του πρόσθετου διαγράφονται, οι κανόνες και το ιστορικό μένουν στη βάση δεδομένων, έτοιμα αν το εγκαταστήσετε ξανά."
+
+#: includes/class-wpedpc-help.php:367
+msgid "Ticked: the rules, the history and the settings of this plugin are deleted too. Your posts are not touched."
+msgstr "Επιλεγμένο: διαγράφονται επίσης οι κανόνες, το ιστορικό και οι ρυθμίσεις αυτού του πρόσθετου. Τα άρθρα σας δεν πειράζονται."
+
+#: includes/class-wpedpc-help.php:369
+msgid "Saving this page with the box ticked does not delete anything by itself."
+msgstr "Η αποθήκευση αυτής της σελίδας με το πλαίσιο επιλεγμένο δεν διαγράφει τίποτα από μόνη της."
+
+#: includes/class-wpedpc-help.php:374 includes/settings/display-settings.php:23
+msgid "License"
+msgstr "Άδεια"
+
+#: includes/class-wpedpc-help.php:375
+msgid "This tab is for add-ons you bought, like WP Delete Post Copies PRO. The free plugin does not need a license."
+msgstr "Αυτή η καρτέλα είναι για τις επεκτάσεις που έχετε αγοράσει, όπως το WP Delete Post Copies PRO. Το δωρεάν πρόσθετο δεν χρειάζεται άδεια."
+
+#: includes/class-wpedpc-help.php:377
+msgid "Copy the license key from your purchase email or from your account on etruel.com."
+msgstr "Αντιγράψτε το κλειδί άδειας από το email της αγοράς σας ή από τον λογαριασμό σας στο etruel.com."
+
+#: includes/class-wpedpc-help.php:378
+msgid "Paste it in the field of the add-on and click to activate it."
+msgstr "Επικολλήστε το στο πεδίο της επέκτασης και κάντε κλικ για να το ενεργοποιήσετε."
+
+#: includes/class-wpedpc-help.php:379
+msgid "With an active license you get updates of the add-on in the Plugins screen, like any other plugin."
+msgstr "Με ενεργή άδεια λαμβάνετε τις ενημερώσεις της επέκτασης στην οθόνη Πρόσθετα, όπως για κάθε άλλο πρόσθετο."
+
+#: includes/class-wpedpc-help.php:381
+msgid "Moving to a new site? Deactivate the license here first, then activate it on the new site."
+msgstr "Μεταφέρεστε σε νέο ιστότοπο; Απενεργοποιήστε πρώτα την άδεια εδώ και μετά ενεργοποιήστε την στον νέο ιστότοπο."
+
+#: includes/class-wpedpc-help.php:391
+msgid "More help"
+msgstr "Περισσότερη βοήθεια"
+
+#: includes/class-wpedpc-help.php:392
+msgid "Plugin page"
+msgstr "Σελίδα του πρόσθετου"
+
+#: includes/class-wpedpc-help.php:393
+msgid "Support forum"
+msgstr "Φόρουμ υποστήριξης"
+
+#: includes/class-wpedpc-help.php:394
+msgid "History of all rules"
+msgstr "Ιστορικό όλων των κανόνων"
+
+#: includes/class-wpedpc-schedule.php:122
+msgid "A cron expression has 5 parts separated by spaces: minute, hour, day of the month, month and day of the week."
+msgstr "Μια έκφραση cron έχει 5 μέρη χωρισμένα με κενά: λεπτό, ώρα, ημέρα του μήνα, μήνας και ημέρα της εβδομάδας."
+
+#: includes/class-wpedpc-schedule.php:137
+msgid "The %1$s part (“%2$s”) is not valid."
+msgstr "Το μέρος «%1$s» («%2$s») δεν είναι έγκυρο."
+
+#: includes/class-wpedpc-schedule.php:159
+msgid "The %1$s must be between %2$d and %3$d."
+msgstr "Η τιμή για «%1$s» πρέπει να είναι μεταξύ %2$d και %3$d."
+
+#: includes/class-wpedpc-schedule.php:209
+msgid "This schedule never runs (for example, 31 February)."
+msgstr "Αυτό το πρόγραμμα δεν εκτελείται ποτέ (για παράδειγμα, 31 Φεβρουαρίου)."
+
+#: includes/class-wpedpc-schedule.php:317
+msgid "%1$s, at minute %2$d"
+msgstr "%1$s, στο λεπτό %2$d"
+
+#: includes/class-wpedpc-schedule.php:331
+msgid "%s time a day"
+msgid_plural "%s times a day"
+msgstr[0] "%s φορά την ημέρα"
+msgstr[1] "%s φορές την ημέρα"
+
+#: includes/class-wpedpc-schedule.php:338
+msgid "on weekdays"
+msgstr "τις καθημερινές"
+
+#: includes/class-wpedpc-schedule.php:340
+msgid "on weekends"
+msgstr "τα Σαββατοκύριακα"
+
+#: includes/class-wpedpc-schedule.php:347
+msgid "on %l"
+msgstr "κάθε %l"
+
+#: includes/class-wpedpc-schedule.php:353
+msgid "on day %l of the month"
+msgid_plural "on days %l of the month"
+msgstr[0] "την ημέρα %l του μήνα"
+msgstr[1] "τις ημέρες %l του μήνα"
+
+#: includes/class-wpedpc-schedule.php:357
+msgid "%1$s or %2$s"
+msgstr "%1$s ή %2$s"
+
+#: includes/class-wpedpc-schedule.php:368
+msgid "in %l"
+msgstr "μήνες: %l"
+
+#: includes/class-wpedpc-schedule.php:374
+msgid "%1$s at %2$s"
+msgstr "%1$s στις %2$s"
+
+#: includes/class-wpedpc-schedule.php:377
+msgid "every day at %s"
+msgstr "κάθε μέρα στις %s"
+
+#: includes/class-wpedpc-schedule.php:381 includes/class-wpedpc-schedule.php:385
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"
+
+#: includes/class-wpedpc-schedule.php:515
+msgid "Choose how often the rule runs."
+msgstr "Επιλέξτε πόσο συχνά εκτελείται ο κανόνας."
+
+#: includes/class-wpedpc-schedule.php:533
+msgid "Choose a day of the month between 1 and 28."
+msgstr "Επιλέξτε μια ημέρα του μήνα από 1 έως 28."
+
+#: includes/class-wpedpc-schedule.php:546
+msgid "Choose at least one day."
+msgstr "Επιλέξτε τουλάχιστον μία ημέρα."
+
+#: includes/class-wpedpc-schedule.php:572
+msgid "Enter the times as hours and minutes, for example 03:00."
+msgstr "Εισαγάγετε τις ώρες με ώρες και λεπτά, για παράδειγμα 03:00."
+
+#: includes/class-wpedpc-schedule.php:575
+msgid "All the times must use the same minutes, for example 09:30 and 18:30."
+msgstr "Όλες οι ώρες πρέπει να έχουν τα ίδια λεπτά, για παράδειγμα 09:30 και 18:30."
+
+#: includes/class-wpedpc-schedule.php:582
+msgid "Enter at least one time."
+msgstr "Εισαγάγετε τουλάχιστον μία ώρα."
+
+#: includes/class-wpedpc-schedule.php:586
+msgid "Use at most %d times a day."
+msgstr "Χρησιμοποιήστε το πολύ %d ώρες εκτέλεσης την ημέρα."
+
+#: includes/class-wpedpc-schedule.php:609
+msgid "Rules are checked every 5 minutes, so the shortest interval is 5 minutes."
+msgstr "Οι κανόνες ελέγχονται κάθε 5 λεπτά, οπότε το μικρότερο διάστημα είναι 5 λεπτά."
+
+#: includes/class-wpedpc-schedule.php:68 includes/class-wpedpc-schedule.php:306
+msgid "Every %s minute"
+msgid_plural "Every %s minutes"
+msgstr[0] "Κάθε %s λεπτό"
+msgstr[1] "Κάθε %s λεπτά"
+
+#: includes/class-wpedpc-schedule.php:71 includes/class-wpedpc-schedule.php:310
+msgid "Every hour"
+msgstr "Κάθε ώρα"
+
+#: includes/class-wpedpc-schedule.php:74 includes/class-wpedpc-schedule.php:313
+msgid "Every %s hour"
+msgid_plural "Every %s hours"
+msgstr[0] "Κάθε %s ώρα"
+msgstr[1] "Κάθε %s ώρες"
+
+#: includes/class-wpedpc-schedule.php:84
+msgid "minute"
+msgstr "λεπτό"
+
+#: includes/class-wpedpc-schedule.php:85
+msgid "hour"
+msgstr "ώρα"
+
+#: includes/class-wpedpc-schedule.php:86
+msgid "day of the month"
+msgstr "ημέρα του μήνα"
+
+#: includes/class-wpedpc-schedule.php:87
+msgid "month"
+msgstr "μήνας"
+
+#: includes/class-wpedpc-schedule.php:88
+msgid "day of the week"
+msgstr "ημέρα της εβδομάδας"
+
+#: includes/class-wpedpc-select2.php:26
+msgid "Insufficient permissions"
+msgstr "Ανεπαρκή δικαιώματα"
+
+#: includes/meta-boxes-campaign.php:1027
+msgid "Post status"
+msgstr "Κατάσταση άρθρου"
+
+#: includes/meta-boxes-campaign.php:1028
+msgid "Published"
+msgstr "Δημοσιευμένο"
+
+#: includes/meta-boxes-campaign.php:1029
+msgid "More statuses"
+msgstr "Περισσότερες καταστάσεις"
+
+#: includes/meta-boxes-campaign.php:1045
+msgid "Categories"
+msgstr "Κατηγορίες"
+
+#: includes/meta-boxes-campaign.php:1046
+msgid "All categories"
+msgstr "Όλες οι κατηγορίες"
+
+#: includes/meta-boxes-campaign.php:1047
+msgid "Only posts in these categories"
+msgstr "Μόνο άρθρα σε αυτές τις κατηγορίες"
+
+#: includes/meta-boxes-campaign.php:1069 includes/settings/wpedpc_settings.php:33
+msgid "Search posts by title"
+msgstr "Αναζήτηση άρθρων με βάση τον τίτλο"
+
+#. translators: %s: link to the Settings screen.
+#: includes/meta-boxes-campaign.php:1079
+msgid "These posts are never removed by this rule. Posts protected in %s are skipped by every rule, and so are the front page, the posts page and the privacy policy page."
+msgstr "Αυτά τα άρθρα δεν αφαιρούνται ποτέ από αυτόν τον κανόνα. Τα άρθρα που προστατεύονται στο %s παραλείπονται από κάθε κανόνα, όπως και η αρχική σελίδα, η σελίδα άρθρων και η σελίδα πολιτικής απορρήτου."
+
+#: includes/meta-boxes-campaign.php:1082
+msgid "Advanced: protect by ID"
+msgstr "Για προχωρημένους: προστασία με βάση το ID"
+
+#: includes/meta-boxes-campaign.php:1083
+msgid "Post IDs separated by commas"
+msgstr "ID άρθρων χωρισμένα με κόμμα"
+
+#: includes/meta-boxes-campaign.php:1108
+msgid "Optional. Automatic runs skip the review step and do what you chose above for the removed posts."
+msgstr "Προαιρετικό. Οι αυτόματες εκτελέσεις παραλείπουν το βήμα ελέγχου και κάνουν ό,τι επιλέξατε παραπάνω για τα άρθρα που αφαιρούνται."
+
+#: includes/meta-boxes-campaign.php:1110
+msgid "The new schedule was not valid, so it was not saved. The rule keeps its previous schedule, shown below."
+msgstr "Το νέο πρόγραμμα δεν ήταν έγκυρο, οπότε δεν αποθηκεύτηκε. Ο κανόνας διατηρεί το προηγούμενο πρόγραμμά του, που φαίνεται παρακάτω."
+
+#: includes/meta-boxes-campaign.php:1114
+msgid "How often"
+msgstr "Πόσο συχνά"
+
+#: includes/meta-boxes-campaign.php:1116
+msgid "At regular intervals"
+msgstr "Σε τακτά διαστήματα"
+
+#: includes/meta-boxes-campaign.php:1117
+msgid "On certain days of the week"
+msgstr "Ορισμένες ημέρες της εβδομάδας"
+
+#: includes/meta-boxes-campaign.php:1118
+msgid "Once a month"
+msgstr "Μία φορά τον μήνα"
+
+#: includes/meta-boxes-campaign.php:1119
+msgid "Advanced: cron expression"
+msgstr "Για προχωρημένους: έκφραση cron"
+
+#: includes/meta-boxes-campaign.php:1122
+msgid "Interval"
+msgstr "Διάστημα"
+
+#: includes/meta-boxes-campaign.php:1130
+msgid "on day"
+msgstr "την ημέρα"
+
+#: includes/meta-boxes-campaign.php:1136
+msgid "of every month"
+msgstr "κάθε μήνα"
+
+#: includes/meta-boxes-campaign.php:1140
+msgid "Days"
+msgstr "Ημέρες"
+
+#: includes/meta-boxes-campaign.php:1147
+msgid "Every day"
+msgstr "Κάθε μέρα"
+
+#: includes/meta-boxes-campaign.php:1148
+msgid "Weekdays"
+msgstr "Δευτέρα έως Παρασκευή"
+
+#: includes/meta-boxes-campaign.php:1149
+msgid "Weekends"
+msgstr "Σαββατοκύριακα"
+
+#: includes/meta-boxes-campaign.php:1153
+msgctxt "time of the day"
+msgid "At"
+msgstr "Στις"
+
+#: includes/meta-boxes-campaign.php:1158
+msgid "Remove this time"
+msgstr "Αφαίρεση αυτής της ώρας"
+
+#: includes/meta-boxes-campaign.php:1162
+msgid "+ Add a time"
+msgstr "+ Προσθήκη ώρας"
+
+#: includes/meta-boxes-campaign.php:1165
+msgid "Cron expression"
+msgstr "Έκφραση cron"
+
+#: includes/meta-boxes-campaign.php:1171
+msgid "Five parts separated by spaces: minute, hour, day of the month, month and day of the week. For example, %1$s runs every Monday at 02:30 and %2$s runs on the 1st and 15th of every month at 06:00."
+msgstr "Πέντε μέρη χωρισμένα με κενά: λεπτό, ώρα, ημέρα του μήνα, μήνας και ημέρα της εβδομάδας. Για παράδειγμα, το %1$s εκτελείται κάθε Δευτέρα στις 02:30 και το %2$s στις 1 και 15 κάθε μήνα στις 06:00."
+
+#. translators: 1: time zone name; 2: link to Settings > General.
+#: includes/meta-boxes-campaign.php:1183
+msgid "Times use the site time zone (%1$s). %2$s"
+msgstr "Οι ώρες χρησιμοποιούν τη ζώνη ώρας του ιστότοπου (%1$s). %2$s"
+
+#: includes/meta-boxes-campaign.php:1185
+msgid "Change it"
+msgstr "Αλλαγή"
+
+#: includes/meta-boxes-campaign.php:1192
+msgid "Up to"
+msgstr "Έως"
+
+#: includes/meta-boxes-campaign.php:1194
+msgid "copies per run"
+msgstr "αντίγραφα ανά εκτέλεση"
+
+#: includes/meta-boxes-campaign.php:184
+msgid "Scanning %s posts…"
+msgstr "Σάρωση %s άρθρων…"
+
+#: includes/meta-boxes-campaign.php:185
+msgid "The scan could not finish."
+msgstr "Η σάρωση δεν ήταν δυνατό να ολοκληρωθεί."
+
+#: includes/meta-boxes-campaign.php:186
+msgid "Try again"
+msgstr "Δοκιμάστε ξανά"
+
+#: includes/meta-boxes-campaign.php:187
+msgid "duplicate group"
+msgid_plural "duplicate groups"
+msgstr[0] "διπλότυπη ομάδα"
+msgstr[1] "διπλότυπες ομάδες"
+
+#: includes/meta-boxes-campaign.php:188
+msgid "extra copy"
+msgid_plural "extra copies"
+msgstr[0] "επιπλέον αντίγραφο"
+msgstr[1] "επιπλέον αντίγραφα"
+
+#: includes/meta-boxes-campaign.php:189
+msgid "attached file"
+msgid_plural "attached files"
+msgstr[0] "συνημμένο αρχείο"
+msgstr[1] "συνημμένα αρχεία"
+
+#: includes/meta-boxes-campaign.php:190
+msgid "copy to remove"
+msgid_plural "copies to remove"
+msgstr[0] "αντίγραφο προς αφαίρεση"
+msgstr[1] "αντίγραφα προς αφαίρεση"
+
+#: includes/meta-boxes-campaign.php:191 includes/meta-boxes-campaign.php:192
+msgid "post to remove"
+msgid_plural "posts to remove"
+msgstr[0] "άρθρο προς αφαίρεση"
+msgstr[1] "άρθρα προς αφαίρεση"
+
+#: includes/meta-boxes-campaign.php:193
+msgid "post kept"
+msgid_plural "posts kept"
+msgstr[0] "άρθρο διατηρείται"
+msgstr[1] "άρθρα διατηρούνται"
+
+#: includes/meta-boxes-campaign.php:194
+msgid "1 file"
+msgstr "1 αρχείο"
+
+#: includes/meta-boxes-campaign.php:196
+msgid "%s files"
+msgstr "%s αρχεία"
+
+#: includes/meta-boxes-campaign.php:198
+msgid "Scanned %1$s posts by %2$s in %3$s s."
+msgstr "Σαρώθηκαν %1$s άρθρα ανά %2$s σε %3$s δευτ."
+
+#: includes/meta-boxes-campaign.php:199
+msgid "title"
+msgstr "τίτλο"
+
+#: includes/meta-boxes-campaign.php:200
+msgid "content"
+msgstr "περιεχόμενο"
+
+#: includes/meta-boxes-campaign.php:201
+msgid "title and content"
+msgstr "τίτλο και περιεχόμενο"
+
+#: includes/meta-boxes-campaign.php:202
+msgid "Scan again"
+msgstr "Νέα σάρωση"
+
+#: includes/meta-boxes-campaign.php:203
+msgid "Select all"
+msgstr "Επιλογή όλων"
+
+#: includes/meta-boxes-campaign.php:204
+msgid "Keep"
+msgstr "Διατήρηση"
+
+#: includes/meta-boxes-campaign.php:205
+msgid "Remove"
+msgstr "Αφαίρεση"
+
+#: includes/meta-boxes-campaign.php:206
+msgid "Skipped"
+msgstr "Παραλείφθηκε"
+
+#: includes/meta-boxes-campaign.php:207
+msgid "Skip"
+msgstr "Παράλειψη"
+
+#: includes/meta-boxes-campaign.php:208
+msgid "Undo skip"
+msgstr "Αναίρεση παράλειψης"
+
+#: includes/meta-boxes-campaign.php:209
+msgid "Keep this one"
+msgstr "Διατήρηση αυτού"
+
+#: includes/meta-boxes-campaign.php:210
+msgid "View"
+msgstr "Προβολή"
+
+#: includes/meta-boxes-campaign.php:211
+msgid "Filter by title"
+msgstr "Φιλτράρισμα ανά τίτλο"
+
+#: includes/meta-boxes-campaign.php:212
+msgid "Expand all"
+msgstr "Ανάπτυξη όλων"
+
+#: includes/meta-boxes-campaign.php:213
+msgid "Collapse all"
+msgstr "Σύμπτυξη όλων"
+
+#: includes/meta-boxes-campaign.php:215
+msgid "%s copy"
+msgid_plural "%s copies"
+msgstr[0] "%s αντίγραφο"
+msgstr[1] "%s αντίγραφα"
+
+#: includes/meta-boxes-campaign.php:217
+msgid "keep %1$s, remove %2$s"
+msgstr "διατήρηση %1$s, αφαίρεση %2$s"
+
+#: includes/meta-boxes-campaign.php:218
+msgid "No duplicates found with these settings."
+msgstr "Δεν βρέθηκαν διπλότυπα με αυτές τις ρυθμίσεις."
+
+#: includes/meta-boxes-campaign.php:219
+msgid "Try comparing by title only, or include more post types or statuses."
+msgstr "Δοκιμάστε σύγκριση μόνο με βάση τον τίτλο ή συμπεριλάβετε περισσότερους τύπους περιεχομένου ή καταστάσεις."
+
+#: includes/meta-boxes-campaign.php:220
+msgid "Change settings"
+msgstr "Αλλαγή ρυθμίσεων"
+
+#: includes/meta-boxes-campaign.php:221
+msgid "No groups match this filter."
+msgstr "Καμία ομάδα δεν ταιριάζει με αυτό το φίλτρο."
+
+#: includes/meta-boxes-campaign.php:222
+msgid "copy selected"
+msgid_plural "copies selected"
+msgstr[0] "επιλεγμένο αντίγραφο"
+msgstr[1] "επιλεγμένα αντίγραφα"
+
+#: includes/meta-boxes-campaign.php:223
+msgid "post selected"
+msgid_plural "posts selected"
+msgstr[0] "επιλεγμένο άρθρο"
+msgstr[1] "επιλεγμένα άρθρα"
+
+#: includes/meta-boxes-campaign.php:225
+msgid "from %s group"
+msgid_plural "from %s groups"
+msgstr[0] "από %s ομάδα"
+msgstr[1] "από %s ομάδες"
+
+#: includes/meta-boxes-campaign.php:227
+msgid "Clean up %s copy"
+msgid_plural "Clean up %s copies"
+msgstr[0] "Εκκαθάριση %s αντιγράφου"
+msgstr[1] "Εκκαθάριση %s αντιγράφων"
+
+#: includes/meta-boxes-campaign.php:229
+msgid "Clean up %s post"
+msgid_plural "Clean up %s posts"
+msgstr[0] "Εκκαθάριση %s άρθρου"
+msgstr[1] "Εκκαθάριση %s άρθρων"
+
+#: includes/meta-boxes-campaign.php:231
+msgid "Checked %1$s posts in %3$s s."
+msgstr "Ελέγχθηκαν %1$s άρθρα σε %3$s δευτ."
+
+#: includes/meta-boxes-campaign.php:232
+msgid "No posts match this rule."
+msgstr "Κανένα άρθρο δεν ταιριάζει με αυτόν τον κανόνα."
+
+#: includes/meta-boxes-campaign.php:233
+msgid "Try another date, or include more post types, statuses or categories."
+msgstr "Δοκιμάστε άλλη ημερομηνία ή συμπεριλάβετε περισσότερους τύπους περιεχομένου, καταστάσεις ή κατηγορίες."
+
+#: includes/meta-boxes-campaign.php:234
+msgid "Posts selected by date (PRO)"
+msgstr "Άρθρα επιλεγμένα με βάση την ημερομηνία (PRO)"
+
+#: includes/meta-boxes-campaign.php:235
+msgid "These posts were chosen by their date: there is no kept copy."
+msgstr "Αυτά τα άρθρα επιλέχθηκαν με βάση την ημερομηνία τους: δεν υπάρχει αντίγραφο που διατηρείται."
+
+#: includes/meta-boxes-campaign.php:236
+msgid "These are the first 1,000 posts to remove. Clean them up and scan again to continue with the rest."
+msgstr "Αυτά είναι τα πρώτα 1.000 άρθρα προς αφαίρεση. Εκκαθαρίστε τα και κάντε νέα σάρωση για να συνεχίσετε με τα υπόλοιπα."
+
+#: includes/meta-boxes-campaign.php:237
+msgid "Page"
+msgstr "Σελίδα"
+
+#: includes/meta-boxes-campaign.php:238
+msgid "of"
+msgstr "από"
+
+#: includes/meta-boxes-campaign.php:239
+msgid "Previous page"
+msgstr "Προηγούμενη σελίδα"
+
+#: includes/meta-boxes-campaign.php:240
+msgid "Next page"
+msgstr "Επόμενη σελίδα"
+
+#: includes/meta-boxes-campaign.php:242
+msgid "%1$s of %2$s"
+msgstr "%1$s από %2$s"
+
+#: includes/meta-boxes-campaign.php:243
+msgid "Moving copies to the Trash…"
+msgstr "Μετακίνηση αντιγράφων στα διαγραμμένα…"
+
+#: includes/meta-boxes-campaign.php:244
+msgid "Deleting copies permanently…"
+msgstr "Οριστική διαγραφή αντιγράφων…"
+
+#: includes/meta-boxes-campaign.php:245
+msgid "Checking which files other posts use…"
+msgstr "Έλεγχος για το ποια αρχεία χρησιμοποιούν άλλα άρθρα…"
+
+#: includes/meta-boxes-campaign.php:246
+msgid "Stop"
+msgstr "Διακοπή"
+
+#: includes/meta-boxes-campaign.php:247
+msgid "Stopping after this batch…"
+msgstr "Διακοπή μετά από αυτή την παρτίδα…"
+
+#: includes/meta-boxes-campaign.php:249
+msgid "%s copy moved to Trash"
+msgid_plural "%s copies moved to Trash"
+msgstr[0] "%s αντίγραφο μετακινήθηκε στα διαγραμμένα"
+msgstr[1] "%s αντίγραφα μετακινήθηκαν στα διαγραμμένα"
+
+#: includes/meta-boxes-campaign.php:251
+msgid "%s post moved to Trash"
+msgid_plural "%s posts moved to Trash"
+msgstr[0] "%s άρθρο μετακινήθηκε στα διαγραμμένα"
+msgstr[1] "%s άρθρα μετακινήθηκαν στα διαγραμμένα"
+
+#: includes/meta-boxes-campaign.php:253
+msgid "%s post deleted permanently"
+msgid_plural "%s posts deleted permanently"
+msgstr[0] "%s άρθρο διαγράφηκε οριστικά"
+msgstr[1] "%s άρθρα διαγράφηκαν οριστικά"
+
+#: includes/meta-boxes-campaign.php:255
+msgid "Stopped. %s post was removed before stopping."
+msgid_plural "Stopped. %s posts were removed before stopping."
+msgstr[0] "Διακόπηκε. Αφαιρέθηκε %s άρθρο πριν από τη διακοπή."
+msgstr[1] "Διακόπηκε. Αφαιρέθηκαν %s άρθρα πριν από τη διακοπή."
+
+#: includes/meta-boxes-campaign.php:257
+msgid "%s copy deleted permanently"
+msgid_plural "%s copies deleted permanently"
+msgstr[0] "%s αντίγραφο διαγράφηκε οριστικά"
+msgstr[1] "%s αντίγραφα διαγράφηκαν οριστικά"
+
+#: includes/meta-boxes-campaign.php:259
+msgid "Stopped. %s copy was removed before stopping."
+msgid_plural "Stopped. %s copies were removed before stopping."
+msgstr[0] "Διακόπηκε. Αφαιρέθηκε %s αντίγραφο πριν από τη διακοπή."
+msgstr[1] "Διακόπηκε. Αφαιρέθηκαν %s αντίγραφα πριν από τη διακοπή."
+
+#: includes/meta-boxes-campaign.php:261 includes/meta-boxes-campaign.php:348 includes/post-types.php:350
+msgid "%s error"
+msgid_plural "%s errors"
+msgstr[0] "%s σφάλμα"
+msgstr[1] "%s σφάλματα"
+
+#: includes/meta-boxes-campaign.php:263
+msgid "%s post kept"
+msgid_plural "%s posts kept"
+msgstr[0] "%s άρθρο διατηρήθηκε"
+msgstr[1] "%s άρθρα διατηρήθηκαν"
+
+#: includes/meta-boxes-campaign.php:265
+msgid "took %s second"
+msgid_plural "took %s seconds"
+msgstr[0] "διήρκεσε %s δευτερόλεπτο"
+msgstr[1] "διήρκεσε %s δευτερόλεπτα"
+
+#: includes/meta-boxes-campaign.php:266
+msgid "View Trash"
+msgstr "Προβολή διαγραμμένων"
+
+#: includes/meta-boxes-campaign.php:267
+msgid "Download report (CSV)"
+msgstr "Λήψη αναφοράς (CSV)"
+
+#: includes/meta-boxes-campaign.php:268
+msgid "See history"
+msgstr "Προβολή ιστορικού"
+
+#: includes/meta-boxes-campaign.php:269
+msgid "Delete copies permanently?"
+msgstr "Οριστική διαγραφή αντιγράφων;"
+
+#: includes/meta-boxes-campaign.php:271
+msgid "%s post will be deleted with its comments and custom fields. This cannot be undone."
+msgid_plural "%s posts will be deleted with their comments and custom fields. This cannot be undone."
+msgstr[0] "%s άρθρο θα διαγραφεί μαζί με τα σχόλια και τα προσαρμοσμένα πεδία του. Αυτό δεν αναιρείται."
+msgstr[1] "%s άρθρα θα διαγραφούν μαζί με τα σχόλια και τα προσαρμοσμένα πεδία τους. Αυτό δεν αναιρείται."
+
+#: includes/meta-boxes-campaign.php:273
+msgid "Files used only by these copies will be deleted too: up to %s file."
+msgid_plural "Files used only by these copies will be deleted too: up to %s files."
+msgstr[0] "Θα διαγραφούν επίσης τα αρχεία που χρησιμοποιούνται μόνο από αυτά τα αντίγραφα: έως %s αρχείο."
+msgstr[1] "Θα διαγραφούν επίσης τα αρχεία που χρησιμοποιούνται μόνο από αυτά τα αντίγραφα: έως %s αρχεία."
+
+#: includes/meta-boxes-campaign.php:275
+msgid "Type %s to confirm"
+msgstr "Πληκτρολογήστε %s για επιβεβαίωση"
+
+#: includes/meta-boxes-campaign.php:276 includes/meta-boxes-campaign.php:941
+msgid "Cancel"
+msgstr "Άκυρο"
+
+#: includes/meta-boxes-campaign.php:278
+msgid "Delete %s copy permanently"
+msgid_plural "Delete %s copies permanently"
+msgstr[0] "Οριστική διαγραφή %s αντιγράφου"
+msgstr[1] "Οριστική διαγραφή %s αντιγράφων"
+
+#: includes/meta-boxes-campaign.php:280
+msgid "Move %s copy to Trash"
+msgid_plural "Move %s copies to Trash"
+msgstr[0] "Μετακίνηση %s αντιγράφου στα διαγραμμένα"
+msgstr[1] "Μετακίνηση %s αντιγράφων στα διαγραμμένα"
+
+#: includes/meta-boxes-campaign.php:282
+msgid "Move %s post to Trash"
+msgid_plural "Move %s posts to Trash"
+msgstr[0] "Μετακίνηση %s άρθρου στα διαγραμμένα"
+msgstr[1] "Μετακίνηση %s άρθρων στα διαγραμμένα"
+
+#: includes/meta-boxes-campaign.php:284
+msgid "Delete %s post permanently"
+msgid_plural "Delete %s posts permanently"
+msgstr[0] "Οριστική διαγραφή %s άρθρου"
+msgstr[1] "Οριστική διαγραφή %s άρθρων"
+
+#: includes/meta-boxes-campaign.php:285
+msgid "Delete posts permanently?"
+msgstr "Οριστική διαγραφή άρθρων;"
+
+#: includes/meta-boxes-campaign.php:286
+msgid "Unsaved changes"
+msgstr "Μη αποθηκευμένες αλλαγές"
+
+#: includes/meta-boxes-campaign.php:287 includes/meta-boxes-campaign.php:888
+msgid "All changes saved"
+msgstr "Όλες οι αλλαγές αποθηκεύτηκαν"
+
+#: includes/meta-boxes-campaign.php:288 includes/meta-boxes-campaign.php:919
+msgid "Save and close"
+msgstr "Αποθήκευση και κλείσιμο"
+
+#: includes/meta-boxes-campaign.php:289
+msgid "Back to Rules"
+msgstr "Επιστροφή στους κανόνες"
+
+#: includes/meta-boxes-campaign.php:291
+msgid "No duplicates to remove right now."
+msgstr "Δεν υπάρχουν διπλότυπα προς αφαίρεση αυτή τη στιγμή."
+
+#: includes/meta-boxes-campaign.php:292
+msgid "No posts to remove right now."
+msgstr "Δεν υπάρχουν άρθρα προς αφαίρεση αυτή τη στιγμή."
+
+#: includes/meta-boxes-campaign.php:294
+msgid "%s copy would be removed"
+msgid_plural "%s copies would be removed"
+msgstr[0] "%s αντίγραφο θα αφαιρούνταν"
+msgstr[1] "%s αντίγραφα θα αφαιρούνταν"
+
+#: includes/meta-boxes-campaign.php:296
+msgid "%s post would be removed"
+msgid_plural "%s posts would be removed"
+msgstr[0] "%s άρθρο θα αφαιρούνταν"
+msgstr[1] "%s άρθρα θα αφαιρούνταν"
+
+#: includes/meta-boxes-campaign.php:297
+msgid "Checking what this rule would remove…"
+msgstr "Έλεγχος για το τι θα αφαιρούσε αυτός ο κανόνας…"
+
+#: includes/meta-boxes-campaign.php:298
+msgid "See the list"
+msgstr "Προβολή της λίστας"
+
+#: includes/meta-boxes-campaign.php:299
+msgid "Review and choose in the editor"
+msgstr "Έλεγχος και επιλογή στον επεξεργαστή"
+
+#: includes/meta-boxes-campaign.php:300
+msgid "Close"
+msgstr "Κλείσιμο"
+
+#: includes/meta-boxes-campaign.php:302
+msgid "What “%s” would remove"
+msgstr "Τι θα αφαιρούσε ο κανόνας «%s»"
+
+#: includes/meta-boxes-campaign.php:303
+msgid "One line per group of duplicates: the post that stays and the copies that go."
+msgstr "Μία γραμμή ανά ομάδα διπλοτύπων: το άρθρο που μένει και τα αντίγραφα που φεύγουν."
+
+#: includes/meta-boxes-campaign.php:305
+msgid "Keeps #%1$s · removes %2$s"
+msgstr "Διατηρεί #%1$s · αφαιρεί %2$s"
+
+#: includes/meta-boxes-campaign.php:307
+msgid "And %s more. The editor shows them all."
+msgstr "Και %s ακόμη. Ο επεξεργαστής τα δείχνει όλα."
+
+#: includes/meta-boxes-campaign.php:309
+msgid "Last run of “%s”"
+msgstr "Τελευταία εκτέλεση του «%s»"
+
+#: includes/meta-boxes-campaign.php:310
+msgid "Open the full history"
+msgstr "Άνοιγμα όλου του ιστορικού"
+
+#: includes/meta-boxes-campaign.php:312
+msgid "%s removed, just now"
+msgid_plural "%s removed, just now"
+msgstr[0] "%s αφαιρέθηκε, μόλις τώρα"
+msgstr[1] "%s αφαιρέθηκαν, μόλις τώρα"
+
+#: includes/meta-boxes-campaign.php:314
+msgid "%s file deleted"
+msgid_plural "%s files deleted"
+msgstr[0] "%s αρχείο διαγράφηκε"
+msgstr[1] "%s αρχεία διαγράφηκαν"
+
+#: includes/meta-boxes-campaign.php:316
+msgid "%s file kept (another post uses it)"
+msgid_plural "%s files kept (another post uses them)"
+msgstr[0] "%s αρχείο διατηρήθηκε (το χρησιμοποιεί άλλο άρθρο)"
+msgstr[1] "%s αρχεία διατηρήθηκαν (τα χρησιμοποιεί άλλο άρθρο)"
+
+#: includes/meta-boxes-campaign.php:317
+msgid "This rule also runs on its schedule. You do not have to clean up now: “Save and close” leaves the copies to the next automatic run."
+msgstr "Αυτός ο κανόνας εκτελείται και με το πρόγραμμά του. Δεν χρειάζεται να κάνετε εκκαθάριση τώρα: η «Αποθήκευση και κλείσιμο» αφήνει τα αντίγραφα για την επόμενη αυτόματη εκτέλεση."
+
+#: includes/meta-boxes-campaign.php:318
+msgid "This rule also runs on its schedule. You do not have to clean up now: “Save and close” leaves these posts to the next automatic run."
+msgstr "Αυτός ο κανόνας εκτελείται και με το πρόγραμμά του. Δεν χρειάζεται να κάνετε εκκαθάριση τώρα: η «Αποθήκευση και κλείσιμο» αφήνει αυτά τα άρθρα για την επόμενη αυτόματη εκτέλεση."
+
+#: includes/meta-boxes-campaign.php:319
+msgid "Automatic runs do not use the choices you made here"
+msgstr "Οι αυτόματες εκτελέσεις δεν χρησιμοποιούν τις επιλογές που κάνατε εδώ"
+
+#: includes/meta-boxes-campaign.php:321
+msgid "You chose to keep %s post that the rule removes. The next automatic run would remove it."
+msgid_plural "You chose to keep %s posts that the rule removes. The next automatic run would remove them."
+msgstr[0] "Επιλέξατε να κρατήσετε %s άρθρο που ο κανόνας αφαιρεί. Η επόμενη αυτόματη εκτέλεση θα το αφαιρούσε."
+msgstr[1] "Επιλέξατε να κρατήσετε %s άρθρα που ο κανόνας αφαιρεί. Η επόμενη αυτόματη εκτέλεση θα τα αφαιρούσε."
+
+#: includes/meta-boxes-campaign.php:323
+msgid "Add %s post to “Never touch these posts” so this rule always keeps it"
+msgid_plural "Add these %s posts to “Never touch these posts” so this rule always keeps them"
+msgstr[0] "Προσθήκη %s άρθρου στο «Να μην πειραχτούν ποτέ αυτά τα άρθρα», ώστε αυτός ο κανόνας να το κρατά πάντα"
+msgstr[1] "Προσθήκη αυτών των %s άρθρων στο «Να μην πειραχτούν ποτέ αυτά τα άρθρα», ώστε αυτός ο κανόνας να τα κρατά πάντα"
+
+#: includes/meta-boxes-campaign.php:324
+msgid "The copies go to the Trash"
+msgstr "Τα αντίγραφα πηγαίνουν στα διαγραμμένα"
+
+#: includes/meta-boxes-campaign.php:325
+msgid "You can restore them from the Trash or from the History of this rule."
+msgstr "Μπορείτε να τα επαναφέρετε από τα διαγραμμένα ή από το ιστορικό αυτού του κανόνα."
+
+#: includes/meta-boxes-campaign.php:326
+msgid "The copies are deleted permanently"
+msgstr "Τα αντίγραφα διαγράφονται οριστικά"
+
+#: includes/meta-boxes-campaign.php:327
+msgid "The posts go to the Trash"
+msgstr "Τα άρθρα πηγαίνουν στα διαγραμμένα"
+
+#: includes/meta-boxes-campaign.php:328
+msgid "The posts are deleted permanently"
+msgstr "Τα άρθρα διαγράφονται οριστικά"
+
+#: includes/meta-boxes-campaign.php:329
+msgid "Their comments and custom fields are deleted too. This cannot be undone."
+msgstr "Διαγράφονται επίσης τα σχόλια και τα προσαρμοσμένα πεδία τους. Αυτό δεν αναιρείται."
+
+#: includes/meta-boxes-campaign.php:330
+msgid "Files attached only to them are deleted too."
+msgstr "Διαγράφονται επίσης τα αρχεία που είναι συνημμένα μόνο σε αυτά."
+
+#: includes/meta-boxes-campaign.php:331
+msgid "Images found in their text are deleted too."
+msgstr "Διαγράφονται επίσης οι εικόνες που βρίσκονται στο κείμενό τους."
+
+#: includes/meta-boxes-campaign.php:332 includes/meta-boxes-campaign.php:1213
+msgid "Next runs:"
+msgstr "Επόμενες εκτελέσεις:"
+
+#. translators: %s: number of the time.
+#: includes/meta-boxes-campaign.php:334 includes/meta-boxes-campaign.php:1157
+msgid "Time %s"
+msgstr "Ώρα %s"
+
+#: includes/meta-boxes-campaign.php:335
+msgid "The schedule is not valid. Fix it before saving."
+msgstr "Το πρόγραμμα δεν είναι έγκυρο. Διορθώστε το πριν από την αποθήκευση."
+
+#: includes/meta-boxes-campaign.php:336
+msgid "A clean-up is running. If you leave, it stops after the current batch."
+msgstr "Εκτελείται μια εκκαθάριση. Αν φύγετε, θα διακοπεί μετά την τρέχουσα παρτίδα."
+
+#: includes/meta-boxes-campaign.php:337
+msgid "No runs yet. They appear here after the first clean-up."
+msgstr "Καμία εκτέλεση ακόμη. Θα εμφανιστούν εδώ μετά την πρώτη εκκαθάριση."
+
+#: includes/meta-boxes-campaign.php:338
+msgid "When"
+msgstr "Πότε"
+
+#: includes/meta-boxes-campaign.php:339
+msgid "Started by"
+msgstr "Εκκίνηση από"
+
+#: includes/meta-boxes-campaign.php:340
+msgid "Result"
+msgstr "Αποτέλεσμα"
+
+#: includes/meta-boxes-campaign.php:341
+msgid "Removed"
+msgstr "Αφαιρέθηκαν"
+
+#: includes/meta-boxes-campaign.php:342
+msgid "Took"
+msgstr "Διάρκεια"
+
+#: includes/meta-boxes-campaign.php:343 includes/meta-boxes-campaign.php:739 includes/post-types.php:45 includes/post-types.php:93
+msgid "Rule"
+msgstr "Κανόνας"
+
+#: includes/meta-boxes-campaign.php:349
+msgid "to Trash"
+msgstr "στα διαγραμμένα"
+
+#: includes/meta-boxes-campaign.php:350
+msgid "deleted"
+msgstr "διαγράφηκαν"
+
+#: includes/meta-boxes-campaign.php:351
+msgid "In Trash"
+msgstr "Στα διαγραμμένα"
+
+#: includes/meta-boxes-campaign.php:352
+msgid "Restore"
+msgstr "Επαναφορά"
+
+#: includes/meta-boxes-campaign.php:353
+msgid "Restored"
+msgstr "Επαναφέρθηκε"
+
+#: includes/meta-boxes-campaign.php:354
+msgid "Trash emptied"
+msgstr "Τα διαγραμμένα άδειασαν"
+
+#: includes/meta-boxes-campaign.php:355
+msgid "Deleted"
+msgstr "Διαγράφηκε"
+
+#: includes/meta-boxes-campaign.php:356
+msgid "Error"
+msgstr "Σφάλμα"
+
+#: includes/meta-boxes-campaign.php:358
+msgid "duplicate of #%s"
+msgstr "διπλότυπο του #%s"
+
+#: includes/meta-boxes-campaign.php:359
+msgid "The list of posts is only kept for the last 30 runs."
+msgstr "Η λίστα των άρθρων διατηρείται μόνο για τις τελευταίες 30 εκτελέσεις."
+
+#: includes/meta-boxes-campaign.php:360
+msgid "The server did not answer. Check your connection and try again."
+msgstr "Ο διακομιστής δεν απάντησε. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά."
+
+#: includes/meta-boxes-campaign.php:361
+msgid "s"
+msgstr "δευτ."
+
+#: includes/meta-boxes-campaign.php:454 includes/post-types.php:505 includes/review-actions.php:56 includes/review-actions.php:557
+msgid "You are not allowed to do this."
+msgstr "Δεν έχετε δικαίωμα να το κάνετε αυτό."
+
+#: includes/meta-boxes-campaign.php:673
+msgid "Rule “%1$s” saved. Next automatic run: %2$s."
+msgstr "Ο κανόνας «%1$s» αποθηκεύτηκε. Επόμενη αυτόματη εκτέλεση: %2$s."
+
+#: includes/meta-boxes-campaign.php:676
+msgid "Rule “%s” saved. It runs only when you start it."
+msgstr "Ο κανόνας «%s» αποθηκεύτηκε. Εκτελείται μόνο όταν τον ξεκινάτε εσείς."
+
+#: includes/meta-boxes-campaign.php:692
+msgid "Scheduled, next run %s"
+msgstr "Προγραμματισμένος, επόμενη εκτέλεση: %s"
+
+#: includes/meta-boxes-campaign.php:695 includes/post-types.php:402
+msgid "Runs when you start it"
+msgstr "Εκτελείται όταν τον ξεκινάτε"
+
+#: includes/meta-boxes-campaign.php:731 includes/post-types.php:44 includes/post-types.php:50 includes/post-types.php:94
+msgid "Rules"
+msgstr "Κανόνες"
+
+#: includes/meta-boxes-campaign.php:731 includes/meta-boxes-campaign.php:733
+msgid "New rule"
+msgstr "Νέος κανόνας"
+
+#: includes/meta-boxes-campaign.php:738
+msgid "Rule sections"
+msgstr "Ενότητες του κανόνα"
+
+#: includes/meta-boxes-campaign.php:747
+msgid "Steps"
+msgstr "Βήματα"
+
+#: includes/meta-boxes-campaign.php:748
+msgid "What to remove"
+msgstr "Τι να αφαιρεθεί"
+
+#: includes/meta-boxes-campaign.php:749
+msgid "Review"
+msgstr "Έλεγχος"
+
+#: includes/meta-boxes-campaign.php:750
+msgid "Clean up"
+msgstr "Εκκαθάριση"
+
+#: includes/meta-boxes-campaign.php:755
+msgid "Step 1: What to compare"
+msgstr "Βήμα 1: Τι να συγκριθεί"
+
+#: includes/meta-boxes-campaign.php:757
+msgid "Rule name"
+msgstr "Όνομα κανόνα"
+
+#: includes/meta-boxes-campaign.php:759
+msgid "Only you see this name. Pick something that says what the rule cleans."
+msgstr "Μόνο εσείς βλέπετε αυτό το όνομα. Διαλέξτε κάτι που λέει τι εκκαθαρίζει ο κανόνας."
+
+#: includes/meta-boxes-campaign.php:763
+msgid "This rule was made with an add-on that is not active (for example, WP Delete Post Copies PRO), so it removes nothing for now. Activate the add-on to use it as it was. If you save it here, it becomes a duplicates rule."
+msgstr "Αυτός ο κανόνας δημιουργήθηκε με μια επέκταση που δεν είναι ενεργή (για παράδειγμα, το WP Delete Post Copies PRO), οπότε προς το παρόν δεν αφαιρεί τίποτα. Ενεργοποιήστε την επέκταση για να τον χρησιμοποιήσετε όπως ήταν. Αν τον αποθηκεύσετε εδώ, γίνεται κανόνας για διπλότυπα."
+
+#: includes/meta-boxes-campaign.php:768
+msgid "What should this rule remove?"
+msgstr "Τι πρέπει να αφαιρεί αυτός ο κανόνας;"
+
+#: includes/meta-boxes-campaign.php:808
+msgid "Same title"
+msgstr "Ίδιος τίτλος"
+
+#: includes/meta-boxes-campaign.php:808
+msgid "Posts with the same title, even if the text differs. The most common case with feeds."
+msgstr "Άρθρα με τον ίδιο τίτλο, ακόμη και αν το κείμενο διαφέρει. Η πιο συνηθισμένη περίπτωση με ροές."
+
+#: includes/meta-boxes-campaign.php:809
+msgid "Same content"
+msgstr "Ίδιο περιεχόμενο"
+
+#: includes/meta-boxes-campaign.php:809
+msgid "Posts with exactly the same text, even with different titles."
+msgstr "Άρθρα με ακριβώς το ίδιο κείμενο, ακόμη και με διαφορετικούς τίτλους."
+
+#: includes/meta-boxes-campaign.php:810
+msgid "Same title and content"
+msgstr "Ίδιος τίτλος και περιεχόμενο"
+
+#: includes/meta-boxes-campaign.php:810
+msgid "Only exact copies. The safest choice."
+msgstr "Μόνο ακριβή αντίγραφα. Η ασφαλέστερη επιλογή."
+
+#: includes/meta-boxes-campaign.php:822
+msgid "Ignore capitalization and extra spaces"
+msgstr "Αγνόηση κεφαλαίων και επιπλέον κενών"
+
+#: includes/meta-boxes-campaign.php:832
+msgid "You can still pick a different copy in any group when you review the results."
+msgstr "Μπορείτε ακόμη να επιλέξετε άλλο αντίγραφο σε οποιαδήποτε ομάδα όταν ελέγχετε τα αποτελέσματα."
+
+#: includes/meta-boxes-campaign.php:836
+msgid "Never touch these posts"
+msgstr "Να μην πειραχτούν ποτέ αυτά τα άρθρα"
+
+#: includes/meta-boxes-campaign.php:842
+msgid "What happens to the copies"
+msgstr "Τι γίνεται με τα αντίγραφα"
+
+#: includes/meta-boxes-campaign.php:842
+msgid "What happens to the removed posts"
+msgstr "Τι γίνεται με τα άρθρα που αφαιρούνται"
+
+#: includes/meta-boxes-campaign.php:843
+msgid "Used when you clean up from step 3 and by the automatic runs of this rule."
+msgstr "Ισχύει όταν κάνετε εκκαθάριση από το βήμα 3 και στις αυτόματες εκτελέσεις αυτού του κανόνα."
+
+#: includes/meta-boxes-campaign.php:846
+msgid "Move to Trash"
+msgstr "Μετακίνηση στα διαγραμμένα"
+
+#: includes/meta-boxes-campaign.php:846
+msgid "Recommended"
+msgstr "Συνιστάται"
+
+#: includes/meta-boxes-campaign.php:847
+msgid "You can restore them from the Trash or from the History of this rule. WordPress empties the Trash after 30 days."
+msgstr "Μπορείτε να τα επαναφέρετε από τα διαγραμμένα ή από το ιστορικό αυτού του κανόνα. Το WordPress αδειάζει τα διαγραμμένα μετά από 30 ημέρες."
+
+#: includes/meta-boxes-campaign.php:851
+msgid "Delete permanently"
+msgstr "Οριστική διαγραφή"
+
+#: includes/meta-boxes-campaign.php:852
+msgid "The posts, their comments and custom fields are erased. This cannot be undone."
+msgstr "Τα άρθρα, τα σχόλια και τα προσαρμοσμένα πεδία τους σβήνονται. Αυτό δεν αναιρείται."
+
+#: includes/meta-boxes-campaign.php:861
+msgid "Keep files"
+msgstr "Διατήρηση των αρχείων"
+
+#: includes/meta-boxes-campaign.php:862
+msgid "Images and documents stay in the Media Library."
+msgstr "Οι εικόνες και τα έγγραφα μένουν στη βιβλιοθήκη πολυμέσων."
+
+#: includes/meta-boxes-campaign.php:866
+msgid "Delete files attached only to the removed posts"
+msgstr "Διαγραφή αρχείων που είναι συνημμένα μόνο στα άρθρα που αφαιρούνται"
+
+#: includes/meta-boxes-campaign.php:867
+msgid "Only with “Delete permanently”. Files also used by a kept post are never deleted."
+msgstr "Μόνο με την «Οριστική διαγραφή». Τα αρχεία που χρησιμοποιούνται και από άρθρο που διατηρείται δεν διαγράφονται ποτέ."
+
+#: includes/meta-boxes-campaign.php:871
+msgid "Advanced"
+msgstr "Για προχωρημένους"
+
+#: includes/meta-boxes-campaign.php:872
+msgid "Also delete images found in the text of the removed posts"
+msgstr "Διαγραφή και των εικόνων που βρίσκονται στο κείμενο των άρθρων που αφαιρούνται"
+
+#: includes/meta-boxes-campaign.php:873
+msgid "Only with “Delete permanently”, only files inside your uploads folder, and only if no other post uses them."
+msgstr "Μόνο με την «Οριστική διαγραφή», μόνο αρχεία στον φάκελο μεταφορτώσεων και μόνο αν δεν τα χρησιμοποιεί άλλο άρθρο."
+
+#: includes/meta-boxes-campaign.php:876
+msgid "Back to Clean up"
+msgstr "Επιστροφή στην εκκαθάριση"
+
+#: includes/meta-boxes-campaign.php:883
+msgid "Delete by date (PRO)"
+msgstr "Διαγραφή ανά ημερομηνία (PRO)"
+
+#: includes/meta-boxes-campaign.php:888
+msgid "Not saved yet"
+msgstr "Δεν έχει αποθηκευτεί ακόμη"
+
+#: includes/meta-boxes-campaign.php:890
+msgid "Save"
+msgstr "Αποθήκευση"
+
+#: includes/meta-boxes-campaign.php:891 includes/post-types.php:389 includes/post-types.php:564
+msgid "Scan"
+msgstr "Σάρωση"
+
+#: includes/meta-boxes-campaign.php:902
+msgid "Step 3: Clean up"
+msgstr "Βήμα 3: Εκκαθάριση"
+
+#: includes/meta-boxes-campaign.php:905
+msgid "Ready to clean up"
+msgstr "Όλα έτοιμα για εκκαθάριση"
+
+#: includes/meta-boxes-campaign.php:912
+msgid "Change"
+msgstr "Αλλαγή"
+
+#: includes/meta-boxes-campaign.php:914
+msgid "The button below removes the selected posts right away. It does not wait for the automatic schedule and does not change it."
+msgstr "Το παρακάτω κουμπί αφαιρεί αμέσως τα επιλεγμένα άρθρα. Δεν περιμένει το αυτόματο πρόγραμμα ούτε το αλλάζει."
+
+#: includes/meta-boxes-campaign.php:917
+msgid "Back"
+msgstr "Πίσω"
+
+#: includes/meta-boxes-campaign.php:920
+msgid "Clean up now"
+msgstr "Εκκαθάριση τώρα"
+
+#: includes/meta-boxes-campaign.php:969
+msgid "Post types"
+msgstr "Τύποι περιεχομένου"
+
+#: includes/meta-boxes-campaign.php:974
+msgid "Show internal types"
+msgstr "Εμφάνιση εσωτερικών τύπων"
+
+#: includes/meta-boxes-campaign.php:975
+msgid "Removing copies of these can break menus, templates or other plugins. Use them only if you know what they are."
+msgstr "Η αφαίρεση αντιγράφων αυτών των τύπων μπορεί να χαλάσει μενού, πρότυπα ή άλλα πρόσθετα. Χρησιμοποιήστε τους μόνο αν γνωρίζετε τι είναι."
+
+#: includes/paused-rules.php:110
+msgid "WP Delete Post Copies: your automatic clean-ups are paused because of the update"
+msgstr "WP Delete Post Copies: οι αυτόματες εκκαθαρίσεις σας είναι σε παύση λόγω της ενημέρωσης"
+
+#: includes/paused-rules.php:111
+msgid "This version searches the whole site and may find more copies than before. Open each rule to review what it would remove, then turn the automatic runs back on."
+msgstr "Αυτή η έκδοση αναζητά σε όλο τον ιστότοπο και μπορεί να βρει περισσότερα αντίγραφα από πριν. Ανοίξτε κάθε κανόνα για να ελέγξετε τι θα αφαιρούσε και μετά ενεργοποιήστε ξανά τις αυτόματες εκτελέσεις."
+
+#: includes/paused-rules.php:120
+msgid "See all the rules"
+msgstr "Προβολή όλων των κανόνων"
+
+#: includes/paused-rules.php:127
+msgid "Turn on %s rule"
+msgid_plural "Turn on all %s rules"
+msgstr[0] "Ενεργοποίηση %s κανόνα"
+msgstr[1] "Ενεργοποίηση και των %s κανόνων"
+
+#: includes/paused-rules.php:130
+msgid "Leave them paused"
+msgstr "Να μείνουν σε παύση"
+
+#: includes/paused-rules.php:142 includes/post-types.php:580 includes/settings/wpedpc_settings.php:114
+msgid "You do not have permission to perform this action."
+msgstr "Δεν έχετε δικαίωμα να εκτελέσετε αυτή την ενέργεια."
+
+#: includes/paused-rules.php:153
+msgid "Automatic runs turned on for %s rule."
+msgid_plural "Automatic runs turned on for %s rules."
+msgstr[0] "Οι αυτόματες εκτελέσεις ενεργοποιήθηκαν για %s κανόνα."
+msgstr[1] "Οι αυτόματες εκτελέσεις ενεργοποιήθηκαν για %s κανόνες."
+
+#: includes/plugins.php:25
+msgid "General Settings"
+msgstr "Γενικές ρυθμίσεις"
+
+#: includes/plugins.php:54
+msgid "View more plugins by etruel"
+msgstr "Δείτε περισσότερα πρόσθετα από την etruel"
+
+#: includes/plugins.php:54
+msgid "etruel's Store"
+msgstr "Κατάστημα της etruel"
+
+#: includes/post-types.php:129
+msgid "For example: News duplicates"
+msgstr "Για παράδειγμα: Διπλότυπα νέων"
+
+#: includes/post-types.php:141
+msgid "Rule saved."
+msgstr "Ο κανόνας αποθηκεύτηκε."
+
+#: includes/post-types.php:156
+msgid "%s rule updated."
+msgid_plural "%s rules updated."
+msgstr[0] "%s κανόνας ενημερώθηκε."
+msgstr[1] "%s κανόνες ενημερώθηκαν."
+
+#: includes/post-types.php:158
+msgid "%s rule not updated, somebody is editing it."
+msgid_plural "%s rules not updated, somebody is editing them."
+msgstr[0] "%s κανόνας δεν ενημερώθηκε, κάποιος τον τροποποιεί."
+msgstr[1] "%s κανόνες δεν ενημερώθηκαν, κάποιος τους τροποποιεί."
+
+#: includes/post-types.php:160
+msgid "%s rule permanently deleted."
+msgid_plural "%s rules permanently deleted."
+msgstr[0] "%s κανόνας διαγράφηκε οριστικά."
+msgstr[1] "%s κανόνες διαγράφηκαν οριστικά."
+
+#: includes/post-types.php:162
+msgid "%s rule moved to the Trash."
+msgid_plural "%s rules moved to the Trash."
+msgstr[0] "%s κανόνας μετακινήθηκε στα διαγραμμένα."
+msgstr[1] "%s κανόνες μετακινήθηκαν στα διαγραμμένα."
+
+#: includes/post-types.php:164
+msgid "%s rule restored from the Trash."
+msgid_plural "%s rules restored from the Trash."
+msgstr[0] "%s κανόνας επαναφέρθηκε από τα διαγραμμένα."
+msgstr[1] "%s κανόνες επαναφέρθηκαν από τα διαγραμμένα."
+
+#: includes/post-types.php:241
+msgid "Schedule"
+msgstr "Πρόγραμμα"
+
+#: includes/post-types.php:242
+msgid "Name"
+msgstr "Όνομα"
+
+#: includes/post-types.php:243
+msgid "Actions"
+msgstr "Ενέργειες"
+
+#: includes/post-types.php:244
+msgid "Compares"
+msgstr "Συγκρίνει"
+
+#: includes/post-types.php:245
+msgid "Looks in"
+msgstr "Αναζητά σε"
+
+#: includes/post-types.php:246
+msgid "Copies go to"
+msgstr "Τα αντίγραφα πηγαίνουν"
+
+#: includes/post-types.php:247
+msgid "Last run"
+msgstr "Τελευταία εκτέλεση"
+
+#: includes/post-types.php:248
+msgid "Next run"
+msgstr "Επόμενη εκτέλεση"
+
+#: includes/post-types.php:274
+msgid "On"
+msgstr "Ναι"
+
+#: includes/post-types.php:274
+msgid "Off"
+msgstr "Όχι"
+
+#: includes/post-types.php:281
+msgid "Run “%s” automatically"
+msgstr "Αυτόματη εκτέλεση του «%s»"
+
+#: includes/post-types.php:291
+msgid "Add-on not active"
+msgstr "Η επέκταση δεν είναι ενεργή"
+
+#: includes/post-types.php:292
+msgid "Removes nothing until the add-on is active"
+msgstr "Δεν αφαιρεί τίποτα μέχρι να ενεργοποιηθεί η επέκταση"
+
+#: includes/post-types.php:313
+msgid "Title and content"
+msgstr "Τίτλος και περιεχόμενο"
+
+#: includes/post-types.php:313
+msgid "Content"
+msgstr "Περιεχόμενο"
+
+#: includes/post-types.php:313 includes/run-campaign.php:358
+msgid "Title"
+msgstr "Τίτλος"
+
+#: includes/post-types.php:318
+msgid "Keeps: %s"
+msgstr "Διατηρεί: %s"
+
+#: includes/post-types.php:332
+msgid "some categories"
+msgstr "ορισμένες κατηγορίες"
+
+#: includes/post-types.php:336
+msgid "Deleted permanently"
+msgstr "Οριστική διαγραφή"
+
+#: includes/post-types.php:338
+msgid "Trash"
+msgstr "Στα διαγραμμένα"
+
+#: includes/post-types.php:344
+msgid "Never"
+msgstr "Ποτέ"
+
+#: includes/post-types.php:366
+msgid "%1$s removed, %2$s ago"
+msgstr "%1$s αφαιρέθηκαν, πριν από %2$s"
+
+#: includes/post-types.php:418
+msgid "Cron: %s"
+msgstr "Cron: %s"
+
+#: includes/post-types.php:46 includes/post-types.php:47
+msgid "Add New Rule"
+msgstr "Προσθήκη νέου κανόνα"
+
+#: includes/post-types.php:462
+msgid "Copies removed, last 30 days"
+msgstr "Αντίγραφα που αφαιρέθηκαν, τελευταίες 30 ημέρες"
+
+#: includes/post-types.php:463
+msgid "Runs with errors, last 30 days"
+msgstr "Εκτελέσεις με σφάλματα, τελευταίες 30 ημέρες"
+
+#: includes/post-types.php:464
+msgid "Next scheduled run"
+msgstr "Επόμενη προγραμματισμένη εκτέλεση"
+
+#: includes/post-types.php:464
+msgid "None"
+msgstr "Καμία"
+
+#: includes/post-types.php:465
+msgid "Rules running automatically"
+msgstr "Κανόνες που εκτελούνται αυτόματα"
+
+#: includes/post-types.php:468
+msgid "of %s"
+msgstr "από %s"
+
+#: includes/post-types.php:48
+msgid "Edit Rule"
+msgstr "Τροποποίηση κανόνα"
+
+#: includes/post-types.php:482
+msgid "No clean-up rules yet"
+msgstr "Δεν υπάρχουν ακόμη κανόνες εκκαθάρισης"
+
+#: includes/post-types.php:483
+msgid "Find posts with the same title or content and decide which copy to keep. Nothing is removed until you review the results."
+msgstr "Βρείτε άρθρα με τον ίδιο τίτλο ή περιεχόμενο και αποφασίστε ποιο αντίγραφο θα κρατήσετε. Δεν αφαιρείται τίποτα μέχρι να ελέγξετε τα αποτελέσματα."
+
+#: includes/post-types.php:487 includes/post-types.php:511
+msgid "Quick scan"
+msgstr "Γρήγορη σάρωση"
+
+#: includes/post-types.php:488
+msgid "Checks published posts for the same title and keeps the oldest copy. You see the results first; copies go to the Trash."
+msgstr "Αναζητά τον ίδιο τίτλο στα δημοσιευμένα άρθρα και κρατά το παλαιότερο αντίγραφο. Βλέπετε πρώτα τα αποτελέσματα· τα αντίγραφα πηγαίνουν στα διαγραμμένα."
+
+#: includes/post-types.php:489
+msgid "Run a quick scan"
+msgstr "Εκτέλεση γρήγορης σάρωσης"
+
+#: includes/post-types.php:492 includes/post-types.php:494
+msgid "Create a rule"
+msgstr "Δημιουργία κανόνα"
+
+#: includes/post-types.php:493
+msgid "Choose the post types, what counts as a duplicate, which copy stays and whether it runs on a schedule."
+msgstr "Επιλέξτε τους τύπους περιεχομένου, τι θεωρείται διπλότυπο, ποιο αντίγραφο μένει και αν θα εκτελείται με πρόγραμμα."
+
+#: includes/post-types.php:51
+msgid "View Rule"
+msgstr "Προβολή κανόνα"
+
+#: includes/post-types.php:52
+msgid "Search Rules"
+msgstr "Αναζήτηση κανόνων"
+
+#: includes/post-types.php:53
+msgid "No rules found"
+msgstr "Δεν βρέθηκαν κανόνες"
+
+#: includes/post-types.php:54
+msgid "No rules found in Trash"
+msgstr "Δεν βρέθηκαν κανόνες στα διαγραμμένα"
+
+#: includes/post-types.php:56
+msgid "Duplicate Posts"
+msgstr "Διπλότυπα άρθρα"
+
+#: includes/post-types.php:576
+msgid "No rule ID has been supplied."
+msgstr "Δεν δόθηκε ID κανόνα."
+
+#: includes/post-types.php:583 includes/run-campaign.php:259
+msgid "The supplied ID is not a rule."
+msgstr "Το ID που δόθηκε δεν αντιστοιχεί σε κανόνα."
+
+#: includes/post-types.php:598
+msgid "Automatic runs turned off for"
+msgstr "Οι αυτόματες εκτελέσεις απενεργοποιήθηκαν για"
+
+#: includes/post-types.php:604
+msgid "Automatic runs turned on for"
+msgstr "Οι αυτόματες εκτελέσεις ενεργοποιήθηκαν για"
+
+#: includes/post-types.php:607
+msgid "The schedule could not be changed. Reload the page and try again:"
+msgstr "Το πρόγραμμα δεν ήταν δυνατό να αλλάξει. Φορτώστε ξανά τη σελίδα και δοκιμάστε πάλι:"
+
+#: includes/post-types.php:620
+msgid "History cleared for"
+msgstr "Το ιστορικό εκκαθαρίστηκε για"
+
+#: includes/post-types.php:665
+msgid "Edit"
+msgstr "Τροποποίηση"
+
+#: includes/post-types.php:667
+msgid "Clear the history of this rule? This cannot be undone. The copies in the Trash stay there."
+msgstr "Εκκαθάριση του ιστορικού αυτού του κανόνα; Αυτό δεν αναιρείται. Τα αντίγραφα στα διαγραμμένα μένουν εκεί."
+
+#: includes/post-types.php:667
+msgid "Clear history"
+msgstr "Εκκαθάριση ιστορικού"
+
+#: includes/review-actions.php:168
+msgid "The database could not finish the search. Try again with fewer post types or categories, or comparing only the title."
+msgstr "Η βάση δεδομένων δεν μπόρεσε να ολοκληρώσει την αναζήτηση. Δοκιμάστε ξανά με λιγότερους τύπους περιεχομένου ή κατηγορίες ή συγκρίνοντας μόνο τον τίτλο."
+
+#: includes/review-actions.php:234
+msgid "This rule was made with an add-on that is not active. It removes nothing until the add-on is active again."
+msgstr "Αυτός ο κανόνας δημιουργήθηκε με μια επέκταση που δεν είναι ενεργή. Δεν αφαιρεί τίποτα μέχρι να ενεργοποιηθεί ξανά η επέκταση."
+
+#: includes/review-actions.php:295
+msgid "Select at least one copy to clean up."
+msgstr "Επιλέξτε τουλάχιστον ένα αντίγραφο για εκκαθάριση."
+
+#: includes/review-actions.php:345
+msgid "This clean-up was stopped or has expired."
+msgstr "Αυτή η εκκαθάριση διακόπηκε ή έληξε."
+
+#: includes/review-actions.php:349 includes/run-campaign.php:273
+msgid "This rule is running right now. Wait a moment and try again."
+msgstr "Αυτός ο κανόνας εκτελείται αυτή τη στιγμή. Περιμένετε λίγο και δοκιμάστε ξανά."
+
+#: includes/review-actions.php:366
+msgid "The database could not check which files are used by other posts. Try again in a moment."
+msgstr "Η βάση δεδομένων δεν μπόρεσε να ελέγξει ποια αρχεία χρησιμοποιούνται από άλλα άρθρα. Δοκιμάστε ξανά σε λίγο."
+
+#: includes/review-actions.php:458
+msgid "“%s” restored."
+msgstr "Το «%s» επαναφέρθηκε."
+
+#: includes/review-actions.php:502
+msgid "Scheduled"
+msgstr "Προγραμματισμένα"
+
+#: includes/review-actions.php:502
+msgid "Manual"
+msgstr "Χειροκίνητα"
+
+#: includes/review-actions.php:53
+msgid "Your session expired. Reload the page and try again."
+msgstr "Η συνεδρία σας έληξε. Φορτώστε ξανά τη σελίδα και δοκιμάστε πάλι."
+
+#: includes/review-actions.php:68 includes/review-actions.php:523
+msgid "This rule does not exist."
+msgstr "Αυτός ο κανόνας δεν υπάρχει."
+
+#: includes/review-actions.php:92
+msgid "These results are too old. Scan again to clean up."
+msgstr "Αυτά τα αποτελέσματα είναι πολύ παλιά. Κάντε νέα σάρωση για εκκαθάριση."
+
+#: includes/run-campaign.php:100
+msgid "-- Media kept: the post goes to the Trash, so its files are not touched."
+msgstr "-- Τα πολυμέσα διατηρήθηκαν: το άρθρο πηγαίνει στα διαγραμμένα, οπότε τα αρχεία του δεν πειράζονται."
+
+#: includes/run-campaign.php:172
+msgid "-- Image %s kept: it is not in the uploads folder."
+msgstr "-- Η εικόνα %s διατηρήθηκε: δεν βρίσκεται στον φάκελο μεταφορτώσεων."
+
+#: includes/run-campaign.php:177
+msgid "-- Image %s kept: file not found in the uploads folder."
+msgstr "-- Η εικόνα %s διατηρήθηκε: το αρχείο δεν βρέθηκε στον φάκελο μεταφορτώσεων."
+
+#: includes/run-campaign.php:190
+msgid "-- Image %s kept: another post uses it."
+msgstr "-- Η εικόνα %s διατηρήθηκε: τη χρησιμοποιεί άλλο άρθρο."
+
+#: includes/run-campaign.php:197
+msgid "-- Image %1$s deleted (attachment %2$d)."
+msgstr "-- Η εικόνα %1$s διαγράφηκε (συνημμένο %2$d)."
+
+#: includes/run-campaign.php:204
+msgid "-- Image file %s deleted."
+msgstr "-- Το αρχείο εικόνας %s διαγράφηκε."
+
+#: includes/run-campaign.php:229
+msgid "History cleared."
+msgstr "Το ιστορικό εκκαθαρίστηκε."
+
+#: includes/run-campaign.php:231
+msgid "The history could not be cleared."
+msgstr "Το ιστορικό δεν ήταν δυνατό να εκκαθαριστεί."
+
+#: includes/run-campaign.php:30
+msgid "-- Post %d skipped: not found or protected."
+msgstr "-- Το άρθρο %d παραλείφθηκε: δεν βρέθηκε ή είναι προστατευμένο."
+
+#: includes/run-campaign.php:308
+msgid "Deleting:"
+msgstr "Διαγραφή:"
+
+#: includes/run-campaign.php:353
+msgid "Posts to delete"
+msgstr "Άρθρα προς διαγραφή"
+
+#: includes/run-campaign.php:357
+msgid "Post ID"
+msgstr "ID άρθρου"
+
+#: includes/run-campaign.php:359
+msgid "Category"
+msgstr "Κατηγορία"
+
+#: includes/run-campaign.php:360
+msgid "Post date"
+msgstr "Ημερομηνία άρθρου"
+
+#: includes/run-campaign.php:362
+msgid "ID of the kept post"
+msgstr "ID του άρθρου που διατηρείται"
+
+#: includes/run-campaign.php:363
+msgid "Date of the kept post"
+msgstr "Ημερομηνία του άρθρου που διατηρείται"
+
+#: includes/run-campaign.php:396
+msgid "Attached file"
+msgstr "Συνημμένο αρχείο"
+
+#: includes/run-campaign.php:405
+msgid "Image in the text"
+msgstr "Εικόνα στο κείμενο"
+
+#: includes/run-campaign.php:406
+msgid "(in uploads: may be deleted if no other post uses it)"
+msgstr "(στον φάκελο μεταφορτώσεων: μπορεί να διαγραφεί αν δεν τη χρησιμοποιεί άλλο άρθρο)"
+
+#: includes/run-campaign.php:406
+msgid "(outside uploads: never deleted)"
+msgstr "(εκτός του φακέλου μεταφορτώσεων: δεν διαγράφεται ποτέ)"
+
+#: includes/run-campaign.php:418
+msgid "Custom field"
+msgstr "Προσαρμοσμένο πεδίο"
+
+#: includes/run-campaign.php:425
+msgid "Open the post in a new tab"
+msgstr "Άνοιγμα του άρθρου σε νέα καρτέλα"
+
+#: includes/run-campaign.php:426
+msgid "View details"
+msgstr "Προβολή λεπτομερειών"
+
+#: includes/run-campaign.php:438
+msgid "Total"
+msgstr "Σύνολο"
+
+#: includes/run-campaign.php:534
+msgid "Post %1$s (%2$s) could not be deleted."
+msgstr "Το άρθρο %1$s (%2$s) δεν ήταν δυνατό να διαγραφεί."
+
+#: includes/run-campaign.php:538
+msgid "\"%1$s\" (ID #%2$s) deleted."
+msgstr "Το \"%1$s\" (ID #%2$s) διαγράφηκε."
+
+#: includes/run-campaign.php:55
+msgid "-- Post %d skipped: it does not match the rule any more."
+msgstr "-- Το άρθρο %d παραλείφθηκε: δεν ταιριάζει πια με τον κανόνα."
+
+#: includes/run-campaign.php:565
+msgid "%s copy removed."
+msgid_plural "%s copies removed."
+msgstr[0] "%s αντίγραφο αφαιρέθηκε."
+msgstr[1] "%s αντίγραφα αφαιρέθηκαν."
+
+#: includes/run-campaign.php:568 includes/run-campaign.php:571
+msgid "%s copy would be removed."
+msgid_plural "%s copies would be removed."
+msgstr[0] "%s αντίγραφο θα αφαιρούνταν."
+msgstr[1] "%s αντίγραφα θα αφαιρούνταν."
+
+#: includes/run-campaign.php:64
+msgid "-- Post %d is already in the Trash."
+msgstr "-- Το άρθρο %d βρίσκεται ήδη στα διαγραμμένα."
+
+#: includes/run-campaign.php:72
+msgid "-- Post %d skipped: the Trash is turned off on this site."
+msgstr "-- Το άρθρο %d παραλείφθηκε: τα διαγραμμένα είναι απενεργοποιημένα σε αυτόν τον ιστότοπο."
+
+#: includes/run-campaign.php:86
+msgid "-- Attachment %d kept: another post uses it."
+msgstr "-- Το συνημμένο %d διατηρήθηκε: το χρησιμοποιεί άλλο άρθρο."
+
+#: includes/run-campaign.php:92
+msgid "-- Attachment %d deleted."
+msgstr "-- Το συνημμένο %d διαγράφηκε."
+
+#: includes/settings/licenses-settings.php:107
+msgid "Enter the license key to receive updates."
+msgstr "Εισαγάγετε το κλειδί άδειας για να λαμβάνετε ενημερώσεις."
+
+#: includes/settings/licenses-settings.php:110 includes/settings/wpedpc_settings.php:91
+msgid "Learn more"
+msgstr "Μάθετε περισσότερα"
+
+#: includes/settings/licenses-settings.php:113
+msgid "Get this extension"
+msgstr "Αποκτήστε αυτή την επέκταση"
+
+#: includes/settings/licenses-settings.php:125
+msgid "The license key of an add-on goes here, once the add-on is active."
+msgstr "Το κλειδί άδειας μιας επέκτασης μπαίνει εδώ, αφού ενεργοποιηθεί η επέκταση."
+
+#: includes/settings/licenses-settings.php:21
+msgid "Add-on for WP Delete Post Copies that also removes old posts: everything before a date, or older than a number of days, weeks, months or years."
+msgstr "Επέκταση για το WP Delete Post Copies που αφαιρεί και παλιά άρθρα: όλα πριν από μια ημερομηνία ή παλαιότερα από έναν αριθμό ημερών, εβδομάδων, μηνών ή ετών."
+
+#: includes/settings/licenses-settings.php:93
+msgid "WP Delete Post Copies PRO"
+msgstr "WP Delete Post Copies PRO"
+
+#: includes/settings/licenses-settings.php:99
+msgid "Installed"
+msgstr "Εγκατεστημένο"
+
+#: includes/settings/wpedpc_settings.php:119
+msgid "The link has expired. Go back, reload the page and try again."
+msgstr "Ο σύνδεσμος έληξε. Πηγαίνετε πίσω, φορτώστε ξανά τη σελίδα και δοκιμάστε πάλι."
+
+#: includes/settings/wpedpc_settings.php:133 includes/settings/wpedpc_settings.php:138
+msgid "Settings saved."
+msgstr "Οι ρυθμίσεις αποθηκεύτηκαν."
+
+#: includes/settings/wpedpc_settings.php:29
+msgid "Posts no rule may touch"
+msgstr "Άρθρα που δεν μπορεί να πειράξει κανένας κανόνας"
+
+#: includes/settings/wpedpc_settings.php:30
+msgid "Use this for pages and posts that must never be removed, like your home page or legal notices."
+msgstr "Χρησιμοποιήστε το για σελίδες και άρθρα που δεν πρέπει ποτέ να αφαιρεθούν, όπως η αρχική σας σελίδα ή οι νομικές σημειώσεις."
+
+#: includes/settings/wpedpc_settings.php:52
+msgid "Always protected, without adding them here: %s (front page, posts page, privacy policy and shop pages)."
+msgstr "Πάντα προστατευμένες, χωρίς να τις προσθέσετε εδώ: %s (αρχική σελίδα, σελίδα άρθρων, πολιτική απορρήτου και σελίδες καταστήματος)."
+
+#: includes/settings/wpedpc_settings.php:54
+msgid "The front page, the posts page and the privacy policy page are always protected, once they are set in Settings › Reading and Settings › Privacy."
+msgstr "Η αρχική σελίδα, η σελίδα άρθρων και η σελίδα πολιτικής απορρήτου είναι πάντα προστατευμένες, αφού οριστούν στις Ρυθμίσεις › Ανάγνωση και Ρυθμίσεις › Απόρρητο."
+
+#: includes/settings/wpedpc_settings.php:67
+msgid "When the plugin is deleted"
+msgstr "Όταν διαγράφεται το πρόσθετο"
+
+#: includes/settings/wpedpc_settings.php:68
+msgid "Deactivating the plugin always keeps your rules and history."
+msgstr "Η απενεργοποίηση του πρόσθετου διατηρεί πάντα τους κανόνες και το ιστορικό σας."
+
+#: includes/settings/wpedpc_settings.php:73
+msgid "Delete all rules, history and settings"
+msgstr "Διαγραφή όλων των κανόνων, του ιστορικού και των ρυθμίσεων"
+
+#: includes/settings/wpedpc_settings.php:75
+msgid "Takes effect only when you delete the plugin from the Plugins screen. Nothing is removed when you save this page."
+msgstr "Ισχύει μόνο όταν διαγράφετε το πρόσθετο από την οθόνη Πρόσθετα. Δεν αφαιρείται τίποτα όταν αποθηκεύετε αυτή τη σελίδα."
+
+#: includes/settings/wpedpc_settings.php:82
+msgid "Save Changes"
+msgstr "Αποθήκευση αλλαγών"
+
+#: includes/settings/wpedpc_settings.php:86
+msgid "PRO add-on"
+msgstr "Επέκταση PRO"
+
+#: includes/settings/wpedpc_settings.php:88
+msgid "Delete posts by date"
+msgstr "Διαγραφή άρθρων ανά ημερομηνία"
+
+#: includes/settings/wpedpc_settings.php:89
+msgid "The PRO add-on adds rules for old posts: remove what was published or last edited before a date, or keep only the last few months."
+msgstr "Η επέκταση PRO προσθέτει κανόνες για παλιά άρθρα: αφαιρέστε ό,τι δημοσιεύτηκε ή τροποποιήθηκε τελευταία φορά πριν από μια ημερομηνία ή κρατήστε μόνο τους τελευταίους μήνες."
+
+#. translators: %s: link to the reviews page.
+#: includes/settings/wpedpc_settings.php:98
+msgid "Does this plugin help you? %s"
+msgstr "Σας βοηθά αυτό το πρόσθετο; %s"
+
+#: includes/settings/wpedpc_settings.php:99
+msgid "Leave a review on WordPress.org"
+msgstr "Αφήστε μια κριτική στο WordPress.org"
+
+#: includes/update-gate.php:104
+msgid "Update WP Delete Post Copies to %s first. The PRO update becomes available right after."
+msgstr "Ενημερώστε πρώτα το WP Delete Post Copies στην έκδοση %s. Η ενημέρωση του PRO θα είναι διαθέσιμη αμέσως μετά."

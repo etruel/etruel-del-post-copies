@@ -1,0 +1,3221 @@
+# Copyright (C) 2026 etruel Developments
+# This file is distributed under the same license as the WP Delete Post Copies plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Delete Post Copies 7.0.0\n"
+"Report-Msgid-Bugs-To: https://etruel.com/my-account/support/\n"
+"POT-Creation-Date: 2026-12-25 23:35+0000\n"
+"PO-Revision-Date: 2026-12-25 23:35+0000\n"
+"Last-Translator: Etruel Developments <translations@etruel.com>\n"
+"Language-Team: Etruel Developments <translations@etruel.com>\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: "
+"__;_e;_x:1,2c;_ex:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c\n"
+"X-Poedit-Basepath: ..\n"
+"X-Textdomain-Support: yes\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: lang\n"
+"X-Poedit-SearchPathExcluded-1: tools\n"
+"X-Domain: etruel-del-post-copies\n"
+
+#: edel-post-copies.php:168 edel-post-copies.php:169 edel-post-copies.php:245
+#: includes/meta-boxes-campaign.php:741 includes/post-types.php:394
+#: includes/post-types.php:666
+msgid "History"
+msgstr "História"
+
+#: edel-post-copies.php:177 edel-post-copies.php:178
+#: includes/meta-boxes-campaign.php:1080
+#: includes/settings/display-settings.php:22
+#: includes/settings/display-settings.php:40
+msgid "Settings"
+msgstr "Nastavenia"
+
+#: edel-post-copies.php:188
+msgid "Every Five Minutes"
+msgstr "Každých päť minút"
+
+#: edel-post-copies.php:246
+msgid "Download CSV"
+msgstr "Stiahnuť CSV"
+
+#: edel-post-copies.php:248
+msgid ""
+"Every run of every rule. Copies still in the Trash can be restored from here."
+msgstr ""
+"Všetky spustenia všetkých pravidiel. Kópie, ktoré sú ešte v koši, sa dajú "
+"obnoviť odtiaľto."
+
+#: edel-post-copies.php:250
+msgid "Filter by rule"
+msgstr "Filtrovať podľa pravidla"
+
+#: edel-post-copies.php:252
+msgid "All rules"
+msgstr "Všetky pravidlá"
+
+#: edel-post-copies.php:257
+msgid "Filter by result"
+msgstr "Filtrovať podľa výsledku"
+
+#: edel-post-copies.php:259
+msgid "All results"
+msgstr "Všetky výsledky"
+
+#: edel-post-copies.php:260 includes/meta-boxes-campaign.php:344
+#: includes/post-types.php:354
+msgid "Completed"
+msgstr "Dokončené"
+
+#: edel-post-copies.php:261 includes/meta-boxes-campaign.php:345
+msgid "Nothing to clean up"
+msgstr "Nie je čo čistiť"
+
+#: edel-post-copies.php:262 includes/meta-boxes-campaign.php:346
+#: includes/post-types.php:352
+msgid "Stopped"
+msgstr "Zastavené"
+
+#: edel-post-copies.php:263
+msgid "With errors"
+msgstr "S chybami"
+
+#: edel-post-copies.php:278
+msgid "- WordPress 6.2 or higher needed!"
+msgstr "- Vyžaduje sa WordPress 6.2 alebo novší!"
+
+#: edel-post-copies.php:282
+msgid "- PHP 7.4 or higher needed!"
+msgstr "- Vyžaduje sa PHP 7.4 alebo novšie!"
+
+#: edel-post-copies.php:68 edel-post-copies.php:73
+msgid "Cheatin&#8217; huh?"
+msgstr "Podvádzate?"
+
+#: includes/admin-footer.php:28
+msgid ""
+"Thank you for using <a href=\"%1$s\" target=\"_blank\">WP Delete Post "
+"Copies</a>! Please <a href=\"%2$s\" target=\"_blank\">rate us</a> on <a "
+"href=\"%2$s\" target=\"_blank\">WordPress.org</a>"
+msgstr ""
+"Ďakujeme, že používate <a href=\"%1$s\" target=\"_blank\">WP Delete Post "
+"Copies</a>! Prosíme, <a href=\"%2$s\" target=\"_blank\">ohodnoťte nás</a> na "
+"<a href=\"%2$s\" target=\"_blank\">WordPress.org</a>"
+
+#: includes/class-wpedpc-campaign.php:242
+msgid "Can't get property %s"
+msgstr "Vlastnosť %s sa nedá získať"
+
+#: includes/class-wpedpc-campaign.php:263 includes/post-types.php:49
+msgid "New Rule"
+msgstr "Nové pravidlo"
+
+#: includes/class-wpedpc-cleaner.php:271
+msgid "This post is not in the Trash any more."
+msgstr "Tento článok už nie je v koši."
+
+#: includes/class-wpedpc-cleaner.php:274
+msgid "This post was not moved to the Trash by Duplicate Posts."
+msgstr "Tento článok nepresunul do koša plugin Duplicate Posts."
+
+#: includes/class-wpedpc-cleaner.php:277
+msgid "You are not allowed to restore this post."
+msgstr "Nemáte oprávnenie obnoviť tento článok."
+
+#: includes/class-wpedpc-cleaner.php:284
+msgid "The post could not be restored."
+msgstr "Článok sa nepodarilo obnoviť."
+
+#: includes/class-wpedpc-finder.php:32
+msgid "The oldest post"
+msgstr "Najstarší článok"
+
+#: includes/class-wpedpc-finder.php:33
+msgid "The newest post"
+msgstr "Najnovší článok"
+
+#: includes/class-wpedpc-finder.php:34
+msgid "The most recently edited post"
+msgstr "Naposledy upravený článok"
+
+#: includes/class-wpedpc-finder.php:35
+msgid "The post with most comments"
+msgstr "Článok s najväčším počtom komentárov"
+
+#: includes/class-wpedpc-finder.php:36
+msgid "The post with a featured image"
+msgstr "Článok s ilustračným obrázkom"
+
+#: includes/class-wpedpc-finder.php:64
+msgid "Duplicate posts"
+msgstr "Duplicitné články"
+
+#: includes/class-wpedpc-finder.php:65
+msgid "Posts with the same title or content. One post of each group is kept."
+msgstr ""
+"Články s rovnakým názvom alebo obsahom. Z každej skupiny zostane jeden "
+"článok."
+
+#: includes/class-wpedpc-help.php:125
+msgid "Example:"
+msgstr "Príklad:"
+
+#: includes/class-wpedpc-help.php:130
+msgid "Tip:"
+msgstr "Tip:"
+
+#: includes/class-wpedpc-help.php:136
+msgid "Start here"
+msgstr "Začnite tu"
+
+#: includes/class-wpedpc-help.php:137
+msgid ""
+"This plugin finds posts that are repeated on your site and removes the extra "
+"copies. You keep one, the others go away."
+msgstr ""
+"Tento plugin nájde články, ktoré sa na vašej webovej stránke opakujú, a "
+"odstráni nadbytočné kópie. Jeden si ponecháte, ostatné zmiznú."
+
+#: includes/class-wpedpc-help.php:138
+msgid ""
+"You tell it what to look for with a “rule”. A rule is a short list of "
+"instructions, like a note you leave for the plugin: “look at my posts, find "
+"the ones with the same title, keep the oldest one and move the rest to the "
+"Trash”."
+msgstr ""
+"Čo má hľadať, mu poviete „pravidlom“. Pravidlo je krátky zoznam pokynov, ako "
+"odkaz, ktorý pluginu necháte: „pozri sa na moje články, nájdi tie s rovnakým "
+"názvom, ponechaj najstarší a ostatné presuň do koša“."
+
+#: includes/class-wpedpc-help.php:139
+msgid "Your first clean-up in 4 steps"
+msgstr "Vaše prvé čistenie v 4 krokoch"
+
+#: includes/class-wpedpc-help.php:141
+msgid "Click “Add New Rule” at the top of this page."
+msgstr "Kliknite na „Pridať nové pravidlo“ v hornej časti tejto stránky."
+
+#: includes/class-wpedpc-help.php:142
+msgid ""
+"Give it a name you will recognize, for example “Repeated news from feeds”. "
+"Leave the other options as they are: they are the safest ones."
+msgstr ""
+"Dajte mu názov, ktorý spoznáte, napríklad „Opakované správy z feedov“. "
+"Ostatné možnosti nechajte tak, ako sú: sú najbezpečnejšie."
+
+#: includes/class-wpedpc-help.php:143
+msgid ""
+"Click “Scan”. Nothing is removed yet: you only see a list of what the rule "
+"found."
+msgstr ""
+"Kliknite na „Skenovať“. Zatiaľ sa nič neodstráni: vidíte iba zoznam toho, čo "
+"pravidlo našlo."
+
+#: includes/class-wpedpc-help.php:144
+msgid ""
+"Look at the list. If it looks right, go to step 3 and click the clean-up "
+"button. The copies go to the Trash, so you can get them back."
+msgstr ""
+"Pozrite si zoznam. Ak vyzerá dobre, prejdite na krok 3 a kliknite na "
+"tlačidlo čistenia. Kópie idú do koša, takže ich môžete získať späť."
+
+#: includes/class-wpedpc-help.php:146
+msgid ""
+"You import news with a feed and the same story arrives three times. A rule "
+"that compares titles finds those three posts, keeps one and moves the other "
+"two to the Trash."
+msgstr ""
+"Importujete správy z feedu a tá istá správa príde trikrát. Pravidlo, ktoré "
+"porovnáva názvy, nájde tieto tri články, jeden ponechá a zvyšné dva presunie "
+"do koša."
+
+#: includes/class-wpedpc-help.php:151
+msgid "This list"
+msgstr "Tento zoznam"
+
+#: includes/class-wpedpc-help.php:152
+msgid ""
+"Each row is one rule. The columns tell you, at a glance, what each rule does:"
+msgstr ""
+"Každý riadok je jedno pravidlo. Stĺpce na prvý pohľad ukazujú, čo ktoré "
+"pravidlo robí:"
+
+#: includes/class-wpedpc-help.php:154
+msgid "Schedule:"
+msgstr "Plán:"
+
+#: includes/class-wpedpc-help.php:154
+msgid ""
+"the On/Off switch. On means the rule runs by itself at the times you chose. "
+"Off means it only runs when you start it."
+msgstr ""
+"prepínač Zap./Vyp. „Zap.“ znamená, že sa pravidlo spúšťa samo vo zvolených "
+"časoch. „Vyp.“ znamená, že beží iba vtedy, keď ho spustíte vy."
+
+#: includes/class-wpedpc-help.php:155
+msgid "Name:"
+msgstr "Názov:"
+
+#: includes/class-wpedpc-help.php:155
+msgid "click it to open the rule and change it."
+msgstr "kliknutím otvoríte pravidlo a môžete ho zmeniť."
+
+#: includes/class-wpedpc-help.php:156
+msgid "Actions:"
+msgstr "Akcie:"
+
+#: includes/class-wpedpc-help.php:156
+msgid ""
+"“Scan” checks the rule right here, under its row. “History” shows what the "
+"rule removed before."
+msgstr ""
+"„Skenovať“ skontroluje pravidlo priamo tu, pod jeho riadkom. „História“ "
+"ukáže, čo pravidlo doteraz odstránilo."
+
+#: includes/class-wpedpc-help.php:157
+msgid "Compares:"
+msgstr "Porovnáva:"
+
+#: includes/class-wpedpc-help.php:157
+msgid ""
+"what makes two posts “the same” (title, content or both) and which copy is "
+"kept."
+msgstr ""
+"čo robí dva články „rovnakými“ (názov, obsah alebo oboje) a ktorá kópia "
+"zostane."
+
+#: includes/class-wpedpc-help.php:158
+msgid "Looks in:"
+msgstr "Hľadá v:"
+
+#: includes/class-wpedpc-help.php:158
+msgid ""
+"which kind of content the rule checks (posts, pages…) and in which state "
+"(published, draft…)."
+msgstr ""
+"aký druh obsahu pravidlo kontroluje (články, stránky…) a v akom stave "
+"(publikované, koncept…)."
+
+#: includes/class-wpedpc-help.php:159
+msgid "Copies go to:"
+msgstr "Kópie idú:"
+
+#: includes/class-wpedpc-help.php:159
+msgid ""
+"“Trash” (you can undo it) or “Deleted permanently” (red: it cannot be "
+"undone)."
+msgstr ""
+"„Do koša“ (dá sa to vrátiť) alebo „Zmazané navždy“ (červenou: nedá sa to "
+"vrátiť)."
+
+#: includes/class-wpedpc-help.php:160
+msgid "Last run:"
+msgstr "Posledné spustenie:"
+
+#: includes/class-wpedpc-help.php:160
+msgid ""
+"how the last clean-up went. Click the colored label to see what it removed."
+msgstr ""
+"ako dopadlo posledné čistenie. Kliknutím na farebný štítok uvidíte, čo "
+"odstránilo."
+
+#: includes/class-wpedpc-help.php:161
+msgid "Next run:"
+msgstr "Ďalšie spustenie:"
+
+#: includes/class-wpedpc-help.php:161
+msgid "when the rule will run by itself, if its switch is On."
+msgstr "kedy sa pravidlo spustí samo, ak má prepínač na „Zap.“."
+
+#: includes/class-wpedpc-help.php:163
+msgid ""
+"The boxes at the top add up every rule: how many copies were removed in the "
+"last 30 days, runs with errors, the next automatic run and how many rules "
+"are switched On."
+msgstr ""
+"Polia v hornej časti sčítavajú všetky pravidlá: koľko kópií sa odstránilo za "
+"posledných 30 dní, spustenia s chybami, ďalšie automatické spustenie a koľko "
+"pravidiel je zapnutých."
+
+#: includes/class-wpedpc-help.php:164
+msgid ""
+"To check several rules at once, tick their boxes, choose “Scan” in “Bulk "
+"actions” and click “Apply”."
+msgstr ""
+"Ak chcete skontrolovať viac pravidiel naraz, zaškrtnite ich políčka, v "
+"ponuke „Hromadné akcie“ vyberte „Skenovať“ a kliknite na „Použiť“."
+
+#: includes/class-wpedpc-help.php:169
+msgid "Scan from the list"
+msgstr "Skenovanie zo zoznamu"
+
+#: includes/class-wpedpc-help.php:170
+msgid ""
+"The blue “Scan” button opens a small box under the rule. It tells you how "
+"many posts the rule would remove right now, without removing anything."
+msgstr ""
+"Modré tlačidlo „Skenovať“ otvorí pod pravidlom malé pole. Ukáže, koľko "
+"článkov by pravidlo práve teraz odstránilo, bez toho, aby niečo odstránilo."
+
+#: includes/class-wpedpc-help.php:171
+msgid "In that box you can:"
+msgstr "V tomto poli môžete:"
+
+#: includes/class-wpedpc-help.php:173 includes/class-wpedpc-help.php:203
+#: includes/class-wpedpc-help.php:218
+msgid "Clean up:"
+msgstr "Vyčistiť:"
+
+#: includes/class-wpedpc-help.php:173
+msgid ""
+"the first button does what the rule says. If the rule deletes permanently, "
+"the button is red and you must type the number of posts to confirm."
+msgstr ""
+"prvé tlačidlo urobí to, čo hovorí pravidlo. Ak pravidlo maže navždy, "
+"tlačidlo je červené a na potvrdenie musíte napísať počet článkov."
+
+#: includes/class-wpedpc-help.php:174
+msgid "See the list:"
+msgstr "Pozrieť si zoznam:"
+
+#: includes/class-wpedpc-help.php:174
+msgid ""
+"opens a window with every post that would go, so you can read it before "
+"deciding."
+msgstr ""
+"otvorí okno so všetkými článkami, ktoré by zmizli, aby ste si ho mohli "
+"prečítať pred rozhodnutím."
+
+#: includes/class-wpedpc-help.php:175
+msgid "Review and choose in the editor:"
+msgstr "Skontrolovať a vybrať v editore:"
+
+#: includes/class-wpedpc-help.php:175
+msgid ""
+"opens the rule at step 2, where you can untick posts or choose another copy "
+"to keep."
+msgstr ""
+"otvorí pravidlo na kroku 2, kde môžete zrušiť výber článkov alebo zvoliť inú "
+"kópiu, ktorá zostane."
+
+#: includes/class-wpedpc-help.php:177
+msgid ""
+"The box says “3 copies would be removed from 2 groups. The copies go to the "
+"Trash.” You click “See the list”, check the titles, close the window and "
+"click “Move 3 copies to Trash”. A green check tells you it is done."
+msgstr ""
+"V poli je „3 kópie z 2 skupín by sa odstránili. Kópie idú do koša.“ Kliknete "
+"na „Pozrieť zoznam“, skontrolujete názvy, zatvoríte okno a kliknete na "
+"„Presunúť 3 kópie do koša“. Zelená značka vám povie, že je hotovo."
+
+#: includes/class-wpedpc-help.php:178
+msgid ""
+"If you want to keep one of those posts, do not clean up from the list: use "
+"“Review and choose in the editor”. The list always removes everything the "
+"rule found."
+msgstr ""
+"Ak chcete niektorý z týchto článkov ponechať, nečistite zo zoznamu: použite "
+"„Skontrolovať a vybrať v editore“. Zoznam vždy odstráni všetko, čo pravidlo "
+"našlo."
+
+#: includes/class-wpedpc-help.php:183
+msgid "Stay safe"
+msgstr "Pracujte bezpečne"
+
+#: includes/class-wpedpc-help.php:184
+msgid "The plugin is careful, but these habits keep you out of trouble:"
+msgstr "Plugin je opatrný, no tieto návyky vás ochránia pred problémami:"
+
+#: includes/class-wpedpc-help.php:186
+msgid ""
+"Use “Move to Trash”. If something goes wrong, you get the posts back from "
+"the Trash or from History. WordPress empties the Trash after 30 days."
+msgstr ""
+"Používajte „Presunúť do koša“. Ak sa niečo pokazí, články získate späť z "
+"koša alebo z histórie. WordPress vysype kôš po 30 dňoch."
+
+#: includes/class-wpedpc-help.php:187
+msgid ""
+"Always look at the list (Scan) before cleaning up, above all the first time "
+"you use a rule."
+msgstr ""
+"Pred čistením si vždy pozrite zoznam („Skenovať“), najmä keď pravidlo "
+"používate prvýkrát."
+
+#: includes/class-wpedpc-help.php:188
+msgid ""
+"Make a backup of your site before a big clean-up, above all with “Delete "
+"permanently”."
+msgstr ""
+"Pred veľkým čistením si urobte zálohu webovej stránky, najmä pri voľbe "
+"„Zmazať navždy“."
+
+#: includes/class-wpedpc-help.php:189
+msgid ""
+"Protect the posts that must never go: in the rule (“Never touch these "
+"posts”) or for every rule in Settings."
+msgstr ""
+"Chráňte články, ktoré nesmú nikdy zmiznúť: v pravidle („Týchto článkov sa "
+"nikdy nedotýkať“) alebo pre všetky pravidlá v nastaveniach."
+
+#: includes/class-wpedpc-help.php:191
+msgid ""
+"The plugin never touches: your front page, your posts page, your privacy "
+"policy page, the posts you protect, posts already in the Trash, and the copy "
+"that is kept in each group."
+msgstr ""
+"Plugin sa nikdy nedotkne: vašej úvodnej stránky, stránky s článkami, stránky "
+"s ochranou osobných údajov, chránených článkov, článkov, ktoré už sú v koši, "
+"a kópie ponechanej v každej skupine."
+
+#: includes/class-wpedpc-help.php:192
+msgid ""
+"Your “Contact” page has the same title as an old draft. Add “Contact” to the "
+"protected posts in Settings and no rule will ever remove it."
+msgstr ""
+"Vaša stránka „Kontakt“ má rovnaký názov ako starý koncept. Pridajte "
+"„Kontakt“ k chráneným článkom v nastaveniach a žiadne pravidlo ju nikdy "
+"neodstráni."
+
+#: includes/class-wpedpc-help.php:197
+msgid "Words used here"
+msgstr "Použité slová"
+
+#: includes/class-wpedpc-help.php:199
+msgid "Rule:"
+msgstr "Pravidlo:"
+
+#: includes/class-wpedpc-help.php:199
+msgid ""
+"your instructions: what to compare, where to look and what to do with the "
+"copies."
+msgstr "vaše pokyny: čo porovnať, kde hľadať a čo urobiť s kópiami."
+
+#: includes/class-wpedpc-help.php:200
+msgid "Copy (or duplicate):"
+msgstr "Kópia (alebo duplikát):"
+
+#: includes/class-wpedpc-help.php:200
+msgid ""
+"a post that is the same as another one, by title, by content or by both."
+msgstr "článok rovnaký ako iný, podľa názvu, obsahu alebo oboch."
+
+#: includes/class-wpedpc-help.php:201
+msgid "Group:"
+msgstr "Skupina:"
+
+#: includes/class-wpedpc-help.php:201
+msgid ""
+"all the posts that are the same as each other. One stays, the rest are "
+"copies."
+msgstr ""
+"všetky články, ktoré sú navzájom rovnaké. Jeden zostane, ostatné sú kópie."
+
+#: includes/class-wpedpc-help.php:202
+msgid "Scan:"
+msgstr "Skenovanie:"
+
+#: includes/class-wpedpc-help.php:202
+msgid "look for copies and show them. It never removes anything."
+msgstr "hľadanie kópií a ich zobrazenie. Nikdy nič neodstráni."
+
+#: includes/class-wpedpc-help.php:203
+msgid "remove the copies: to the Trash or permanently, as the rule says."
+msgstr "odstránenie kópií: do koša alebo navždy, podľa pravidla."
+
+#: includes/class-wpedpc-help.php:204
+msgid "Run:"
+msgstr "Spustenie:"
+
+#: includes/class-wpedpc-help.php:204
+msgid "one clean-up, started by you (Manual) or by the schedule (Scheduled)."
+msgstr ""
+"jedno čistenie, ktoré ste spustili vy (Ručne) alebo plán (Naplánované)."
+
+#: includes/class-wpedpc-help.php:205
+msgid "Trash:"
+msgstr "Kôš:"
+
+#: includes/class-wpedpc-help.php:205
+msgid "the WordPress recycle bin. Posts there can be restored."
+msgstr "kôš WordPressu. Články v ňom sa dajú obnoviť."
+
+#: includes/class-wpedpc-help.php:213
+msgid "The 3 steps"
+msgstr "3 kroky"
+
+#: includes/class-wpedpc-help.php:214
+msgid ""
+"A rule is made in three steps. You can go back to any step at any time with "
+"the numbers at the top."
+msgstr ""
+"Pravidlo sa vytvára v troch krokoch. Ku ktorémukoľvek kroku sa môžete "
+"kedykoľvek vrátiť pomocou čísel hore."
+
+#: includes/class-wpedpc-help.php:216
+msgid "What to compare:"
+msgstr "Čo porovnať:"
+
+#: includes/class-wpedpc-help.php:216
+msgid ""
+"you choose what makes two posts “the same”, where to look, which copy stays "
+"and what happens to the others. Click “Save” to keep the rule, or “Scan” to "
+"save it and see the results."
+msgstr ""
+"vyberiete, čo robí dva články „rovnakými“, kde hľadať, ktorá kópia zostane a "
+"čo sa stane s ostatnými. Kliknite na „Uložiť“, ak chcete pravidlo uložiť, "
+"alebo na „Skenovať“, ak ho chcete uložiť a vidieť výsledky."
+
+#: includes/class-wpedpc-help.php:217
+msgid "Review:"
+msgstr "Skontrolovať:"
+
+#: includes/class-wpedpc-help.php:217
+msgid ""
+"the list of what was found. Nothing has been removed yet. Here you can "
+"untick posts, keep a different copy or skip one."
+msgstr ""
+"zoznam toho, čo sa našlo. Zatiaľ sa nič neodstránilo. Tu môžete zrušiť výber "
+"článkov, ponechať inú kópiu alebo niektorú preskočiť."
+
+#: includes/class-wpedpc-help.php:218
+msgid "a summary and the button that removes the selected posts right away."
+msgstr "zhrnutie a tlačidlo, ktoré okamžite odstráni vybrané články."
+
+#: includes/class-wpedpc-help.php:220
+msgid ""
+"If the rule has a schedule, you do not have to clean up now: “Save and "
+"close” saves the rule and goes back to the list, and the next automatic run "
+"does the work."
+msgstr ""
+"Ak má pravidlo plán, nemusíte čistiť teraz: „Uložiť a zatvoriť“ uloží "
+"pravidlo a vráti sa na zoznam a prácu urobí ďalšie automatické spustenie."
+
+#: includes/class-wpedpc-help.php:221
+msgid ""
+"You create “Repeated news”, compare by title, click “Scan”, see 12 copies in "
+"5 groups, untick one you want to keep, go to step 3 and click “Move 11 "
+"copies to Trash”."
+msgstr ""
+"Vytvoríte „Opakované správy“, porovnáte podľa názvu, kliknete na „Skenovať“, "
+"vidíte 12 kópií v 5 skupinách, zrušíte výber jednej, ktorú chcete ponechať, "
+"prejdete na krok 3 a kliknete na „Presunúť 11 kópií do koša“."
+
+#: includes/class-wpedpc-help.php:226
+msgid ""
+"First choose what the rule removes. Without add-ons, it removes duplicate "
+"posts. With WP Delete Post Copies PRO you can also choose “Old posts”, which "
+"removes posts older than a date."
+msgstr ""
+"Najprv vyberte, čo pravidlo odstraňuje. Bez doplnkov odstraňuje duplicitné "
+"články. S WP Delete Post Copies PRO môžete vybrať aj „Staré články“, čo "
+"odstráni články staršie ako určitý dátum."
+
+#: includes/class-wpedpc-help.php:227 includes/meta-boxes-campaign.php:804
+msgid "What counts as a duplicate"
+msgstr "Čo sa považuje za duplikát"
+
+#: includes/class-wpedpc-help.php:229
+msgid "Same title:"
+msgstr "Rovnaký názov:"
+
+#: includes/class-wpedpc-help.php:229
+msgid ""
+"posts with exactly the same title, even if the text is different. The most "
+"common choice for feeds."
+msgstr ""
+"články s presne rovnakým názvom, aj keď je text iný. Najčastejšia voľba pre "
+"feedy."
+
+#: includes/class-wpedpc-help.php:230
+msgid "Same content:"
+msgstr "Rovnaký obsah:"
+
+#: includes/class-wpedpc-help.php:230
+msgid "posts with exactly the same text, even if the titles are different."
+msgstr "články s presne rovnakým textom, aj keď sú názvy iné."
+
+#: includes/class-wpedpc-help.php:231
+msgid "Same title and content:"
+msgstr "Rovnaký názov a obsah:"
+
+#: includes/class-wpedpc-help.php:231
+msgid ""
+"only exact copies. The safest choice: it finds fewer posts, but never two "
+"different posts."
+msgstr ""
+"iba presné kópie. Najbezpečnejšia voľba: nájde menej článkov, ale nikdy nie "
+"dva rôzne."
+
+#: includes/class-wpedpc-help.php:233
+msgid ""
+"“Ignore capitalization and extra spaces” treats “Big News” and “big  news ” "
+"as the same title."
+msgstr ""
+"„Ignorovať veľkosť písmen a nadbytočné medzery“ považuje „Veľká Správa“ a "
+"„veľká  správa “ za rovnaký názov."
+
+#: includes/class-wpedpc-help.php:234
+msgid ""
+"“Rain in Madrid” (Monday) and “Rain in Madrid” (Tuesday) with different "
+"text: “Same title” finds them, “Same title and content” does not."
+msgstr ""
+"„Dážď v Madride“ (pondelok) a „Dážď v Madride“ (utorok) s iným textom: "
+"„Rovnaký názov“ ich nájde, „Rovnaký názov a obsah“ nie."
+
+#: includes/class-wpedpc-help.php:235 includes/meta-boxes-campaign.php:748
+msgid "What to compare"
+msgstr "Čo porovnať"
+
+#: includes/class-wpedpc-help.php:239 includes/meta-boxes-campaign.php:826
+msgid "Which copy stays"
+msgstr "Ktorá kópia zostane"
+
+#: includes/class-wpedpc-help.php:240
+msgid ""
+"In each group, one post stays and the others are removed. You choose which "
+"one stays:"
+msgstr ""
+"V každej skupine jeden článok zostane a ostatné sa odstránia. Vy vyberáte, "
+"ktorý zostane:"
+
+#: includes/class-wpedpc-help.php:242
+msgid "The oldest post:"
+msgstr "Najstarší článok:"
+
+#: includes/class-wpedpc-help.php:242
+msgid ""
+"the first one published. Good to keep the original link that Google already "
+"knows."
+msgstr ""
+"prvý publikovaný. Vhodné na zachovanie pôvodného odkazu, ktorý už Google "
+"pozná."
+
+#: includes/class-wpedpc-help.php:243
+msgid "The newest post:"
+msgstr "Najnovší článok:"
+
+#: includes/class-wpedpc-help.php:243
+msgid "the last one published."
+msgstr "posledný publikovaný."
+
+#: includes/class-wpedpc-help.php:244
+msgid "The most recently edited post:"
+msgstr "Naposledy upravený článok:"
+
+#: includes/class-wpedpc-help.php:244
+msgid "the one someone changed last, probably the most up to date."
+msgstr "ten, ktorý niekto zmenil ako posledný, pravdepodobne najaktuálnejší."
+
+#: includes/class-wpedpc-help.php:245
+msgid "The post with most comments:"
+msgstr "Článok s najväčším počtom komentárov:"
+
+#: includes/class-wpedpc-help.php:245
+msgid "so you do not lose the conversation."
+msgstr "aby ste neprišli o diskusiu."
+
+#: includes/class-wpedpc-help.php:246
+msgid "The post with a featured image:"
+msgstr "Článok s ilustračným obrázkom:"
+
+#: includes/class-wpedpc-help.php:246
+msgid "keeps the copy that has a picture."
+msgstr "ponechá kópiu, ktorá má obrázok."
+
+#: includes/class-wpedpc-help.php:248
+msgid ""
+"Three copies of “Summer sale”: one from May with 8 comments, two from June "
+"without comments. With “The post with most comments”, the May post stays and "
+"the two June posts go."
+msgstr ""
+"Tri kópie článku „Letný výpredaj“: jedna z mája s 8 komentármi, dve z júna "
+"bez komentárov. Pri voľbe „Článok s najväčším počtom komentárov“ zostane "
+"májový a dva júnové zmiznú."
+
+#: includes/class-wpedpc-help.php:249
+msgid ""
+"In step 2 you can still choose another copy in any group with “Keep this "
+"one”."
+msgstr ""
+"V kroku 2 môžete v ktorejkoľvek skupine stále vybrať inú kópiu cez „Ponechať "
+"tento“."
+
+#: includes/class-wpedpc-help.php:254 includes/meta-boxes-campaign.php:796
+msgid "Where to look"
+msgstr "Kde hľadať"
+
+#: includes/class-wpedpc-help.php:256
+msgid "Post types:"
+msgstr "Typy obsahu:"
+
+#: includes/class-wpedpc-help.php:256
+msgid ""
+"posts, pages, products… The number next to each one is how many are "
+"published. Internal types are hidden behind “Show internal types” because "
+"you rarely need them."
+msgstr ""
+"články, stránky, produkty… Číslo pri každom type ukazuje, koľko je "
+"publikovaných. Interné typy sú skryté pod „Zobraziť interné typy“, lebo ich "
+"potrebujete len zriedka."
+
+#: includes/class-wpedpc-help.php:257
+msgid "Statuses:"
+msgstr "Stavy:"
+
+#: includes/class-wpedpc-help.php:257
+msgid ""
+"published, drafts, scheduled, pending or private. Only posts in the ticked "
+"statuses are checked."
+msgstr ""
+"publikované, koncepty, naplánované, čakajúce alebo súkromné. Kontrolujú sa "
+"iba články v zaškrtnutých stavoch."
+
+#: includes/class-wpedpc-help.php:258
+msgid "Categories:"
+msgstr "Kategórie:"
+
+#: includes/class-wpedpc-help.php:258
+msgid ""
+"“All categories” or only some. With “only some”, a post must be in one of "
+"them to be checked."
+msgstr ""
+"„Všetky kategórie“ alebo iba niektoré. Pri niektorých musí byť článok v "
+"jednej z nich, aby sa skontroloval."
+
+#: includes/class-wpedpc-help.php:259
+msgid "Never touch these posts:"
+msgstr "Týchto článkov sa nikdy nedotýkať:"
+
+#: includes/class-wpedpc-help.php:259
+msgid "type a title and pick the post. This rule will never remove it."
+msgstr "napíšte názov a vyberte článok. Toto pravidlo ho nikdy neodstráni."
+
+#: includes/class-wpedpc-help.php:261
+msgid ""
+"Your feeds only write in the “News” category. Choose “only some categories” "
+"and tick “News”: the rule will not look at the rest of your blog."
+msgstr ""
+"Vaše feedy píšu iba do kategórie „Správy“. Vyberte „Iba články v týchto "
+"kategóriách“ a zaškrtnite „Správy“: pravidlo sa na zvyšok blogu nepozrie."
+
+#: includes/class-wpedpc-help.php:266
+msgid "Trash or delete"
+msgstr "Kôš alebo zmazanie"
+
+#: includes/class-wpedpc-help.php:268
+msgid "Move to Trash (recommended):"
+msgstr "Presunúť do koša (odporúčané):"
+
+#: includes/class-wpedpc-help.php:268
+msgid ""
+"the copies go to the WordPress Trash. You can restore them from there or "
+"from History for 30 days."
+msgstr ""
+"kópie idú do koša WordPressu. Odtiaľ alebo z histórie ich môžete obnoviť "
+"počas 30 dní."
+
+#: includes/class-wpedpc-help.php:269
+msgid "Delete permanently:"
+msgstr "Zmazať navždy:"
+
+#: includes/class-wpedpc-help.php:269
+msgid ""
+"the copies, their comments and their custom fields are erased at once. There "
+"is no way back."
+msgstr ""
+"kópie, ich komentáre a vlastné polia sa okamžite vymažú. Cesta späť "
+"neexistuje."
+
+#: includes/class-wpedpc-help.php:271 includes/meta-boxes-campaign.php:858
+msgid "Attached files"
+msgstr "Priložené súbory"
+
+#: includes/class-wpedpc-help.php:272
+msgid ""
+"Only with “Delete permanently” you can also delete the files (images, PDFs…) "
+"attached to the removed copies. A file that another post still uses is never "
+"deleted, and History tells you which files went and which stayed."
+msgstr ""
+"Iba s voľbou „Zmazať navždy“ môžete zmazať aj súbory (obrázky, PDF…) "
+"priložené k odstráneným kópiám. Súbor, ktorý ešte používa iný článok, sa "
+"nikdy nezmaže a história vám povie, ktoré súbory zmizli a ktoré zostali."
+
+#: includes/class-wpedpc-help.php:273
+msgid ""
+"“Advanced” can also delete images found inside the text of the removed "
+"copies, only if they are in your uploads folder and nobody else uses them."
+msgstr ""
+"„Pokročilé“ môže zmazať aj obrázky v texte odstránených kópií, iba ak sú vo "
+"vašom priečinku nahraných súborov a nikto iný ich nepoužíva."
+
+#: includes/class-wpedpc-help.php:274
+msgid ""
+"A copy has photo.jpg attached and the kept post uses logo.png, which the "
+"copy also shows. With “Delete files attached only to the removed posts”, "
+"photo.jpg is deleted and logo.png stays."
+msgstr ""
+"Kópia má priložený súbor foto.jpg a ponechaný článok používa logo.png, ktoré "
+"zobrazuje aj kópia. S voľbou „Zmazať súbory priložené iba k odstráneným "
+"článkom“ sa foto.jpg zmaže a logo.png zostane."
+
+#: includes/class-wpedpc-help.php:279 includes/meta-boxes-campaign.php:1102
+msgid "Run automatically"
+msgstr "Spúšťať automaticky"
+
+#: includes/class-wpedpc-help.php:280
+msgid ""
+"Switch on “Run automatically” and choose when. The preview under the options "
+"shows, in words, when the next runs will be."
+msgstr ""
+"Zapnite „Spúšťať automaticky“ a vyberte kedy. Náhľad pod možnosťami slovami "
+"ukazuje, kedy budú ďalšie spustenia."
+
+#: includes/class-wpedpc-help.php:282
+msgid "At regular intervals:"
+msgstr "V pravidelných intervaloch:"
+
+#: includes/class-wpedpc-help.php:282
+msgid "for example every 30 minutes or every 6 hours."
+msgstr "napríklad každých 30 minút alebo každých 6 hodín."
+
+#: includes/class-wpedpc-help.php:283
+msgid "On certain days of the week:"
+msgstr "V určité dni v týždni:"
+
+#: includes/class-wpedpc-help.php:283
+msgid ""
+"tick the days and add up to 4 times. Example: Monday to Friday at 03:00."
+msgstr ""
+"zaškrtnite dni a pridajte až 4 časy. Príklad: od pondelka do piatka o 03:00."
+
+#: includes/class-wpedpc-help.php:284
+msgid "Once a month:"
+msgstr "Raz za mesiac:"
+
+#: includes/class-wpedpc-help.php:284
+msgid "a day of the month and a time. Example: day 1 at 02:30."
+msgstr "deň v mesiaci a čas. Príklad: 1. deň o 02:30."
+
+#: includes/class-wpedpc-help.php:285
+msgid "Advanced:"
+msgstr "Pokročilé:"
+
+#: includes/class-wpedpc-help.php:285
+msgid ""
+"a cron expression, for people who know them. Example: “0 3 * * 1-5” means "
+"03:00 from Monday to Friday."
+msgstr ""
+"výraz cron, pre tých, ktorí ho poznajú. Príklad: „0 3 * * 1-5“ znamená 03:00 "
+"od pondelka do piatka."
+
+#: includes/class-wpedpc-help.php:287
+msgid ""
+"Automatic runs follow the saved rule: what to compare, which copy stays and "
+"Trash or delete. They do not use the posts you untick in step 2. To keep a "
+"post forever, add it to “Never touch these posts”."
+msgstr ""
+"Automatické spustenia sa riadia uloženým pravidlom: čo porovnať, ktorá kópia "
+"zostane a kôš alebo zmazanie. Neberú do úvahy články, ktorým zrušíte výber v "
+"kroku 2. Ak chcete článok ponechať natrvalo, pridajte ho do „Týchto článkov "
+"sa nikdy nedotýkať“."
+
+#: includes/class-wpedpc-help.php:288
+msgid ""
+"WordPress runs scheduled tasks when someone visits the site. On a site with "
+"very few visits, a run may start a little late."
+msgstr ""
+"WordPress spúšťa naplánované úlohy, keď niekto navštívi webovú stránku. Pri "
+"veľmi malej návštevnosti sa spustenie môže trochu oneskoriť."
+
+#: includes/class-wpedpc-help.php:293 includes/meta-boxes-campaign.php:897
+msgid "Step 2: Review"
+msgstr "Krok 2: Skontrolovať"
+
+#: includes/class-wpedpc-help.php:294
+msgid "Here you see every group of copies. Nothing is removed until step 3."
+msgstr "Tu vidíte všetky skupiny kópií. Až do kroku 3 sa nič neodstráni."
+
+#: includes/class-wpedpc-help.php:296
+msgid "Checkbox of a group:"
+msgstr "Zaškrtávacie políčko skupiny:"
+
+#: includes/class-wpedpc-help.php:296
+msgid "untick it to leave that whole group as it is."
+msgstr "zrušte jeho zaškrtnutie a celá skupina zostane tak, ako je."
+
+#: includes/class-wpedpc-help.php:297
+msgid "Keep this one:"
+msgstr "Ponechať tento:"
+
+#: includes/class-wpedpc-help.php:297
+msgid "makes that post the one that stays in its group."
+msgstr "v danej skupine zostane tento článok."
+
+#: includes/class-wpedpc-help.php:298
+msgid "Skip:"
+msgstr "Preskočiť:"
+
+#: includes/class-wpedpc-help.php:298
+msgid "leaves one copy alone this time."
+msgstr "tentoraz nechá jednu kópiu na pokoji."
+
+#: includes/class-wpedpc-help.php:299
+msgid "View:"
+msgstr "Zobraziť:"
+
+#: includes/class-wpedpc-help.php:299
+msgid "opens the post in a new tab, to compare."
+msgstr "otvorí článok na novej karte, aby ste ho mohli porovnať."
+
+#: includes/class-wpedpc-help.php:300
+msgid "Filter by title:"
+msgstr "Filtrovať podľa názvu:"
+
+#: includes/class-wpedpc-help.php:300
+msgid "type a few words or a post ID to find a group quickly."
+msgstr "napíšte pár slov alebo ID článku a rýchlo nájdete skupinu."
+
+#: includes/class-wpedpc-help.php:301
+msgid "Save and close:"
+msgstr "Uložiť a zatvoriť:"
+
+#: includes/class-wpedpc-help.php:301
+msgid ""
+"saves the rule and goes back to the list without cleaning up. If the rule "
+"runs on a schedule and you unticked posts, it offers to protect them so the "
+"automatic run keeps them."
+msgstr ""
+"uloží pravidlo a vráti sa na zoznam bez čistenia. Ak má pravidlo plán a "
+"zrušili ste výber článkov, ponúkne ich ochranu, aby ich automatické "
+"spustenie ponechalo."
+
+#: includes/class-wpedpc-help.php:303
+msgid ""
+"In the group “Weekly menu” the rule keeps the oldest post, but you prefer "
+"the newest one because it has the new prices. Click “Keep this one” on the "
+"newest post."
+msgstr ""
+"V skupine „Týždenné menu“ pravidlo ponecháva najstarší článok, ale vy chcete "
+"radšej najnovší, lebo má nové ceny. Pri najnovšom článku kliknite na "
+"„Ponechať tento“."
+
+#: includes/class-wpedpc-help.php:310
+msgid "Reading History"
+msgstr "Ako čítať históriu"
+
+#: includes/class-wpedpc-help.php:311
+msgid ""
+"Every clean-up of every rule is listed here, the newest first. Each line is "
+"one run."
+msgstr ""
+"Je tu každé čistenie každého pravidla, najnovšie ako prvé. Každý riadok je "
+"jedno spustenie."
+
+#: includes/class-wpedpc-help.php:313
+msgid "When:"
+msgstr "Kedy:"
+
+#: includes/class-wpedpc-help.php:313
+msgid "click the date to open the list of posts of that run."
+msgstr "kliknutím na dátum otvoríte zoznam článkov daného spustenia."
+
+#: includes/class-wpedpc-help.php:314
+msgid "Started by:"
+msgstr "Spustil:"
+
+#: includes/class-wpedpc-help.php:314
+msgid ""
+"“Manual” if a person clicked the button, “Scheduled” if the rule ran by "
+"itself."
+msgstr ""
+"„Ručne“, ak niekto klikol na tlačidlo, „Naplánované“, ak sa pravidlo "
+"spustilo samo."
+
+#: includes/class-wpedpc-help.php:315
+msgid "Result:"
+msgstr "Výsledok:"
+
+#: includes/class-wpedpc-help.php:315
+msgid ""
+"green “Completed”, gray “Nothing to clean up”, yellow “Stopped” or red with "
+"the number of errors."
+msgstr ""
+"zelené „Dokončené“, sivé „Nie je čo čistiť“, žlté „Zastavené“ alebo červené "
+"s počtom chýb."
+
+#: includes/class-wpedpc-help.php:316
+msgid "Removed:"
+msgstr "Odstránené:"
+
+#: includes/class-wpedpc-help.php:316
+msgid ""
+"how many posts went to the Trash or were deleted, and how many attached "
+"files were deleted."
+msgstr ""
+"koľko článkov išlo do koša alebo sa zmazalo a koľko priložených súborov sa "
+"zmazalo."
+
+#: includes/class-wpedpc-help.php:317
+msgid "Took:"
+msgstr "Trvanie:"
+
+#: includes/class-wpedpc-help.php:317
+msgid "how long the run lasted."
+msgstr "ako dlho spustenie trvalo."
+
+#: includes/class-wpedpc-help.php:319
+msgid ""
+"Inside a run, each post shows its title, the post it was a copy of, the "
+"files deleted or kept with it, and its state today (In Trash, Restored, "
+"Deleted…)."
+msgstr ""
+"V spustení každý článok ukazuje svoj názov, článok, ktorého bol kópiou, "
+"súbory zmazané alebo ponechané spolu s ním a svoj súčasný stav (V koši, "
+"Obnovený, Zmazaný…)."
+
+#: includes/class-wpedpc-help.php:320
+msgid ""
+"Use the filters at the top to see only one rule or only the runs with errors."
+msgstr ""
+"Pomocou filtrov hore zobrazíte iba jedno pravidlo alebo iba spustenia s "
+"chybami."
+
+#: includes/class-wpedpc-help.php:325
+msgid "Undo a clean-up"
+msgstr "Vrátenie čistenia späť"
+
+#: includes/class-wpedpc-help.php:326
+msgid ""
+"Posts that went to the Trash can come back. Open the run, find the post and "
+"click “Restore”. It goes back to the state it had before (published, draft…)."
+msgstr ""
+"Články, ktoré išli do koša, sa môžu vrátiť. Otvorte spustenie, nájdite "
+"článok a kliknite na „Obnoviť“. Vráti sa do stavu, v akom bol predtým "
+"(publikovaný, koncept…)."
+
+#: includes/class-wpedpc-help.php:328
+msgid "“In Trash”: it can be restored."
+msgstr "„V koši“: dá sa obnoviť."
+
+#: includes/class-wpedpc-help.php:329
+msgid "“Restored”: it is back on your site."
+msgstr "„Obnovený“: je späť na vašej webovej stránke."
+
+#: includes/class-wpedpc-help.php:330
+msgid ""
+"“Deleted” or “Trash emptied”: it is gone for good. Only a backup of your "
+"site can bring it back."
+msgstr ""
+"„Zmazaný“ alebo „Kôš vysypaný“: je preč natrvalo. Vrátiť ho môže iba záloha "
+"vašej webovej stránky."
+
+#: includes/class-wpedpc-help.php:332
+msgid ""
+"Yesterday a rule moved 40 copies to the Trash and today you notice one of "
+"them was a different event with the same name. Open yesterday’s run, find it "
+"and click “Restore”. Then add it to “Never touch these posts” in that rule."
+msgstr ""
+"Včera pravidlo presunulo do koša 40 kópií a dnes si všimnete, že jedna z "
+"nich bola iné podujatie s rovnakým názvom. Otvorte včerajšie spustenie, "
+"nájdite ju a kliknite na „Obnoviť“. Potom ju v tomto pravidle pridajte do "
+"„Týchto článkov sa nikdy nedotýkať“."
+
+#: includes/class-wpedpc-help.php:337
+msgid "CSV report"
+msgstr "Prehľad CSV"
+
+#: includes/class-wpedpc-help.php:338
+msgid ""
+"“Download CSV” saves the history as a spreadsheet file that opens in Excel, "
+"Google Sheets or LibreOffice. There is one for all the history (top of this "
+"page) and one per run (inside each run)."
+msgstr ""
+"„Stiahnuť CSV“ uloží históriu ako tabuľkový súbor, ktorý sa otvorí v Exceli, "
+"Tabuľkách Google alebo LibreOffice. Jeden je pre celú históriu (v hornej "
+"časti tejto stránky) a jeden pre každé spustenie (vnútri daného spustenia)."
+
+#: includes/class-wpedpc-help.php:339
+msgid ""
+"Each line is one removed post: date, rule, who started it, post ID and "
+"title, the post that was kept, the result, its state today, and the files "
+"deleted or kept with it."
+msgstr ""
+"Každý riadok je jeden odstránený článok: dátum, pravidlo, kto ho spustil, ID "
+"a názov článku, ponechaný článok, výsledok, súčasný stav a súbory zmazané "
+"alebo ponechané spolu s ním."
+
+#: includes/class-wpedpc-help.php:340
+msgid ""
+"Your client asks what was removed last month. Download the CSV, filter by "
+"date in your spreadsheet and send it."
+msgstr ""
+"Váš klient sa pýta, čo sa minulý mesiac odstránilo. Stiahnite si CSV, v "
+"tabuľke filtrujte podľa dátumu a pošlite ho."
+
+#: includes/class-wpedpc-help.php:347
+msgid "Protected posts"
+msgstr "Chránené články"
+
+#: includes/class-wpedpc-help.php:348
+msgid ""
+"“Posts no rule may touch” is a list of posts that no rule will ever remove, "
+"not even a scheduled one."
+msgstr ""
+"„Články, ktorých sa nesmie dotknúť žiadne pravidlo“ je zoznam článkov, ktoré "
+"žiadne pravidlo nikdy neodstráni, ani naplánované."
+
+#: includes/class-wpedpc-help.php:350
+msgid "Click the box and type part of a title."
+msgstr "Kliknite do poľa a napíšte časť názvu."
+
+#: includes/class-wpedpc-help.php:351
+msgid "Pick the post from the list. You can add as many as you want."
+msgstr "Vyberte článok zo zoznamu. Môžete ich pridať, koľko chcete."
+
+#: includes/class-wpedpc-help.php:352
+msgid "Click “Save Changes”."
+msgstr "Kliknite na „Uložiť zmeny“."
+
+#: includes/class-wpedpc-help.php:354
+msgid ""
+"To take a post off the list, click the small × next to its name and save."
+msgstr ""
+"Ak chcete článok zo zoznamu odobrať, kliknite na malý znak × pri jeho názve "
+"a uložte."
+
+#: includes/class-wpedpc-help.php:355
+msgid ""
+"Your front page, your posts page and your privacy policy page are always "
+"protected, so you do not need to add them."
+msgstr ""
+"Vaša úvodná stránka, stránka s článkami a stránka s ochranou osobných údajov "
+"sú chránené vždy, takže ich nemusíte pridávať."
+
+#: includes/class-wpedpc-help.php:356
+msgid ""
+"You have “Terms of service” and an old draft with the same title. Add “Terms "
+"of service” here and every rule will skip it."
+msgstr ""
+"Máte stránku „Podmienky používania“ a starý koncept s rovnakým názvom. "
+"Pridajte sem „Podmienky používania“ a každé pravidlo ju preskočí."
+
+#: includes/class-wpedpc-help.php:357
+msgid ""
+"To protect a post from only one rule, use “Never touch these posts” inside "
+"that rule instead."
+msgstr ""
+"Ak chcete článok chrániť iba pred jedným pravidlom, použite v tomto pravidle "
+"„Týchto článkov sa nikdy nedotýkať“."
+
+#: includes/class-wpedpc-help.php:362
+msgid "Removing the plugin"
+msgstr "Odstránenie pluginu"
+
+#: includes/class-wpedpc-help.php:363
+msgid ""
+"Deactivating the plugin never deletes anything: your rules and their history "
+"wait for you."
+msgstr ""
+"Deaktivácia pluginu nikdy nič nezmaže: vaše pravidlá a ich história na vás "
+"počkajú."
+
+#: includes/class-wpedpc-help.php:364
+msgid ""
+"“Delete all rules, history and settings” only matters when you delete the "
+"plugin from the Plugins screen:"
+msgstr ""
+"„Zmazať všetky pravidlá, históriu a nastavenia“ má význam iba vtedy, keď "
+"plugin zmažete na obrazovke Pluginy:"
+
+#: includes/class-wpedpc-help.php:366
+msgid ""
+"Unticked (default): the plugin files are deleted, your rules and history "
+"stay in the database, ready if you install it again."
+msgstr ""
+"Nezaškrtnuté (predvolené): súbory pluginu sa zmažú, vaše pravidlá a história "
+"zostanú v databáze, pripravené, ak ho nainštalujete znova."
+
+#: includes/class-wpedpc-help.php:367
+msgid ""
+"Ticked: the rules, the history and the settings of this plugin are deleted "
+"too. Your posts are not touched."
+msgstr ""
+"Zaškrtnuté: zmažú sa aj pravidlá, história a nastavenia tohto pluginu. "
+"Vašich článkov sa to nedotkne."
+
+#: includes/class-wpedpc-help.php:369
+msgid ""
+"Saving this page with the box ticked does not delete anything by itself."
+msgstr "Uloženie tejto stránky so zaškrtnutým políčkom samo osebe nič nezmaže."
+
+#: includes/class-wpedpc-help.php:374 includes/settings/display-settings.php:23
+msgid "License"
+msgstr "Licencia"
+
+#: includes/class-wpedpc-help.php:375
+msgid ""
+"This tab is for add-ons you bought, like WP Delete Post Copies PRO. The free "
+"plugin does not need a license."
+msgstr ""
+"Táto karta je pre doplnky, ktoré ste si kúpili, napríklad WP Delete Post "
+"Copies PRO. Bezplatný plugin licenciu nepotrebuje."
+
+#: includes/class-wpedpc-help.php:377
+msgid ""
+"Copy the license key from your purchase email or from your account on "
+"etruel.com."
+msgstr ""
+"Skopírujte licenčný kľúč z e-mailu o nákupe alebo zo svojho účtu na "
+"etruel.com."
+
+#: includes/class-wpedpc-help.php:378
+msgid "Paste it in the field of the add-on and click to activate it."
+msgstr "Vložte ho do poľa doplnku a kliknutím ho aktivujte."
+
+#: includes/class-wpedpc-help.php:379
+msgid ""
+"With an active license you get updates of the add-on in the Plugins screen, "
+"like any other plugin."
+msgstr ""
+"S aktívnou licenciou dostávate aktualizácie doplnku na obrazovke Pluginy ako "
+"pri každom inom plugine."
+
+#: includes/class-wpedpc-help.php:381
+msgid ""
+"Moving to a new site? Deactivate the license here first, then activate it on "
+"the new site."
+msgstr ""
+"Sťahujete sa na novú webovú stránku? Najprv tu licenciu deaktivujte a potom "
+"ju aktivujte na novej."
+
+#: includes/class-wpedpc-help.php:391
+msgid "More help"
+msgstr "Ďalšia pomoc"
+
+#: includes/class-wpedpc-help.php:392
+msgid "Plugin page"
+msgstr "Stránka pluginu"
+
+#: includes/class-wpedpc-help.php:393
+msgid "Support forum"
+msgstr "Fórum podpory"
+
+#: includes/class-wpedpc-help.php:394
+msgid "History of all rules"
+msgstr "História všetkých pravidiel"
+
+#: includes/class-wpedpc-schedule.php:122
+msgid ""
+"A cron expression has 5 parts separated by spaces: minute, hour, day of the "
+"month, month and day of the week."
+msgstr ""
+"Výraz cron má 5 častí oddelených medzerami: minúta, hodina, deň v mesiaci, "
+"mesiac a deň v týždni."
+
+#: includes/class-wpedpc-schedule.php:137
+msgid "The %1$s part (“%2$s”) is not valid."
+msgstr "Časť „%1$s“ („%2$s“) nie je platná."
+
+#: includes/class-wpedpc-schedule.php:159
+msgid "The %1$s must be between %2$d and %3$d."
+msgstr "Hodnota pre „%1$s“ musí byť medzi %2$d a %3$d."
+
+#: includes/class-wpedpc-schedule.php:209
+msgid "This schedule never runs (for example, 31 February)."
+msgstr "Tento plán sa nikdy nespustí (napríklad 31. februára)."
+
+#: includes/class-wpedpc-schedule.php:317
+msgid "%1$s, at minute %2$d"
+msgstr "%1$s, v minúte %2$d"
+
+#: includes/class-wpedpc-schedule.php:331
+msgid "%s time a day"
+msgid_plural "%s times a day"
+msgstr[0] "%s-krát denne"
+msgstr[1] "%s-krát denne"
+msgstr[2] "%s-krát denne"
+
+#: includes/class-wpedpc-schedule.php:338
+msgid "on weekdays"
+msgstr "od pondelka do piatka"
+
+#: includes/class-wpedpc-schedule.php:340
+msgid "on weekends"
+msgstr "cez víkendy"
+
+#: includes/class-wpedpc-schedule.php:347
+msgid "on %l"
+msgstr "dni v týždni: %l"
+
+#: includes/class-wpedpc-schedule.php:353
+msgid "on day %l of the month"
+msgid_plural "on days %l of the month"
+msgstr[0] "deň v mesiaci: %l"
+msgstr[1] "dni v mesiaci: %l"
+msgstr[2] "dni v mesiaci: %l"
+
+#: includes/class-wpedpc-schedule.php:357
+msgid "%1$s or %2$s"
+msgstr "%1$s alebo %2$s"
+
+#: includes/class-wpedpc-schedule.php:368
+msgid "in %l"
+msgstr "mesiace: %l"
+
+#: includes/class-wpedpc-schedule.php:374
+msgid "%1$s at %2$s"
+msgstr "%1$s o %2$s"
+
+#: includes/class-wpedpc-schedule.php:377
+msgid "every day at %s"
+msgstr "každý deň o %s"
+
+#: includes/class-wpedpc-schedule.php:381
+#: includes/class-wpedpc-schedule.php:385
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"
+
+#: includes/class-wpedpc-schedule.php:515
+msgid "Choose how often the rule runs."
+msgstr "Vyberte, ako často sa má pravidlo spúšťať."
+
+#: includes/class-wpedpc-schedule.php:533
+msgid "Choose a day of the month between 1 and 28."
+msgstr "Vyberte deň v mesiaci od 1 do 28."
+
+#: includes/class-wpedpc-schedule.php:546
+msgid "Choose at least one day."
+msgstr "Vyberte aspoň jeden deň."
+
+#: includes/class-wpedpc-schedule.php:572
+msgid "Enter the times as hours and minutes, for example 03:00."
+msgstr "Zadajte časy v tvare hodiny a minúty, napríklad 03:00."
+
+#: includes/class-wpedpc-schedule.php:575
+msgid "All the times must use the same minutes, for example 09:30 and 18:30."
+msgstr "Všetky časy musia mať rovnaké minúty, napríklad 09:30 a 18:30."
+
+#: includes/class-wpedpc-schedule.php:582
+msgid "Enter at least one time."
+msgstr "Zadajte aspoň jeden čas."
+
+#: includes/class-wpedpc-schedule.php:586
+msgid "Use at most %d times a day."
+msgstr "Použite najviac %d časov denne."
+
+#: includes/class-wpedpc-schedule.php:609
+msgid ""
+"Rules are checked every 5 minutes, so the shortest interval is 5 minutes."
+msgstr ""
+"Pravidlá sa kontrolujú každých 5 minút, takže najkratší interval je 5 minút."
+
+#: includes/class-wpedpc-schedule.php:68 includes/class-wpedpc-schedule.php:306
+msgid "Every %s minute"
+msgid_plural "Every %s minutes"
+msgstr[0] "Každú %s minútu"
+msgstr[1] "Každé %s minúty"
+msgstr[2] "Každých %s minút"
+
+#: includes/class-wpedpc-schedule.php:71 includes/class-wpedpc-schedule.php:310
+msgid "Every hour"
+msgstr "Každú hodinu"
+
+#: includes/class-wpedpc-schedule.php:74 includes/class-wpedpc-schedule.php:313
+msgid "Every %s hour"
+msgid_plural "Every %s hours"
+msgstr[0] "Každú %s hodinu"
+msgstr[1] "Každé %s hodiny"
+msgstr[2] "Každých %s hodín"
+
+#: includes/class-wpedpc-schedule.php:84
+msgid "minute"
+msgstr "minúta"
+
+#: includes/class-wpedpc-schedule.php:85
+msgid "hour"
+msgstr "hodina"
+
+#: includes/class-wpedpc-schedule.php:86
+msgid "day of the month"
+msgstr "deň v mesiaci"
+
+#: includes/class-wpedpc-schedule.php:87
+msgid "month"
+msgstr "mesiac"
+
+#: includes/class-wpedpc-schedule.php:88
+msgid "day of the week"
+msgstr "deň v týždni"
+
+#: includes/class-wpedpc-select2.php:26
+msgid "Insufficient permissions"
+msgstr "Nedostatočné oprávnenia"
+
+#: includes/meta-boxes-campaign.php:1027
+msgid "Post status"
+msgstr "Stav článku"
+
+#: includes/meta-boxes-campaign.php:1028
+msgid "Published"
+msgstr "Publikované"
+
+#: includes/meta-boxes-campaign.php:1029
+msgid "More statuses"
+msgstr "Ďalšie stavy"
+
+#: includes/meta-boxes-campaign.php:1045
+msgid "Categories"
+msgstr "Kategórie"
+
+#: includes/meta-boxes-campaign.php:1046
+msgid "All categories"
+msgstr "Všetky kategórie"
+
+#: includes/meta-boxes-campaign.php:1047
+msgid "Only posts in these categories"
+msgstr "Iba články v týchto kategóriách"
+
+#: includes/meta-boxes-campaign.php:1069
+#: includes/settings/wpedpc_settings.php:33
+msgid "Search posts by title"
+msgstr "Hľadať články podľa názvu"
+
+#. translators: %s: link to the Settings screen.
+#: includes/meta-boxes-campaign.php:1079
+msgid ""
+"These posts are never removed by this rule. Posts protected in %s are "
+"skipped by every rule, and so are the front page, the posts page and the "
+"privacy policy page."
+msgstr ""
+"Toto pravidlo tieto články nikdy neodstráni. Články chránené v časti %s "
+"preskočí každé pravidlo, rovnako ako úvodnú stránku, stránku s článkami a "
+"stránku s ochranou osobných údajov."
+
+#: includes/meta-boxes-campaign.php:1082
+msgid "Advanced: protect by ID"
+msgstr "Pokročilé: chrániť podľa ID"
+
+#: includes/meta-boxes-campaign.php:1083
+msgid "Post IDs separated by commas"
+msgstr "ID článkov oddelené čiarkami"
+
+#: includes/meta-boxes-campaign.php:1108
+msgid ""
+"Optional. Automatic runs skip the review step and do what you chose above "
+"for the removed posts."
+msgstr ""
+"Voliteľné. Automatické spustenia preskočia krok kontroly a s odstránenými "
+"článkami urobia to, čo ste vybrali vyššie."
+
+#: includes/meta-boxes-campaign.php:1110
+msgid ""
+"The new schedule was not valid, so it was not saved. The rule keeps its "
+"previous schedule, shown below."
+msgstr ""
+"Nový plán nebol platný, preto sa neuložil. Pravidlo si ponecháva "
+"predchádzajúci plán, ktorý je zobrazený nižšie."
+
+#: includes/meta-boxes-campaign.php:1114
+msgid "How often"
+msgstr "Ako často"
+
+#: includes/meta-boxes-campaign.php:1116
+msgid "At regular intervals"
+msgstr "V pravidelných intervaloch"
+
+#: includes/meta-boxes-campaign.php:1117
+msgid "On certain days of the week"
+msgstr "V určité dni v týždni"
+
+#: includes/meta-boxes-campaign.php:1118
+msgid "Once a month"
+msgstr "Raz za mesiac"
+
+#: includes/meta-boxes-campaign.php:1119
+msgid "Advanced: cron expression"
+msgstr "Pokročilé: výraz cron"
+
+#: includes/meta-boxes-campaign.php:1122
+msgid "Interval"
+msgstr "Interval"
+
+#: includes/meta-boxes-campaign.php:1130
+msgid "on day"
+msgstr "v deň"
+
+#: includes/meta-boxes-campaign.php:1136
+msgid "of every month"
+msgstr "každého mesiaca"
+
+#: includes/meta-boxes-campaign.php:1140
+msgid "Days"
+msgstr "Dni"
+
+#: includes/meta-boxes-campaign.php:1147
+msgid "Every day"
+msgstr "Každý deň"
+
+#: includes/meta-boxes-campaign.php:1148
+msgid "Weekdays"
+msgstr "Od pondelka do piatka"
+
+#: includes/meta-boxes-campaign.php:1149
+msgid "Weekends"
+msgstr "Víkendy"
+
+#: includes/meta-boxes-campaign.php:1153
+msgctxt "time of the day"
+msgid "At"
+msgstr "O"
+
+#: includes/meta-boxes-campaign.php:1158
+msgid "Remove this time"
+msgstr "Odstrániť tento čas"
+
+#: includes/meta-boxes-campaign.php:1162
+msgid "+ Add a time"
+msgstr "+ Pridať čas"
+
+#: includes/meta-boxes-campaign.php:1165
+msgid "Cron expression"
+msgstr "Výraz cron"
+
+#: includes/meta-boxes-campaign.php:1171
+msgid ""
+"Five parts separated by spaces: minute, hour, day of the month, month and "
+"day of the week. For example, %1$s runs every Monday at 02:30 and %2$s runs "
+"on the 1st and 15th of every month at 06:00."
+msgstr ""
+"Päť častí oddelených medzerami: minúta, hodina, deň v mesiaci, mesiac a deň "
+"v týždni. Napríklad %1$s sa spustí každý pondelok o 02:30 a %2$s 1. a 15. "
+"deň každého mesiaca o 06:00."
+
+#. translators: 1: time zone name; 2: link to Settings > General.
+#: includes/meta-boxes-campaign.php:1183
+msgid "Times use the site time zone (%1$s). %2$s"
+msgstr "Časy používajú časové pásmo webovej stránky (%1$s). %2$s"
+
+#: includes/meta-boxes-campaign.php:1185
+msgid "Change it"
+msgstr "Zmeniť"
+
+#: includes/meta-boxes-campaign.php:1192
+msgid "Up to"
+msgstr "Najviac"
+
+#: includes/meta-boxes-campaign.php:1194
+msgid "copies per run"
+msgstr "kópií na spustenie"
+
+#: includes/meta-boxes-campaign.php:184
+msgid "Scanning %s posts…"
+msgstr "Skenovanie článkov (%s)…"
+
+#: includes/meta-boxes-campaign.php:185
+msgid "The scan could not finish."
+msgstr "Skenovanie sa nepodarilo dokončiť."
+
+#: includes/meta-boxes-campaign.php:186
+msgid "Try again"
+msgstr "Skúsiť znova"
+
+#: includes/meta-boxes-campaign.php:187
+msgid "duplicate group"
+msgid_plural "duplicate groups"
+msgstr[0] "duplicitná skupina"
+msgstr[1] "duplicitné skupiny"
+msgstr[2] "duplicitných skupín"
+
+#: includes/meta-boxes-campaign.php:188
+msgid "extra copy"
+msgid_plural "extra copies"
+msgstr[0] "nadbytočná kópia"
+msgstr[1] "nadbytočné kópie"
+msgstr[2] "nadbytočných kópií"
+
+#: includes/meta-boxes-campaign.php:189
+msgid "attached file"
+msgid_plural "attached files"
+msgstr[0] "priložený súbor"
+msgstr[1] "priložené súbory"
+msgstr[2] "priložených súborov"
+
+#: includes/meta-boxes-campaign.php:190
+msgid "copy to remove"
+msgid_plural "copies to remove"
+msgstr[0] "kópia na odstránenie"
+msgstr[1] "kópie na odstránenie"
+msgstr[2] "kópií na odstránenie"
+
+#: includes/meta-boxes-campaign.php:191 includes/meta-boxes-campaign.php:192
+msgid "post to remove"
+msgid_plural "posts to remove"
+msgstr[0] "článok na odstránenie"
+msgstr[1] "články na odstránenie"
+msgstr[2] "článkov na odstránenie"
+
+#: includes/meta-boxes-campaign.php:193
+msgid "post kept"
+msgid_plural "posts kept"
+msgstr[0] "ponechaný článok"
+msgstr[1] "ponechané články"
+msgstr[2] "ponechaných článkov"
+
+#: includes/meta-boxes-campaign.php:194
+msgid "1 file"
+msgstr "1 súbor"
+
+#: includes/meta-boxes-campaign.php:196
+msgid "%s files"
+msgstr "Súbory: %s"
+
+#: includes/meta-boxes-campaign.php:198
+msgid "Scanned %1$s posts by %2$s in %3$s s."
+msgstr "Naskenované články: %1$s, podľa: %2$s, za %3$s s."
+
+#: includes/meta-boxes-campaign.php:199
+msgid "title"
+msgstr "názov"
+
+#: includes/meta-boxes-campaign.php:200
+msgid "content"
+msgstr "obsah"
+
+#: includes/meta-boxes-campaign.php:201
+msgid "title and content"
+msgstr "názov a obsah"
+
+#: includes/meta-boxes-campaign.php:202
+msgid "Scan again"
+msgstr "Skenovať znova"
+
+#: includes/meta-boxes-campaign.php:203
+msgid "Select all"
+msgstr "Vybrať všetko"
+
+#: includes/meta-boxes-campaign.php:204
+msgid "Keep"
+msgstr "Ponechať"
+
+#: includes/meta-boxes-campaign.php:205
+msgid "Remove"
+msgstr "Odstrániť"
+
+#: includes/meta-boxes-campaign.php:206
+msgid "Skipped"
+msgstr "Preskočené"
+
+#: includes/meta-boxes-campaign.php:207
+msgid "Skip"
+msgstr "Preskočiť"
+
+#: includes/meta-boxes-campaign.php:208
+msgid "Undo skip"
+msgstr "Nepreskočiť"
+
+#: includes/meta-boxes-campaign.php:209
+msgid "Keep this one"
+msgstr "Ponechať tento"
+
+#: includes/meta-boxes-campaign.php:210
+msgid "View"
+msgstr "Zobraziť"
+
+#: includes/meta-boxes-campaign.php:211
+msgid "Filter by title"
+msgstr "Filtrovať podľa názvu"
+
+#: includes/meta-boxes-campaign.php:212
+msgid "Expand all"
+msgstr "Rozbaliť všetko"
+
+#: includes/meta-boxes-campaign.php:213
+msgid "Collapse all"
+msgstr "Zbaliť všetko"
+
+#: includes/meta-boxes-campaign.php:215
+msgid "%s copy"
+msgid_plural "%s copies"
+msgstr[0] "%s kópia"
+msgstr[1] "%s kópie"
+msgstr[2] "%s kópií"
+
+#: includes/meta-boxes-campaign.php:217
+msgid "keep %1$s, remove %2$s"
+msgstr "ponechať %1$s, odstrániť %2$s"
+
+#: includes/meta-boxes-campaign.php:218
+msgid "No duplicates found with these settings."
+msgstr "S týmito nastaveniami sa nenašli žiadne duplikáty."
+
+#: includes/meta-boxes-campaign.php:219
+msgid "Try comparing by title only, or include more post types or statuses."
+msgstr ""
+"Skúste porovnať iba podľa názvu alebo zahrňte viac typov obsahu či stavov."
+
+#: includes/meta-boxes-campaign.php:220
+msgid "Change settings"
+msgstr "Zmeniť nastavenia"
+
+#: includes/meta-boxes-campaign.php:221
+msgid "No groups match this filter."
+msgstr "Tomuto filtru nezodpovedá žiadna skupina."
+
+#: includes/meta-boxes-campaign.php:222
+msgid "copy selected"
+msgid_plural "copies selected"
+msgstr[0] "vybraná kópia"
+msgstr[1] "vybrané kópie"
+msgstr[2] "vybraných kópií"
+
+#: includes/meta-boxes-campaign.php:223
+msgid "post selected"
+msgid_plural "posts selected"
+msgstr[0] "vybraný článok"
+msgstr[1] "vybrané články"
+msgstr[2] "vybraných článkov"
+
+#: includes/meta-boxes-campaign.php:225
+msgid "from %s group"
+msgid_plural "from %s groups"
+msgstr[0] "z %s skupiny"
+msgstr[1] "z %s skupín"
+msgstr[2] "z %s skupín"
+
+#: includes/meta-boxes-campaign.php:227
+msgid "Clean up %s copy"
+msgid_plural "Clean up %s copies"
+msgstr[0] "Vyčistiť %s kópiu"
+msgstr[1] "Vyčistiť %s kópie"
+msgstr[2] "Vyčistiť %s kópií"
+
+#: includes/meta-boxes-campaign.php:229
+msgid "Clean up %s post"
+msgid_plural "Clean up %s posts"
+msgstr[0] "Vyčistiť %s článok"
+msgstr[1] "Vyčistiť %s články"
+msgstr[2] "Vyčistiť %s článkov"
+
+#: includes/meta-boxes-campaign.php:231
+msgid "Checked %1$s posts in %3$s s."
+msgstr "Skontrolované články: %1$s, za %3$s s."
+
+#: includes/meta-boxes-campaign.php:232
+msgid "No posts match this rule."
+msgstr "Tomuto pravidlu nezodpovedá žiadny článok."
+
+#: includes/meta-boxes-campaign.php:233
+msgid "Try another date, or include more post types, statuses or categories."
+msgstr "Skúste iný dátum alebo zahrňte viac typov obsahu, stavov či kategórií."
+
+#: includes/meta-boxes-campaign.php:234
+msgid "Posts selected by date (PRO)"
+msgstr "Články vybrané podľa dátumu (PRO)"
+
+#: includes/meta-boxes-campaign.php:235
+msgid "These posts were chosen by their date: there is no kept copy."
+msgstr "Tieto články boli vybrané podľa dátumu: žiadna kópia nie je ponechaná."
+
+#: includes/meta-boxes-campaign.php:236
+msgid ""
+"These are the first 1,000 posts to remove. Clean them up and scan again to "
+"continue with the rest."
+msgstr ""
+"Toto je prvých 1 000 článkov na odstránenie. Vyčistite ich a skenujte znova, "
+"aby ste pokračovali s ostatnými."
+
+#: includes/meta-boxes-campaign.php:237
+msgid "Page"
+msgstr "Stránka"
+
+#: includes/meta-boxes-campaign.php:238
+msgid "of"
+msgstr "z"
+
+#: includes/meta-boxes-campaign.php:239
+msgid "Previous page"
+msgstr "Predchádzajúca stránka"
+
+#: includes/meta-boxes-campaign.php:240
+msgid "Next page"
+msgstr "Ďalšia stránka"
+
+#: includes/meta-boxes-campaign.php:242
+msgid "%1$s of %2$s"
+msgstr "%1$s z %2$s"
+
+#: includes/meta-boxes-campaign.php:243
+msgid "Moving copies to the Trash…"
+msgstr "Presúvanie kópií do koša…"
+
+#: includes/meta-boxes-campaign.php:244
+msgid "Deleting copies permanently…"
+msgstr "Mazanie kópií navždy…"
+
+#: includes/meta-boxes-campaign.php:245
+msgid "Checking which files other posts use…"
+msgstr "Zisťovanie, ktoré súbory používajú iné články…"
+
+#: includes/meta-boxes-campaign.php:246
+msgid "Stop"
+msgstr "Zastaviť"
+
+#: includes/meta-boxes-campaign.php:247
+msgid "Stopping after this batch…"
+msgstr "Zastaví sa po tejto dávke…"
+
+#: includes/meta-boxes-campaign.php:249
+msgid "%s copy moved to Trash"
+msgid_plural "%s copies moved to Trash"
+msgstr[0] "%s kópia presunutá do koša"
+msgstr[1] "%s kópie presunuté do koša"
+msgstr[2] "%s kópií presunutých do koša"
+
+#: includes/meta-boxes-campaign.php:251
+msgid "%s post moved to Trash"
+msgid_plural "%s posts moved to Trash"
+msgstr[0] "%s článok presunutý do koša"
+msgstr[1] "%s články presunuté do koša"
+msgstr[2] "%s článkov presunutých do koša"
+
+#: includes/meta-boxes-campaign.php:253
+msgid "%s post deleted permanently"
+msgid_plural "%s posts deleted permanently"
+msgstr[0] "%s článok zmazaný navždy"
+msgstr[1] "%s články zmazané navždy"
+msgstr[2] "%s článkov zmazaných navždy"
+
+#: includes/meta-boxes-campaign.php:255
+msgid "Stopped. %s post was removed before stopping."
+msgid_plural "Stopped. %s posts were removed before stopping."
+msgstr[0] "Zastavené. Pred zastavením sa odstránil %s článok."
+msgstr[1] "Zastavené. Pred zastavením sa odstránili %s články."
+msgstr[2] "Zastavené. Pred zastavením sa odstránilo %s článkov."
+
+#: includes/meta-boxes-campaign.php:257
+msgid "%s copy deleted permanently"
+msgid_plural "%s copies deleted permanently"
+msgstr[0] "%s kópia zmazaná navždy"
+msgstr[1] "%s kópie zmazané navždy"
+msgstr[2] "%s kópií zmazaných navždy"
+
+#: includes/meta-boxes-campaign.php:259
+msgid "Stopped. %s copy was removed before stopping."
+msgid_plural "Stopped. %s copies were removed before stopping."
+msgstr[0] "Zastavené. Pred zastavením sa odstránila %s kópia."
+msgstr[1] "Zastavené. Pred zastavením sa odstránili %s kópie."
+msgstr[2] "Zastavené. Pred zastavením sa odstránilo %s kópií."
+
+#: includes/meta-boxes-campaign.php:261 includes/meta-boxes-campaign.php:348
+#: includes/post-types.php:350
+msgid "%s error"
+msgid_plural "%s errors"
+msgstr[0] "%s chyba"
+msgstr[1] "%s chyby"
+msgstr[2] "%s chýb"
+
+#: includes/meta-boxes-campaign.php:263
+msgid "%s post kept"
+msgid_plural "%s posts kept"
+msgstr[0] "%s ponechaný článok"
+msgstr[1] "%s ponechané články"
+msgstr[2] "%s ponechaných článkov"
+
+#: includes/meta-boxes-campaign.php:265
+msgid "took %s second"
+msgid_plural "took %s seconds"
+msgstr[0] "trvalo %s sekundu"
+msgstr[1] "trvalo %s sekundy"
+msgstr[2] "trvalo %s sekúnd"
+
+#: includes/meta-boxes-campaign.php:266
+msgid "View Trash"
+msgstr "Zobraziť kôš"
+
+#: includes/meta-boxes-campaign.php:267
+msgid "Download report (CSV)"
+msgstr "Stiahnuť prehľad (CSV)"
+
+#: includes/meta-boxes-campaign.php:268
+msgid "See history"
+msgstr "Zobraziť históriu"
+
+#: includes/meta-boxes-campaign.php:269
+msgid "Delete copies permanently?"
+msgstr "Zmazať kópie navždy?"
+
+#: includes/meta-boxes-campaign.php:271
+msgid ""
+"%s post will be deleted with its comments and custom fields. This cannot be "
+"undone."
+msgid_plural ""
+"%s posts will be deleted with their comments and custom fields. This cannot "
+"be undone."
+msgstr[0] ""
+"%s článok sa zmaže aj s komentármi a vlastnými poľami. Nedá sa to vrátiť "
+"späť."
+msgstr[1] ""
+"%s články sa zmažú aj s komentármi a vlastnými poľami. Nedá sa to vrátiť "
+"späť."
+msgstr[2] ""
+"%s článkov sa zmaže aj s komentármi a vlastnými poľami. Nedá sa to vrátiť "
+"späť."
+
+#: includes/meta-boxes-campaign.php:273
+msgid "Files used only by these copies will be deleted too: up to %s file."
+msgid_plural ""
+"Files used only by these copies will be deleted too: up to %s files."
+msgstr[0] ""
+"Zmažú sa aj súbory, ktoré používajú iba tieto kópie: najviac %s súbor."
+msgstr[1] ""
+"Zmažú sa aj súbory, ktoré používajú iba tieto kópie: najviac %s súbory."
+msgstr[2] ""
+"Zmažú sa aj súbory, ktoré používajú iba tieto kópie: najviac %s súborov."
+
+#: includes/meta-boxes-campaign.php:275
+msgid "Type %s to confirm"
+msgstr "Na potvrdenie napíšte %s"
+
+#: includes/meta-boxes-campaign.php:276 includes/meta-boxes-campaign.php:941
+msgid "Cancel"
+msgstr "Zrušiť"
+
+#: includes/meta-boxes-campaign.php:278
+msgid "Delete %s copy permanently"
+msgid_plural "Delete %s copies permanently"
+msgstr[0] "Zmazať navždy %s kópiu"
+msgstr[1] "Zmazať navždy %s kópie"
+msgstr[2] "Zmazať navždy %s kópií"
+
+#: includes/meta-boxes-campaign.php:280
+msgid "Move %s copy to Trash"
+msgid_plural "Move %s copies to Trash"
+msgstr[0] "Presunúť %s kópiu do koša"
+msgstr[1] "Presunúť %s kópie do koša"
+msgstr[2] "Presunúť %s kópií do koša"
+
+#: includes/meta-boxes-campaign.php:282
+msgid "Move %s post to Trash"
+msgid_plural "Move %s posts to Trash"
+msgstr[0] "Presunúť %s článok do koša"
+msgstr[1] "Presunúť %s články do koša"
+msgstr[2] "Presunúť %s článkov do koša"
+
+#: includes/meta-boxes-campaign.php:284
+msgid "Delete %s post permanently"
+msgid_plural "Delete %s posts permanently"
+msgstr[0] "Zmazať navždy %s článok"
+msgstr[1] "Zmazať navždy %s články"
+msgstr[2] "Zmazať navždy %s článkov"
+
+#: includes/meta-boxes-campaign.php:285
+msgid "Delete posts permanently?"
+msgstr "Zmazať články navždy?"
+
+#: includes/meta-boxes-campaign.php:286
+msgid "Unsaved changes"
+msgstr "Neuložené zmeny"
+
+#: includes/meta-boxes-campaign.php:287 includes/meta-boxes-campaign.php:888
+msgid "All changes saved"
+msgstr "Všetky zmeny uložené"
+
+#: includes/meta-boxes-campaign.php:288 includes/meta-boxes-campaign.php:919
+msgid "Save and close"
+msgstr "Uložiť a zatvoriť"
+
+#: includes/meta-boxes-campaign.php:289
+msgid "Back to Rules"
+msgstr "Späť na pravidlá"
+
+#: includes/meta-boxes-campaign.php:291
+msgid "No duplicates to remove right now."
+msgstr "Momentálne nie sú žiadne duplikáty na odstránenie."
+
+#: includes/meta-boxes-campaign.php:292
+msgid "No posts to remove right now."
+msgstr "Momentálne nie sú žiadne články na odstránenie."
+
+#: includes/meta-boxes-campaign.php:294
+msgid "%s copy would be removed"
+msgid_plural "%s copies would be removed"
+msgstr[0] "%s kópia by sa odstránila"
+msgstr[1] "%s kópie by sa odstránili"
+msgstr[2] "%s kópií by sa odstránilo"
+
+#: includes/meta-boxes-campaign.php:296
+msgid "%s post would be removed"
+msgid_plural "%s posts would be removed"
+msgstr[0] "%s článok by sa odstránil"
+msgstr[1] "%s články by sa odstránili"
+msgstr[2] "%s článkov by sa odstránilo"
+
+#: includes/meta-boxes-campaign.php:297
+msgid "Checking what this rule would remove…"
+msgstr "Zisťuje sa, čo by toto pravidlo odstránilo…"
+
+#: includes/meta-boxes-campaign.php:298
+msgid "See the list"
+msgstr "Pozrieť zoznam"
+
+#: includes/meta-boxes-campaign.php:299
+msgid "Review and choose in the editor"
+msgstr "Skontrolovať a vybrať v editore"
+
+#: includes/meta-boxes-campaign.php:300
+msgid "Close"
+msgstr "Zatvoriť"
+
+#: includes/meta-boxes-campaign.php:302
+msgid "What “%s” would remove"
+msgstr "Čo by odstránilo „%s“"
+
+#: includes/meta-boxes-campaign.php:303
+msgid ""
+"One line per group of duplicates: the post that stays and the copies that go."
+msgstr ""
+"Jeden riadok na skupinu duplikátov: článok, ktorý zostane, a kópie, ktoré "
+"zmiznú."
+
+#: includes/meta-boxes-campaign.php:305
+msgid "Keeps #%1$s · removes %2$s"
+msgstr "Ponechá #%1$s · odstráni %2$s"
+
+#: includes/meta-boxes-campaign.php:307
+msgid "And %s more. The editor shows them all."
+msgstr "A ešte %s. Editor zobrazí všetky."
+
+#: includes/meta-boxes-campaign.php:309
+msgid "Last run of “%s”"
+msgstr "Posledné spustenie pravidla „%s“"
+
+#: includes/meta-boxes-campaign.php:310
+msgid "Open the full history"
+msgstr "Otvoriť celú históriu"
+
+#: includes/meta-boxes-campaign.php:312
+msgid "%s removed, just now"
+msgid_plural "%s removed, just now"
+msgstr[0] "%s odstránený, práve teraz"
+msgstr[1] "%s odstránené, práve teraz"
+msgstr[2] "%s odstránených, práve teraz"
+
+#: includes/meta-boxes-campaign.php:314
+msgid "%s file deleted"
+msgid_plural "%s files deleted"
+msgstr[0] "%s súbor zmazaný"
+msgstr[1] "%s súbory zmazané"
+msgstr[2] "%s súborov zmazaných"
+
+#: includes/meta-boxes-campaign.php:316
+msgid "%s file kept (another post uses it)"
+msgid_plural "%s files kept (another post uses them)"
+msgstr[0] "%s súbor ponechaný (používa ho iný článok)"
+msgstr[1] "%s súbory ponechané (používa ich iný článok)"
+msgstr[2] "%s súborov ponechaných (používa ich iný článok)"
+
+#: includes/meta-boxes-campaign.php:317
+msgid ""
+"This rule also runs on its schedule. You do not have to clean up now: “Save "
+"and close” leaves the copies to the next automatic run."
+msgstr ""
+"Toto pravidlo sa spúšťa aj podľa plánu. Nemusíte čistiť teraz: „Uložiť a "
+"zatvoriť“ nechá kópie na ďalšie automatické spustenie."
+
+#: includes/meta-boxes-campaign.php:318
+msgid ""
+"This rule also runs on its schedule. You do not have to clean up now: “Save "
+"and close” leaves these posts to the next automatic run."
+msgstr ""
+"Toto pravidlo sa spúšťa aj podľa plánu. Nemusíte čistiť teraz: „Uložiť a "
+"zatvoriť“ nechá tieto články na ďalšie automatické spustenie."
+
+#: includes/meta-boxes-campaign.php:319
+msgid "Automatic runs do not use the choices you made here"
+msgstr "Automatické spustenia neberú do úvahy voľby, ktoré ste urobili tu"
+
+#: includes/meta-boxes-campaign.php:321
+msgid ""
+"You chose to keep %s post that the rule removes. The next automatic run "
+"would remove it."
+msgid_plural ""
+"You chose to keep %s posts that the rule removes. The next automatic run "
+"would remove them."
+msgstr[0] ""
+"Rozhodli ste sa ponechať %s článok, ktorý pravidlo odstraňuje. Ďalšie "
+"automatické spustenie by ho odstránilo."
+msgstr[1] ""
+"Rozhodli ste sa ponechať %s články, ktoré pravidlo odstraňuje. Ďalšie "
+"automatické spustenie by ich odstránilo."
+msgstr[2] ""
+"Rozhodli ste sa ponechať %s článkov, ktoré pravidlo odstraňuje. Ďalšie "
+"automatické spustenie by ich odstránilo."
+
+#: includes/meta-boxes-campaign.php:323
+msgid "Add %s post to “Never touch these posts” so this rule always keeps it"
+msgid_plural ""
+"Add these %s posts to “Never touch these posts” so this rule always keeps "
+"them"
+msgstr[0] ""
+"Pridať %s článok do „Týchto článkov sa nikdy nedotýkať“, aby ho toto "
+"pravidlo vždy ponechalo"
+msgstr[1] ""
+"Pridať tieto %s články do „Týchto článkov sa nikdy nedotýkať“, aby ich toto "
+"pravidlo vždy ponechalo"
+msgstr[2] ""
+"Pridať týchto %s článkov do „Týchto článkov sa nikdy nedotýkať“, aby ich "
+"toto pravidlo vždy ponechalo"
+
+#: includes/meta-boxes-campaign.php:324
+msgid "The copies go to the Trash"
+msgstr "Kópie idú do koša"
+
+#: includes/meta-boxes-campaign.php:325
+msgid "You can restore them from the Trash or from the History of this rule."
+msgstr "Môžete ich obnoviť z koša alebo z histórie tohto pravidla."
+
+#: includes/meta-boxes-campaign.php:326
+msgid "The copies are deleted permanently"
+msgstr "Kópie sa zmažú navždy"
+
+#: includes/meta-boxes-campaign.php:327
+msgid "The posts go to the Trash"
+msgstr "Články idú do koša"
+
+#: includes/meta-boxes-campaign.php:328
+msgid "The posts are deleted permanently"
+msgstr "Články sa zmažú navždy"
+
+#: includes/meta-boxes-campaign.php:329
+msgid ""
+"Their comments and custom fields are deleted too. This cannot be undone."
+msgstr "Zmažú sa aj ich komentáre a vlastné polia. Nedá sa to vrátiť späť."
+
+#: includes/meta-boxes-campaign.php:330
+msgid "Files attached only to them are deleted too."
+msgstr "Zmažú sa aj súbory priložené iba k nim."
+
+#: includes/meta-boxes-campaign.php:331
+msgid "Images found in their text are deleted too."
+msgstr "Zmažú sa aj obrázky v ich texte."
+
+#: includes/meta-boxes-campaign.php:332 includes/meta-boxes-campaign.php:1213
+msgid "Next runs:"
+msgstr "Ďalšie spustenia:"
+
+#. translators: %s: number of the time.
+#: includes/meta-boxes-campaign.php:334 includes/meta-boxes-campaign.php:1157
+msgid "Time %s"
+msgstr "Čas %s"
+
+#: includes/meta-boxes-campaign.php:335
+msgid "The schedule is not valid. Fix it before saving."
+msgstr "Plán nie je platný. Pred uložením ho opravte."
+
+#: includes/meta-boxes-campaign.php:336
+msgid "A clean-up is running. If you leave, it stops after the current batch."
+msgstr "Prebieha čistenie. Ak odídete, zastaví sa po aktuálnej dávke."
+
+#: includes/meta-boxes-campaign.php:337
+msgid "No runs yet. They appear here after the first clean-up."
+msgstr "Zatiaľ žiadne spustenia. Zobrazia sa tu po prvom čistení."
+
+#: includes/meta-boxes-campaign.php:338
+msgid "When"
+msgstr "Kedy"
+
+#: includes/meta-boxes-campaign.php:339
+msgid "Started by"
+msgstr "Spustil"
+
+#: includes/meta-boxes-campaign.php:340
+msgid "Result"
+msgstr "Výsledok"
+
+#: includes/meta-boxes-campaign.php:341
+msgid "Removed"
+msgstr "Odstránené"
+
+#: includes/meta-boxes-campaign.php:342
+msgid "Took"
+msgstr "Trvanie"
+
+#: includes/meta-boxes-campaign.php:343 includes/meta-boxes-campaign.php:739
+#: includes/post-types.php:45 includes/post-types.php:93
+msgid "Rule"
+msgstr "Pravidlo"
+
+#: includes/meta-boxes-campaign.php:349
+msgid "to Trash"
+msgstr "do koša"
+
+#: includes/meta-boxes-campaign.php:350
+msgid "deleted"
+msgstr "zmazané"
+
+#: includes/meta-boxes-campaign.php:351
+msgid "In Trash"
+msgstr "V koši"
+
+#: includes/meta-boxes-campaign.php:352
+msgid "Restore"
+msgstr "Obnoviť"
+
+#: includes/meta-boxes-campaign.php:353
+msgid "Restored"
+msgstr "Obnovený"
+
+#: includes/meta-boxes-campaign.php:354
+msgid "Trash emptied"
+msgstr "Kôš vysypaný"
+
+#: includes/meta-boxes-campaign.php:355
+msgid "Deleted"
+msgstr "Zmazaný"
+
+#: includes/meta-boxes-campaign.php:356
+msgid "Error"
+msgstr "Chyba"
+
+#: includes/meta-boxes-campaign.php:358
+msgid "duplicate of #%s"
+msgstr "duplikát #%s"
+
+#: includes/meta-boxes-campaign.php:359
+msgid "The list of posts is only kept for the last 30 runs."
+msgstr "Zoznam článkov sa uchováva iba pre posledných 30 spustení."
+
+#: includes/meta-boxes-campaign.php:360
+msgid "The server did not answer. Check your connection and try again."
+msgstr "Server neodpovedal. Skontrolujte pripojenie a skúste to znova."
+
+#: includes/meta-boxes-campaign.php:361
+msgid "s"
+msgstr "s"
+
+#: includes/meta-boxes-campaign.php:454 includes/post-types.php:505
+#: includes/review-actions.php:56 includes/review-actions.php:557
+msgid "You are not allowed to do this."
+msgstr "Na túto akciu nemáte oprávnenie."
+
+#: includes/meta-boxes-campaign.php:673
+msgid "Rule “%1$s” saved. Next automatic run: %2$s."
+msgstr "Pravidlo „%1$s“ uložené. Ďalšie automatické spustenie: %2$s."
+
+#: includes/meta-boxes-campaign.php:676
+msgid "Rule “%s” saved. It runs only when you start it."
+msgstr "Pravidlo „%s“ uložené. Beží iba vtedy, keď ho spustíte."
+
+#: includes/meta-boxes-campaign.php:692
+msgid "Scheduled, next run %s"
+msgstr "Naplánované, ďalšie spustenie: %s"
+
+#: includes/meta-boxes-campaign.php:695 includes/post-types.php:402
+msgid "Runs when you start it"
+msgstr "Beží, keď ho spustíte"
+
+#: includes/meta-boxes-campaign.php:731 includes/post-types.php:44
+#: includes/post-types.php:50 includes/post-types.php:94
+msgid "Rules"
+msgstr "Pravidlá"
+
+#: includes/meta-boxes-campaign.php:731 includes/meta-boxes-campaign.php:733
+msgid "New rule"
+msgstr "Nové pravidlo"
+
+#: includes/meta-boxes-campaign.php:738
+msgid "Rule sections"
+msgstr "Časti pravidla"
+
+#: includes/meta-boxes-campaign.php:747
+msgid "Steps"
+msgstr "Kroky"
+
+#: includes/meta-boxes-campaign.php:748
+msgid "What to remove"
+msgstr "Čo odstrániť"
+
+#: includes/meta-boxes-campaign.php:749
+msgid "Review"
+msgstr "Skontrolovať"
+
+#: includes/meta-boxes-campaign.php:750
+msgid "Clean up"
+msgstr "Vyčistiť"
+
+#: includes/meta-boxes-campaign.php:755
+msgid "Step 1: What to compare"
+msgstr "Krok 1: Čo porovnať"
+
+#: includes/meta-boxes-campaign.php:757
+msgid "Rule name"
+msgstr "Názov pravidla"
+
+#: includes/meta-boxes-campaign.php:759
+msgid "Only you see this name. Pick something that says what the rule cleans."
+msgstr ""
+"Tento názov vidíte iba vy. Vyberte niečo, čo hovorí, čo pravidlo čistí."
+
+#: includes/meta-boxes-campaign.php:763
+msgid ""
+"This rule was made with an add-on that is not active (for example, WP Delete "
+"Post Copies PRO), so it removes nothing for now. Activate the add-on to use "
+"it as it was. If you save it here, it becomes a duplicates rule."
+msgstr ""
+"Toto pravidlo bolo vytvorené s doplnkom, ktorý nie je aktívny (napríklad WP "
+"Delete Post Copies PRO), takže zatiaľ nič neodstraňuje. Aktivujte doplnok a "
+"budete ho môcť používať ako predtým. Ak ho uložíte tu, stane sa z neho "
+"pravidlo pre duplikáty."
+
+#: includes/meta-boxes-campaign.php:768
+msgid "What should this rule remove?"
+msgstr "Čo má toto pravidlo odstraňovať?"
+
+#: includes/meta-boxes-campaign.php:808
+msgid "Same title"
+msgstr "Rovnaký názov"
+
+#: includes/meta-boxes-campaign.php:808
+msgid ""
+"Posts with the same title, even if the text differs. The most common case "
+"with feeds."
+msgstr ""
+"Články s rovnakým názvom, aj keď sa text líši. Najčastejší prípad pri "
+"kanáloch."
+
+#: includes/meta-boxes-campaign.php:809
+msgid "Same content"
+msgstr "Rovnaký obsah"
+
+#: includes/meta-boxes-campaign.php:809
+msgid "Posts with exactly the same text, even with different titles."
+msgstr "Články s presne rovnakým textom, aj s rôznymi názvami."
+
+#: includes/meta-boxes-campaign.php:810
+msgid "Same title and content"
+msgstr "Rovnaký názov a obsah"
+
+#: includes/meta-boxes-campaign.php:810
+msgid "Only exact copies. The safest choice."
+msgstr "Iba presné kópie. Najbezpečnejšia voľba."
+
+#: includes/meta-boxes-campaign.php:822
+msgid "Ignore capitalization and extra spaces"
+msgstr "Ignorovať veľkosť písmen a nadbytočné medzery"
+
+#: includes/meta-boxes-campaign.php:832
+msgid ""
+"You can still pick a different copy in any group when you review the results."
+msgstr ""
+"Pri kontrole výsledkov môžete v ktorejkoľvek skupine stále vybrať inú kópiu."
+
+#: includes/meta-boxes-campaign.php:836
+msgid "Never touch these posts"
+msgstr "Týchto článkov sa nikdy nedotýkať"
+
+#: includes/meta-boxes-campaign.php:842
+msgid "What happens to the copies"
+msgstr "Čo sa stane s kópiami"
+
+#: includes/meta-boxes-campaign.php:842
+msgid "What happens to the removed posts"
+msgstr "Čo sa stane s odstránenými článkami"
+
+#: includes/meta-boxes-campaign.php:843
+msgid ""
+"Used when you clean up from step 3 and by the automatic runs of this rule."
+msgstr ""
+"Použije sa pri čistení z kroku 3 a pri automatických spusteniach tohto "
+"pravidla."
+
+#: includes/meta-boxes-campaign.php:846
+msgid "Move to Trash"
+msgstr "Presunúť do koša"
+
+#: includes/meta-boxes-campaign.php:846
+msgid "Recommended"
+msgstr "Odporúčané"
+
+#: includes/meta-boxes-campaign.php:847
+msgid ""
+"You can restore them from the Trash or from the History of this rule. "
+"WordPress empties the Trash after 30 days."
+msgstr ""
+"Môžete ich obnoviť z koša alebo z histórie tohto pravidla. WordPress vysype "
+"kôš po 30 dňoch."
+
+#: includes/meta-boxes-campaign.php:851
+msgid "Delete permanently"
+msgstr "Zmazať navždy"
+
+#: includes/meta-boxes-campaign.php:852
+msgid ""
+"The posts, their comments and custom fields are erased. This cannot be "
+"undone."
+msgstr ""
+"Články, ich komentáre a vlastné polia sa vymažú. Nedá sa to vrátiť späť."
+
+#: includes/meta-boxes-campaign.php:861
+msgid "Keep files"
+msgstr "Ponechať súbory"
+
+#: includes/meta-boxes-campaign.php:862
+msgid "Images and documents stay in the Media Library."
+msgstr "Obrázky a dokumenty zostanú v knižnici multimédií."
+
+#: includes/meta-boxes-campaign.php:866
+msgid "Delete files attached only to the removed posts"
+msgstr "Zmazať súbory priložené iba k odstráneným článkom"
+
+#: includes/meta-boxes-campaign.php:867
+msgid ""
+"Only with “Delete permanently”. Files also used by a kept post are never "
+"deleted."
+msgstr ""
+"Iba s voľbou „Zmazať navždy“. Súbory, ktoré používa aj ponechaný článok, sa "
+"nikdy nezmažú."
+
+#: includes/meta-boxes-campaign.php:871
+msgid "Advanced"
+msgstr "Pokročilé"
+
+#: includes/meta-boxes-campaign.php:872
+msgid "Also delete images found in the text of the removed posts"
+msgstr "Zmazať aj obrázky v texte odstránených článkov"
+
+#: includes/meta-boxes-campaign.php:873
+msgid ""
+"Only with “Delete permanently”, only files inside your uploads folder, and "
+"only if no other post uses them."
+msgstr ""
+"Iba s voľbou „Zmazať navždy“, iba súbory vo vašom priečinku nahraných "
+"súborov a iba ak ich nepoužíva žiadny iný článok."
+
+#: includes/meta-boxes-campaign.php:876
+msgid "Back to Clean up"
+msgstr "Späť na čistenie"
+
+#: includes/meta-boxes-campaign.php:883
+msgid "Delete by date (PRO)"
+msgstr "Zmazať podľa dátumu (PRO)"
+
+#: includes/meta-boxes-campaign.php:888
+msgid "Not saved yet"
+msgstr "Ešte neuložené"
+
+#: includes/meta-boxes-campaign.php:890
+msgid "Save"
+msgstr "Uložiť"
+
+#: includes/meta-boxes-campaign.php:891 includes/post-types.php:389
+#: includes/post-types.php:564
+msgid "Scan"
+msgstr "Skenovať"
+
+#: includes/meta-boxes-campaign.php:902
+msgid "Step 3: Clean up"
+msgstr "Krok 3: Vyčistiť"
+
+#: includes/meta-boxes-campaign.php:905
+msgid "Ready to clean up"
+msgstr "Všetko je pripravené na čistenie"
+
+#: includes/meta-boxes-campaign.php:912
+msgid "Change"
+msgstr "Zmeniť"
+
+#: includes/meta-boxes-campaign.php:914
+msgid ""
+"The button below removes the selected posts right away. It does not wait for "
+"the automatic schedule and does not change it."
+msgstr ""
+"Tlačidlo nižšie okamžite odstráni vybrané články. Nečaká na automatický plán "
+"a nemení ho."
+
+#: includes/meta-boxes-campaign.php:917
+msgid "Back"
+msgstr "Späť"
+
+#: includes/meta-boxes-campaign.php:920
+msgid "Clean up now"
+msgstr "Vyčistiť teraz"
+
+#: includes/meta-boxes-campaign.php:969
+msgid "Post types"
+msgstr "Typy obsahu"
+
+#: includes/meta-boxes-campaign.php:974
+msgid "Show internal types"
+msgstr "Zobraziť interné typy"
+
+#: includes/meta-boxes-campaign.php:975
+msgid ""
+"Removing copies of these can break menus, templates or other plugins. Use "
+"them only if you know what they are."
+msgstr ""
+"Odstránenie kópií týchto typov môže pokaziť menu, šablóny alebo iné pluginy. "
+"Použite ich, iba ak viete, čo sú zač."
+
+#: includes/paused-rules.php:110
+msgid ""
+"WP Delete Post Copies: your automatic clean-ups are paused because of the "
+"update"
+msgstr ""
+"WP Delete Post Copies: vaše automatické čistenia sú pozastavené pre "
+"aktualizáciu"
+
+#: includes/paused-rules.php:111
+msgid ""
+"This version searches the whole site and may find more copies than before. "
+"Open each rule to review what it would remove, then turn the automatic runs "
+"back on."
+msgstr ""
+"Táto verzia prehľadáva celú webovú stránku a môže nájsť viac kópií ako "
+"predtým. Otvorte každé pravidlo a skontrolujte, čo by odstránilo, potom "
+"automatické spustenia znova zapnite."
+
+#: includes/paused-rules.php:120
+msgid "See all the rules"
+msgstr "Zobraziť všetky pravidlá"
+
+#: includes/paused-rules.php:127
+msgid "Turn on %s rule"
+msgid_plural "Turn on all %s rules"
+msgstr[0] "Zapnúť %s pravidlo"
+msgstr[1] "Zapnúť všetky %s pravidlá"
+msgstr[2] "Zapnúť všetkých %s pravidiel"
+
+#: includes/paused-rules.php:130
+msgid "Leave them paused"
+msgstr "Nechať pozastavené"
+
+#: includes/paused-rules.php:142 includes/post-types.php:580
+#: includes/settings/wpedpc_settings.php:114
+msgid "You do not have permission to perform this action."
+msgstr "Na vykonanie tejto akcie nemáte oprávnenie."
+
+#: includes/paused-rules.php:153
+msgid "Automatic runs turned on for %s rule."
+msgid_plural "Automatic runs turned on for %s rules."
+msgstr[0] "Automatické spustenia zapnuté pre %s pravidlo."
+msgstr[1] "Automatické spustenia zapnuté pre %s pravidlá."
+msgstr[2] "Automatické spustenia zapnuté pre %s pravidiel."
+
+#: includes/plugins.php:25
+msgid "General Settings"
+msgstr "Všeobecné nastavenia"
+
+#: includes/plugins.php:54
+msgid "View more plugins by etruel"
+msgstr "Zobraziť ďalšie pluginy od etruel"
+
+#: includes/plugins.php:54
+msgid "etruel's Store"
+msgstr "Obchod etruel"
+
+#: includes/post-types.php:129
+msgid "For example: News duplicates"
+msgstr "Napríklad: Duplikáty správ"
+
+#: includes/post-types.php:141
+msgid "Rule saved."
+msgstr "Pravidlo uložené."
+
+#: includes/post-types.php:156
+msgid "%s rule updated."
+msgid_plural "%s rules updated."
+msgstr[0] "%s pravidlo aktualizované."
+msgstr[1] "%s pravidlá aktualizované."
+msgstr[2] "%s pravidiel aktualizovaných."
+
+#: includes/post-types.php:158
+msgid "%s rule not updated, somebody is editing it."
+msgid_plural "%s rules not updated, somebody is editing them."
+msgstr[0] "%s pravidlo sa neaktualizovalo, niekto ho upravuje."
+msgstr[1] "%s pravidlá sa neaktualizovali, niekto ich upravuje."
+msgstr[2] "%s pravidiel sa neaktualizovalo, niekto ich upravuje."
+
+#: includes/post-types.php:160
+msgid "%s rule permanently deleted."
+msgid_plural "%s rules permanently deleted."
+msgstr[0] "%s pravidlo zmazané navždy."
+msgstr[1] "%s pravidlá zmazané navždy."
+msgstr[2] "%s pravidiel zmazaných navždy."
+
+#: includes/post-types.php:162
+msgid "%s rule moved to the Trash."
+msgid_plural "%s rules moved to the Trash."
+msgstr[0] "%s pravidlo presunuté do koša."
+msgstr[1] "%s pravidlá presunuté do koša."
+msgstr[2] "%s pravidiel presunutých do koša."
+
+#: includes/post-types.php:164
+msgid "%s rule restored from the Trash."
+msgid_plural "%s rules restored from the Trash."
+msgstr[0] "%s pravidlo obnovené z koša."
+msgstr[1] "%s pravidlá obnovené z koša."
+msgstr[2] "%s pravidiel obnovených z koša."
+
+#: includes/post-types.php:241
+msgid "Schedule"
+msgstr "Plán"
+
+#: includes/post-types.php:242
+msgid "Name"
+msgstr "Názov"
+
+#: includes/post-types.php:243
+msgid "Actions"
+msgstr "Akcie"
+
+#: includes/post-types.php:244
+msgid "Compares"
+msgstr "Porovnáva"
+
+#: includes/post-types.php:245
+msgid "Looks in"
+msgstr "Hľadá v"
+
+#: includes/post-types.php:246
+msgid "Copies go to"
+msgstr "Kópie idú"
+
+#: includes/post-types.php:247
+msgid "Last run"
+msgstr "Posledné spustenie"
+
+#: includes/post-types.php:248
+msgid "Next run"
+msgstr "Ďalšie spustenie"
+
+#: includes/post-types.php:274
+msgid "On"
+msgstr "Zap."
+
+#: includes/post-types.php:274
+msgid "Off"
+msgstr "Vyp."
+
+#: includes/post-types.php:281
+msgid "Run “%s” automatically"
+msgstr "Spúšťať „%s“ automaticky"
+
+#: includes/post-types.php:291
+msgid "Add-on not active"
+msgstr "Doplnok nie je aktívny"
+
+#: includes/post-types.php:292
+msgid "Removes nothing until the add-on is active"
+msgstr "Neodstráni nič, kým nebude doplnok aktívny"
+
+#: includes/post-types.php:313
+msgid "Title and content"
+msgstr "Názov a obsah"
+
+#: includes/post-types.php:313
+msgid "Content"
+msgstr "Obsah"
+
+#: includes/post-types.php:313 includes/run-campaign.php:358
+msgid "Title"
+msgstr "Názov"
+
+#: includes/post-types.php:318
+msgid "Keeps: %s"
+msgstr "Ponecháva: %s"
+
+#: includes/post-types.php:332
+msgid "some categories"
+msgstr "niektoré kategórie"
+
+#: includes/post-types.php:336
+msgid "Deleted permanently"
+msgstr "Zmazané navždy"
+
+#: includes/post-types.php:338
+msgid "Trash"
+msgstr "Do koša"
+
+#: includes/post-types.php:344
+msgid "Never"
+msgstr "Nikdy"
+
+#: includes/post-types.php:366
+msgid "%1$s removed, %2$s ago"
+msgstr "Odstránené: %1$s, pred %2$s"
+
+#: includes/post-types.php:418
+msgid "Cron: %s"
+msgstr "Cron: %s"
+
+#: includes/post-types.php:46 includes/post-types.php:47
+msgid "Add New Rule"
+msgstr "Pridať nové pravidlo"
+
+#: includes/post-types.php:462
+msgid "Copies removed, last 30 days"
+msgstr "Odstránené kópie, posledných 30 dní"
+
+#: includes/post-types.php:463
+msgid "Runs with errors, last 30 days"
+msgstr "Spustenia s chybami, posledných 30 dní"
+
+#: includes/post-types.php:464
+msgid "Next scheduled run"
+msgstr "Ďalšie naplánované spustenie"
+
+#: includes/post-types.php:464
+msgid "None"
+msgstr "Žiadne"
+
+#: includes/post-types.php:465
+msgid "Rules running automatically"
+msgstr "Pravidlá spúšťané automaticky"
+
+#: includes/post-types.php:468
+msgid "of %s"
+msgstr "z %s"
+
+#: includes/post-types.php:48
+msgid "Edit Rule"
+msgstr "Upraviť pravidlo"
+
+#: includes/post-types.php:482
+msgid "No clean-up rules yet"
+msgstr "Zatiaľ žiadne pravidlá čistenia"
+
+#: includes/post-types.php:483
+msgid ""
+"Find posts with the same title or content and decide which copy to keep. "
+"Nothing is removed until you review the results."
+msgstr ""
+"Nájdite články s rovnakým názvom alebo obsahom a rozhodnite, ktorú kópiu "
+"ponechať. Nič sa neodstráni, kým neskontrolujete výsledky."
+
+#: includes/post-types.php:487 includes/post-types.php:511
+msgid "Quick scan"
+msgstr "Rýchle skenovanie"
+
+#: includes/post-types.php:488
+msgid ""
+"Checks published posts for the same title and keeps the oldest copy. You see "
+"the results first; copies go to the Trash."
+msgstr ""
+"Hľadá rovnaký názov v publikovaných článkoch a ponechá najstaršiu kópiu. "
+"Najprv uvidíte výsledky; kópie idú do koša."
+
+#: includes/post-types.php:489
+msgid "Run a quick scan"
+msgstr "Spustiť rýchle skenovanie"
+
+#: includes/post-types.php:492 includes/post-types.php:494
+msgid "Create a rule"
+msgstr "Vytvoriť pravidlo"
+
+#: includes/post-types.php:493
+msgid ""
+"Choose the post types, what counts as a duplicate, which copy stays and "
+"whether it runs on a schedule."
+msgstr ""
+"Vyberte typy obsahu, čo sa považuje za duplikát, ktorá kópia zostane a či sa "
+"pravidlo spúšťa podľa plánu."
+
+#: includes/post-types.php:51
+msgid "View Rule"
+msgstr "Zobraziť pravidlo"
+
+#: includes/post-types.php:52
+msgid "Search Rules"
+msgstr "Hľadať pravidlá"
+
+#: includes/post-types.php:53
+msgid "No rules found"
+msgstr "Nenašli sa žiadne pravidlá"
+
+#: includes/post-types.php:54
+msgid "No rules found in Trash"
+msgstr "V koši sa nenašli žiadne pravidlá"
+
+#: includes/post-types.php:56
+msgid "Duplicate Posts"
+msgstr "Duplicitné články"
+
+#: includes/post-types.php:576
+msgid "No rule ID has been supplied."
+msgstr "Nebolo zadané žiadne ID pravidla."
+
+#: includes/post-types.php:583 includes/run-campaign.php:259
+msgid "The supplied ID is not a rule."
+msgstr "Zadané ID nepatrí pravidlu."
+
+#: includes/post-types.php:598
+msgid "Automatic runs turned off for"
+msgstr "Automatické spustenia vypnuté pre"
+
+#: includes/post-types.php:604
+msgid "Automatic runs turned on for"
+msgstr "Automatické spustenia zapnuté pre"
+
+#: includes/post-types.php:607
+msgid "The schedule could not be changed. Reload the page and try again:"
+msgstr "Plán sa nepodarilo zmeniť. Znova načítajte stránku a skúste to znova:"
+
+#: includes/post-types.php:620
+msgid "History cleared for"
+msgstr "História vymazaná pre"
+
+#: includes/post-types.php:665
+msgid "Edit"
+msgstr "Upraviť"
+
+#: includes/post-types.php:667
+msgid ""
+"Clear the history of this rule? This cannot be undone. The copies in the "
+"Trash stay there."
+msgstr ""
+"Vymazať históriu tohto pravidla? Nedá sa to vrátiť späť. Kópie v koši tam "
+"zostanú."
+
+#: includes/post-types.php:667
+msgid "Clear history"
+msgstr "Vymazať históriu"
+
+#: includes/review-actions.php:168
+msgid ""
+"The database could not finish the search. Try again with fewer post types or "
+"categories, or comparing only the title."
+msgstr ""
+"Databáza nedokázala dokončiť hľadanie. Skúste to znova s menším počtom typov "
+"obsahu alebo kategórií, prípadne porovnajte iba názov."
+
+#: includes/review-actions.php:234
+msgid ""
+"This rule was made with an add-on that is not active. It removes nothing "
+"until the add-on is active again."
+msgstr ""
+"Toto pravidlo bolo vytvorené s doplnkom, ktorý nie je aktívny. Neodstráni "
+"nič, kým nebude doplnok znova aktívny."
+
+#: includes/review-actions.php:295
+msgid "Select at least one copy to clean up."
+msgstr "Vyberte aspoň jednu kópiu na vyčistenie."
+
+#: includes/review-actions.php:345
+msgid "This clean-up was stopped or has expired."
+msgstr "Toto čistenie bolo zastavené alebo jeho platnosť vypršala."
+
+#: includes/review-actions.php:349 includes/run-campaign.php:273
+msgid "This rule is running right now. Wait a moment and try again."
+msgstr "Toto pravidlo práve beží. Chvíľu počkajte a skúste to znova."
+
+#: includes/review-actions.php:366
+msgid ""
+"The database could not check which files are used by other posts. Try again "
+"in a moment."
+msgstr ""
+"Databáza nedokázala zistiť, ktoré súbory používajú iné články. O chvíľu to "
+"skúste znova."
+
+#: includes/review-actions.php:458
+msgid "“%s” restored."
+msgstr "„%s“: obnovené."
+
+#: includes/review-actions.php:502
+msgid "Scheduled"
+msgstr "Naplánované"
+
+#: includes/review-actions.php:502
+msgid "Manual"
+msgstr "Ručne"
+
+#: includes/review-actions.php:53
+msgid "Your session expired. Reload the page and try again."
+msgstr "Vaša relácia vypršala. Znova načítajte stránku a skúste to znova."
+
+#: includes/review-actions.php:68 includes/review-actions.php:523
+msgid "This rule does not exist."
+msgstr "Toto pravidlo neexistuje."
+
+#: includes/review-actions.php:92
+msgid "These results are too old. Scan again to clean up."
+msgstr "Tieto výsledky sú príliš staré. Na vyčistenie skenujte znova."
+
+#: includes/run-campaign.php:100
+msgid ""
+"-- Media kept: the post goes to the Trash, so its files are not touched."
+msgstr ""
+"-- Médiá ponechané: článok ide do koša, takže jeho súborov sa to nedotkne."
+
+#: includes/run-campaign.php:172
+msgid "-- Image %s kept: it is not in the uploads folder."
+msgstr "-- Obrázok %s ponechaný: nie je v priečinku nahraných súborov."
+
+#: includes/run-campaign.php:177
+msgid "-- Image %s kept: file not found in the uploads folder."
+msgstr ""
+"-- Obrázok %s ponechaný: súbor sa v priečinku nahraných súborov nenašiel."
+
+#: includes/run-campaign.php:190
+msgid "-- Image %s kept: another post uses it."
+msgstr "-- Obrázok %s ponechaný: používa ho iný článok."
+
+#: includes/run-campaign.php:197
+msgid "-- Image %1$s deleted (attachment %2$d)."
+msgstr "-- Obrázok %1$s zmazaný (príloha %2$d)."
+
+#: includes/run-campaign.php:204
+msgid "-- Image file %s deleted."
+msgstr "-- Súbor obrázka %s zmazaný."
+
+#: includes/run-campaign.php:229
+msgid "History cleared."
+msgstr "História vymazaná."
+
+#: includes/run-campaign.php:231
+msgid "The history could not be cleared."
+msgstr "Históriu sa nepodarilo vymazať."
+
+#: includes/run-campaign.php:30
+msgid "-- Post %d skipped: not found or protected."
+msgstr "-- Článok %d preskočený: nenašiel sa alebo je chránený."
+
+#: includes/run-campaign.php:308
+msgid "Deleting:"
+msgstr "Maže sa:"
+
+#: includes/run-campaign.php:353
+msgid "Posts to delete"
+msgstr "Články na zmazanie"
+
+#: includes/run-campaign.php:357
+msgid "Post ID"
+msgstr "ID článku"
+
+#: includes/run-campaign.php:359
+msgid "Category"
+msgstr "Kategória"
+
+#: includes/run-campaign.php:360
+msgid "Post date"
+msgstr "Dátum článku"
+
+#: includes/run-campaign.php:362
+msgid "ID of the kept post"
+msgstr "ID ponechaného článku"
+
+#: includes/run-campaign.php:363
+msgid "Date of the kept post"
+msgstr "Dátum ponechaného článku"
+
+#: includes/run-campaign.php:396
+msgid "Attached file"
+msgstr "Priložený súbor"
+
+#: includes/run-campaign.php:405
+msgid "Image in the text"
+msgstr "Obrázok v texte"
+
+#: includes/run-campaign.php:406
+msgid "(in uploads: may be deleted if no other post uses it)"
+msgstr ""
+"(v priečinku nahraných súborov: dá sa zmazať, ak ho nepoužíva iný článok)"
+
+#: includes/run-campaign.php:406
+msgid "(outside uploads: never deleted)"
+msgstr "(mimo priečinka nahraných súborov: nikdy sa nezmaže)"
+
+#: includes/run-campaign.php:418
+msgid "Custom field"
+msgstr "Vlastné pole"
+
+#: includes/run-campaign.php:425
+msgid "Open the post in a new tab"
+msgstr "Otvoriť článok na novej karte"
+
+#: includes/run-campaign.php:426
+msgid "View details"
+msgstr "Zobraziť podrobnosti"
+
+#: includes/run-campaign.php:438
+msgid "Total"
+msgstr "Spolu"
+
+#: includes/run-campaign.php:534
+msgid "Post %1$s (%2$s) could not be deleted."
+msgstr "Článok %1$s (%2$s) sa nepodarilo zmazať."
+
+#: includes/run-campaign.php:538
+msgid "\"%1$s\" (ID #%2$s) deleted."
+msgstr "\"%1$s\" (ID #%2$s): zmazané."
+
+#: includes/run-campaign.php:55
+msgid "-- Post %d skipped: it does not match the rule any more."
+msgstr "-- Článok %d preskočený: už nezodpovedá pravidlu."
+
+#: includes/run-campaign.php:565
+msgid "%s copy removed."
+msgid_plural "%s copies removed."
+msgstr[0] "%s kópia odstránená."
+msgstr[1] "%s kópie odstránené."
+msgstr[2] "%s kópií odstránených."
+
+#: includes/run-campaign.php:568 includes/run-campaign.php:571
+msgid "%s copy would be removed."
+msgid_plural "%s copies would be removed."
+msgstr[0] "%s kópia by sa odstránila."
+msgstr[1] "%s kópie by sa odstránili."
+msgstr[2] "%s kópií by sa odstránilo."
+
+#: includes/run-campaign.php:64
+msgid "-- Post %d is already in the Trash."
+msgstr "-- Článok %d už je v koši."
+
+#: includes/run-campaign.php:72
+msgid "-- Post %d skipped: the Trash is turned off on this site."
+msgstr "-- Článok %d preskočený: kôš je na tejto webovej stránke vypnutý."
+
+#: includes/run-campaign.php:86
+msgid "-- Attachment %d kept: another post uses it."
+msgstr "-- Príloha %d ponechaná: používa ju iný článok."
+
+#: includes/run-campaign.php:92
+msgid "-- Attachment %d deleted."
+msgstr "-- Príloha %d zmazaná."
+
+#: includes/settings/licenses-settings.php:107
+msgid "Enter the license key to receive updates."
+msgstr "Zadajte licenčný kľúč, aby ste dostávali aktualizácie."
+
+#: includes/settings/licenses-settings.php:110
+#: includes/settings/wpedpc_settings.php:91
+msgid "Learn more"
+msgstr "Zistiť viac"
+
+#: includes/settings/licenses-settings.php:113
+msgid "Get this extension"
+msgstr "Získať toto rozšírenie"
+
+#: includes/settings/licenses-settings.php:125
+msgid "The license key of an add-on goes here, once the add-on is active."
+msgstr "Licenčný kľúč doplnku patrí sem, keď je doplnok aktívny."
+
+#: includes/settings/licenses-settings.php:21
+msgid ""
+"Add-on for WP Delete Post Copies that also removes old posts: everything "
+"before a date, or older than a number of days, weeks, months or years."
+msgstr ""
+"Doplnok pre WP Delete Post Copies, ktorý odstraňuje aj staré články: všetko "
+"pred určitým dátumom alebo staršie ako daný počet dní, týždňov, mesiacov či "
+"rokov."
+
+#: includes/settings/licenses-settings.php:93
+msgid "WP Delete Post Copies PRO"
+msgstr "WP Delete Post Copies PRO"
+
+#: includes/settings/licenses-settings.php:99
+msgid "Installed"
+msgstr "Nainštalované"
+
+#: includes/settings/wpedpc_settings.php:119
+msgid "The link has expired. Go back, reload the page and try again."
+msgstr ""
+"Platnosť odkazu vypršala. Vráťte sa, znova načítajte stránku a skúste to "
+"znova."
+
+#: includes/settings/wpedpc_settings.php:133
+#: includes/settings/wpedpc_settings.php:138
+msgid "Settings saved."
+msgstr "Nastavenia uložené."
+
+#: includes/settings/wpedpc_settings.php:29
+msgid "Posts no rule may touch"
+msgstr "Články, ktorých sa nesmie dotknúť žiadne pravidlo"
+
+#: includes/settings/wpedpc_settings.php:30
+msgid ""
+"Use this for pages and posts that must never be removed, like your home page "
+"or legal notices."
+msgstr ""
+"Použite to pre stránky a články, ktoré sa nesmú nikdy odstrániť, napríklad "
+"domovská stránka alebo právne informácie."
+
+#: includes/settings/wpedpc_settings.php:52
+msgid ""
+"Always protected, without adding them here: %s (front page, posts page, "
+"privacy policy and shop pages)."
+msgstr ""
+"Vždy chránené, bez toho, aby ste ich sem pridávali: %s (úvodná stránka, "
+"stránka s článkami, ochrana osobných údajov a stránky obchodu)."
+
+#: includes/settings/wpedpc_settings.php:54
+msgid ""
+"The front page, the posts page and the privacy policy page are always "
+"protected, once they are set in Settings › Reading and Settings › Privacy."
+msgstr ""
+"Úvodná stránka, stránka s článkami a stránka s ochranou osobných údajov sú "
+"vždy chránené, keď sú nastavené v Nastavenia › Čítanie a Nastavenia › "
+"Súkromie."
+
+#: includes/settings/wpedpc_settings.php:67
+msgid "When the plugin is deleted"
+msgstr "Keď sa plugin zmaže"
+
+#: includes/settings/wpedpc_settings.php:68
+msgid "Deactivating the plugin always keeps your rules and history."
+msgstr "Deaktivácia pluginu vždy zachová vaše pravidlá a históriu."
+
+#: includes/settings/wpedpc_settings.php:73
+msgid "Delete all rules, history and settings"
+msgstr "Zmazať všetky pravidlá, históriu a nastavenia"
+
+#: includes/settings/wpedpc_settings.php:75
+msgid ""
+"Takes effect only when you delete the plugin from the Plugins screen. "
+"Nothing is removed when you save this page."
+msgstr ""
+"Platí iba vtedy, keď plugin zmažete na obrazovke Pluginy. Uložením tejto "
+"stránky sa nič neodstráni."
+
+#: includes/settings/wpedpc_settings.php:82
+msgid "Save Changes"
+msgstr "Uložiť zmeny"
+
+#: includes/settings/wpedpc_settings.php:86
+msgid "PRO add-on"
+msgstr "Doplnok PRO"
+
+#: includes/settings/wpedpc_settings.php:88
+msgid "Delete posts by date"
+msgstr "Mazanie článkov podľa dátumu"
+
+#: includes/settings/wpedpc_settings.php:89
+msgid ""
+"The PRO add-on adds rules for old posts: remove what was published or last "
+"edited before a date, or keep only the last few months."
+msgstr ""
+"Doplnok PRO pridáva pravidlá pre staré články: odstráňte to, čo bolo "
+"publikované alebo naposledy upravené pred určitým dátumom, alebo ponechajte "
+"iba posledných niekoľko mesiacov."
+
+#. translators: %s: link to the reviews page.
+#: includes/settings/wpedpc_settings.php:98
+msgid "Does this plugin help you? %s"
+msgstr "Pomáha vám tento plugin? %s"
+
+#: includes/settings/wpedpc_settings.php:99
+msgid "Leave a review on WordPress.org"
+msgstr "Napíšte recenziu na WordPress.org"
+
+#: includes/update-gate.php:104
+msgid ""
+"Update WP Delete Post Copies to %s first. The PRO update becomes available "
+"right after."
+msgstr ""
+"Najprv aktualizujte WP Delete Post Copies na verziu %s. Aktualizácia PRO "
+"bude dostupná hneď potom."

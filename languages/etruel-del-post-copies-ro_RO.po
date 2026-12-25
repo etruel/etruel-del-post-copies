@@ -1,0 +1,2625 @@
+# Copyright (C) 2026 etruel Developments
+# This file is distributed under the same license as the WP Delete Post Copies plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Delete Post Copies 7.0.0\n"
+"Report-Msgid-Bugs-To: https://etruel.com/my-account/support/\n"
+"POT-Creation-Date: 2026-12-25 23:35+0000\n"
+"PO-Revision-Date: 2026-12-25 23:35+0000\n"
+"Last-Translator: Etruel Developments <translations@etruel.com>\n"
+"Language-Team: Etruel Developments <translations@etruel.com>\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2);\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_x:1,2c;_ex:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c\n"
+"X-Poedit-Basepath: ..\n"
+"X-Textdomain-Support: yes\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: lang\n"
+"X-Poedit-SearchPathExcluded-1: tools\n"
+"X-Domain: etruel-del-post-copies\n"
+
+#: edel-post-copies.php:168 edel-post-copies.php:169 edel-post-copies.php:245 includes/meta-boxes-campaign.php:741 includes/post-types.php:394 includes/post-types.php:666
+msgid "History"
+msgstr "Istoric"
+
+#: edel-post-copies.php:177 edel-post-copies.php:178 includes/meta-boxes-campaign.php:1080 includes/settings/display-settings.php:22 includes/settings/display-settings.php:40
+msgid "Settings"
+msgstr "Setări"
+
+#: edel-post-copies.php:188
+msgid "Every Five Minutes"
+msgstr "La fiecare cinci minute"
+
+#: edel-post-copies.php:246
+msgid "Download CSV"
+msgstr "Descarcă CSV"
+
+#: edel-post-copies.php:248
+msgid "Every run of every rule. Copies still in the Trash can be restored from here."
+msgstr "Toate rulările tuturor regulilor. Copiile care sunt încă la gunoi pot fi restaurate de aici."
+
+#: edel-post-copies.php:250
+msgid "Filter by rule"
+msgstr "Filtrează după regulă"
+
+#: edel-post-copies.php:252
+msgid "All rules"
+msgstr "Toate regulile"
+
+#: edel-post-copies.php:257
+msgid "Filter by result"
+msgstr "Filtrează după rezultat"
+
+#: edel-post-copies.php:259
+msgid "All results"
+msgstr "Toate rezultatele"
+
+#: edel-post-copies.php:260 includes/meta-boxes-campaign.php:344 includes/post-types.php:354
+msgid "Completed"
+msgstr "Finalizată"
+
+#: edel-post-copies.php:261 includes/meta-boxes-campaign.php:345
+msgid "Nothing to clean up"
+msgstr "Nimic de curățat"
+
+#: edel-post-copies.php:262 includes/meta-boxes-campaign.php:346 includes/post-types.php:352
+msgid "Stopped"
+msgstr "Oprită"
+
+#: edel-post-copies.php:263
+msgid "With errors"
+msgstr "Cu erori"
+
+#: edel-post-copies.php:278
+msgid "- WordPress 6.2 or higher needed!"
+msgstr "- Este necesar WordPress 6.2 sau mai nou!"
+
+#: edel-post-copies.php:282
+msgid "- PHP 7.4 or higher needed!"
+msgstr "- Este necesar PHP 7.4 sau mai nou!"
+
+#: edel-post-copies.php:68 edel-post-copies.php:73
+msgid "Cheatin&#8217; huh?"
+msgstr "Trișezi, nu?"
+
+#: includes/admin-footer.php:28
+msgid "Thank you for using <a href=\"%1$s\" target=\"_blank\">WP Delete Post Copies</a>! Please <a href=\"%2$s\" target=\"_blank\">rate us</a> on <a href=\"%2$s\" target=\"_blank\">WordPress.org</a>"
+msgstr "Îți mulțumim că folosești <a href=\"%1$s\" target=\"_blank\">WP Delete Post Copies</a>! Te rog <a href=\"%2$s\" target=\"_blank\">evaluează-ne</a> pe <a href=\"%2$s\" target=\"_blank\">WordPress.org</a>"
+
+#: includes/class-wpedpc-campaign.php:242
+msgid "Can't get property %s"
+msgstr "Nu pot obține proprietatea %s"
+
+#: includes/class-wpedpc-campaign.php:263 includes/post-types.php:49
+msgid "New Rule"
+msgstr "Regulă nouă"
+
+#: includes/class-wpedpc-cleaner.php:271
+msgid "This post is not in the Trash any more."
+msgstr "Acest articol nu mai este la gunoi."
+
+#: includes/class-wpedpc-cleaner.php:274
+msgid "This post was not moved to the Trash by Duplicate Posts."
+msgstr "Acest articol nu a fost aruncat la gunoi de Duplicate Posts."
+
+#: includes/class-wpedpc-cleaner.php:277
+msgid "You are not allowed to restore this post."
+msgstr "Nu ai voie să restaurezi acest articol."
+
+#: includes/class-wpedpc-cleaner.php:284
+msgid "The post could not be restored."
+msgstr "Articolul nu a putut fi restaurat."
+
+#: includes/class-wpedpc-finder.php:32
+msgid "The oldest post"
+msgstr "Cel mai vechi articol"
+
+#: includes/class-wpedpc-finder.php:33
+msgid "The newest post"
+msgstr "Cel mai nou articol"
+
+#: includes/class-wpedpc-finder.php:34
+msgid "The most recently edited post"
+msgstr "Articolul editat cel mai recent"
+
+#: includes/class-wpedpc-finder.php:35
+msgid "The post with most comments"
+msgstr "Articolul cu cele mai multe comentarii"
+
+#: includes/class-wpedpc-finder.php:36
+msgid "The post with a featured image"
+msgstr "Articolul cu imagine reprezentativă"
+
+#: includes/class-wpedpc-finder.php:64
+msgid "Duplicate posts"
+msgstr "Articole duplicate"
+
+#: includes/class-wpedpc-finder.php:65
+msgid "Posts with the same title or content. One post of each group is kept."
+msgstr "Articole cu același titlu sau conținut. Este păstrat un articol din fiecare grup."
+
+#: includes/class-wpedpc-help.php:125
+msgid "Example:"
+msgstr "Exemplu:"
+
+#: includes/class-wpedpc-help.php:130
+msgid "Tip:"
+msgstr "Sfat:"
+
+#: includes/class-wpedpc-help.php:136
+msgid "Start here"
+msgstr "Începe aici"
+
+#: includes/class-wpedpc-help.php:137
+msgid "This plugin finds posts that are repeated on your site and removes the extra copies. You keep one, the others go away."
+msgstr "Acest modul găsește articolele care se repetă pe site-ul tău și înlătură copiile în plus. Tu păstrezi unul, celelalte dispar."
+
+#: includes/class-wpedpc-help.php:138
+msgid "You tell it what to look for with a “rule”. A rule is a short list of instructions, like a note you leave for the plugin: “look at my posts, find the ones with the same title, keep the oldest one and move the rest to the Trash”."
+msgstr "Îi spui ce să caute printr-o „regulă”. O regulă este o listă scurtă de instrucțiuni, ca un bilet pe care îl lași modulului: „uită-te la articolele mele, găsește-le pe cele cu același titlu, păstrează-l pe cel mai vechi și aruncă restul la gunoi”."
+
+#: includes/class-wpedpc-help.php:139
+msgid "Your first clean-up in 4 steps"
+msgstr "Prima ta curățare în 4 pași"
+
+#: includes/class-wpedpc-help.php:141
+msgid "Click “Add New Rule” at the top of this page."
+msgstr "Dă clic pe „Adaugă o regulă nouă” în partea de sus a acestei pagini."
+
+#: includes/class-wpedpc-help.php:142
+msgid "Give it a name you will recognize, for example “Repeated news from feeds”. Leave the other options as they are: they are the safest ones."
+msgstr "Dă-i un nume pe care îl vei recunoaște, de exemplu „Știri repetate din fluxuri”. Lasă celelalte opțiuni așa cum sunt: sunt cele mai sigure."
+
+#: includes/class-wpedpc-help.php:143
+msgid "Click “Scan”. Nothing is removed yet: you only see a list of what the rule found."
+msgstr "Dă clic pe „Scanează”. Încă nu este înlăturat nimic: vezi doar o listă cu ce a găsit regula."
+
+#: includes/class-wpedpc-help.php:144
+msgid "Look at the list. If it looks right, go to step 3 and click the clean-up button. The copies go to the Trash, so you can get them back."
+msgstr "Uită-te la listă. Dacă arată bine, mergi la pasul 3 și dă clic pe butonul de curățare. Copiile ajung la gunoi, deci le poți recupera."
+
+#: includes/class-wpedpc-help.php:146
+msgid "You import news with a feed and the same story arrives three times. A rule that compares titles finds those three posts, keeps one and moves the other two to the Trash."
+msgstr "Imporți știri cu un flux și aceeași știre ajunge de trei ori. O regulă care compară titlurile găsește cele trei articole, păstrează unul și le aruncă pe celelalte două la gunoi."
+
+#: includes/class-wpedpc-help.php:151
+msgid "This list"
+msgstr "Această listă"
+
+#: includes/class-wpedpc-help.php:152
+msgid "Each row is one rule. The columns tell you, at a glance, what each rule does:"
+msgstr "Fiecare rând este o regulă. Coloanele îți spun, dintr-o privire, ce face fiecare regulă:"
+
+#: includes/class-wpedpc-help.php:154
+msgid "Schedule:"
+msgstr "Program:"
+
+#: includes/class-wpedpc-help.php:154
+msgid "the On/Off switch. On means the rule runs by itself at the times you chose. Off means it only runs when you start it."
+msgstr "comutatorul Pornit/Oprit. Pornit înseamnă că regula rulează singură la orele alese de tine. Oprit înseamnă că rulează doar când o pornești tu."
+
+#: includes/class-wpedpc-help.php:155
+msgid "Name:"
+msgstr "Nume:"
+
+#: includes/class-wpedpc-help.php:155
+msgid "click it to open the rule and change it."
+msgstr "dă clic pe el ca să deschizi regula și să o modifici."
+
+#: includes/class-wpedpc-help.php:156
+msgid "Actions:"
+msgstr "Acțiuni:"
+
+#: includes/class-wpedpc-help.php:156
+msgid "“Scan” checks the rule right here, under its row. “History” shows what the rule removed before."
+msgstr "„Scanează” verifică regula chiar aici, sub rândul ei. „Istoric” arată ce a înlăturat regula până acum."
+
+#: includes/class-wpedpc-help.php:157
+msgid "Compares:"
+msgstr "Compară:"
+
+#: includes/class-wpedpc-help.php:157
+msgid "what makes two posts “the same” (title, content or both) and which copy is kept."
+msgstr "ce face ca două articole să fie „la fel” (titlul, conținutul sau ambele) și ce copie este păstrată."
+
+#: includes/class-wpedpc-help.php:158
+msgid "Looks in:"
+msgstr "Caută în:"
+
+#: includes/class-wpedpc-help.php:158
+msgid "which kind of content the rule checks (posts, pages…) and in which state (published, draft…)."
+msgstr "ce fel de conținut verifică regula (articole, pagini…) și în ce stare (publicat, ciornă…)."
+
+#: includes/class-wpedpc-help.php:159
+msgid "Copies go to:"
+msgstr "Copiile ajung:"
+
+#: includes/class-wpedpc-help.php:159
+msgid "“Trash” (you can undo it) or “Deleted permanently” (red: it cannot be undone)."
+msgstr "„La gunoi” (poți reveni) sau „Șterse definitiv” (cu roșu: nu se poate reveni)."
+
+#: includes/class-wpedpc-help.php:160
+msgid "Last run:"
+msgstr "Ultima rulare:"
+
+#: includes/class-wpedpc-help.php:160
+msgid "how the last clean-up went. Click the colored label to see what it removed."
+msgstr "cum a decurs ultima curățare. Dă clic pe eticheta colorată ca să vezi ce a înlăturat."
+
+#: includes/class-wpedpc-help.php:161
+msgid "Next run:"
+msgstr "Următoarea rulare:"
+
+#: includes/class-wpedpc-help.php:161
+msgid "when the rule will run by itself, if its switch is On."
+msgstr "când va rula regula singură, dacă are comutatorul Pornit."
+
+#: includes/class-wpedpc-help.php:163
+msgid "The boxes at the top add up every rule: how many copies were removed in the last 30 days, runs with errors, the next automatic run and how many rules are switched On."
+msgstr "Casetele din partea de sus adună toate regulile: câte copii au fost înlăturate în ultimele 30 de zile, rulările cu erori, următoarea rulare automată și câte reguli sunt pornite."
+
+#: includes/class-wpedpc-help.php:164
+msgid "To check several rules at once, tick their boxes, choose “Scan” in “Bulk actions” and click “Apply”."
+msgstr "Ca să verifici mai multe reguli deodată, bifează-le, alege „Scanează” în „Acțiuni în masă” și dă clic pe „Aplică”."
+
+#: includes/class-wpedpc-help.php:169
+msgid "Scan from the list"
+msgstr "Scanează din listă"
+
+#: includes/class-wpedpc-help.php:170
+msgid "The blue “Scan” button opens a small box under the rule. It tells you how many posts the rule would remove right now, without removing anything."
+msgstr "Butonul albastru „Scanează” deschide o casetă mică sub regulă. Îți spune câte articole ar înlătura regula acum, fără să înlăture nimic."
+
+#: includes/class-wpedpc-help.php:171
+msgid "In that box you can:"
+msgstr "În acea casetă poți:"
+
+#: includes/class-wpedpc-help.php:173 includes/class-wpedpc-help.php:203 includes/class-wpedpc-help.php:218
+msgid "Clean up:"
+msgstr "Curăță:"
+
+#: includes/class-wpedpc-help.php:173
+msgid "the first button does what the rule says. If the rule deletes permanently, the button is red and you must type the number of posts to confirm."
+msgstr "primul buton face ce spune regula. Dacă regula șterge definitiv, butonul este roșu și trebuie să scrii numărul de articole pentru confirmare."
+
+#: includes/class-wpedpc-help.php:174
+msgid "See the list:"
+msgstr "Vezi lista:"
+
+#: includes/class-wpedpc-help.php:174
+msgid "opens a window with every post that would go, so you can read it before deciding."
+msgstr "deschide o fereastră cu toate articolele care ar dispărea, ca să o poți citi înainte să decizi."
+
+#: includes/class-wpedpc-help.php:175
+msgid "Review and choose in the editor:"
+msgstr "Verifică și alege în editor:"
+
+#: includes/class-wpedpc-help.php:175
+msgid "opens the rule at step 2, where you can untick posts or choose another copy to keep."
+msgstr "deschide regula la pasul 2, unde poți debifa articole sau alege altă copie de păstrat."
+
+#: includes/class-wpedpc-help.php:177
+msgid "The box says “3 copies would be removed from 2 groups. The copies go to the Trash.” You click “See the list”, check the titles, close the window and click “Move 3 copies to Trash”. A green check tells you it is done."
+msgstr "Caseta spune „3 copii din 2 grupuri ar fi înlăturate. Copiile ajung la gunoi.” Dai clic pe „Vezi lista”, verifici titlurile, închizi fereastra și dai clic pe „Aruncă 3 copii la gunoi”. O bifă verde îți spune că s-a terminat."
+
+#: includes/class-wpedpc-help.php:178
+msgid "If you want to keep one of those posts, do not clean up from the list: use “Review and choose in the editor”. The list always removes everything the rule found."
+msgstr "Dacă vrei să păstrezi unul dintre acele articole, nu curăța din listă: folosește „Verifică și alege în editor”. Lista înlătură întotdeauna tot ce a găsit regula."
+
+#: includes/class-wpedpc-help.php:183
+msgid "Stay safe"
+msgstr "Lucrează în siguranță"
+
+#: includes/class-wpedpc-help.php:184
+msgid "The plugin is careful, but these habits keep you out of trouble:"
+msgstr "Modulul este atent, dar aceste obiceiuri te feresc de probleme:"
+
+#: includes/class-wpedpc-help.php:186
+msgid "Use “Move to Trash”. If something goes wrong, you get the posts back from the Trash or from History. WordPress empties the Trash after 30 days."
+msgstr "Folosește „Aruncă la gunoi”. Dacă ceva nu merge bine, recuperezi articolele de la gunoi sau din istoric. WordPress golește gunoiul după 30 de zile."
+
+#: includes/class-wpedpc-help.php:187
+msgid "Always look at the list (Scan) before cleaning up, above all the first time you use a rule."
+msgstr "Uită-te întotdeauna la listă („Scanează”) înainte să cureți, mai ales prima dată când folosești o regulă."
+
+#: includes/class-wpedpc-help.php:188
+msgid "Make a backup of your site before a big clean-up, above all with “Delete permanently”."
+msgstr "Fă o copie de siguranță a site-ului înainte de o curățare mare, mai ales cu „Șterge definitiv”."
+
+#: includes/class-wpedpc-help.php:189
+msgid "Protect the posts that must never go: in the rule (“Never touch these posts”) or for every rule in Settings."
+msgstr "Protejează articolele care nu trebuie să dispară niciodată: în regulă („Nu atinge niciodată aceste articole”) sau pentru toate regulile, în setări."
+
+#: includes/class-wpedpc-help.php:191
+msgid "The plugin never touches: your front page, your posts page, your privacy policy page, the posts you protect, posts already in the Trash, and the copy that is kept in each group."
+msgstr "Modulul nu atinge niciodată: pagina din față, pagina cu articole, pagina cu politica de confidențialitate, articolele pe care le protejezi, articolele care sunt deja la gunoi și copia păstrată în fiecare grup."
+
+#: includes/class-wpedpc-help.php:192
+msgid "Your “Contact” page has the same title as an old draft. Add “Contact” to the protected posts in Settings and no rule will ever remove it."
+msgstr "Pagina ta „Contact” are același titlu ca o ciornă veche. Adaugă „Contact” la articolele protejate din setări și nicio regulă nu o va înlătura vreodată."
+
+#: includes/class-wpedpc-help.php:197
+msgid "Words used here"
+msgstr "Cuvinte folosite aici"
+
+#: includes/class-wpedpc-help.php:199
+msgid "Rule:"
+msgstr "Regulă:"
+
+#: includes/class-wpedpc-help.php:199
+msgid "your instructions: what to compare, where to look and what to do with the copies."
+msgstr "instrucțiunile tale: ce să compare, unde să caute și ce să facă cu copiile."
+
+#: includes/class-wpedpc-help.php:200
+msgid "Copy (or duplicate):"
+msgstr "Copie (sau duplicat):"
+
+#: includes/class-wpedpc-help.php:200
+msgid "a post that is the same as another one, by title, by content or by both."
+msgstr "un articol care este la fel ca altul, după titlu, după conținut sau după ambele."
+
+#: includes/class-wpedpc-help.php:201
+msgid "Group:"
+msgstr "Grup:"
+
+#: includes/class-wpedpc-help.php:201
+msgid "all the posts that are the same as each other. One stays, the rest are copies."
+msgstr "toate articolele care sunt la fel între ele. Unul rămâne, restul sunt copii."
+
+#: includes/class-wpedpc-help.php:202
+msgid "Scan:"
+msgstr "Scanează:"
+
+#: includes/class-wpedpc-help.php:202
+msgid "look for copies and show them. It never removes anything."
+msgstr "caută copii și le arată. Nu înlătură niciodată nimic."
+
+#: includes/class-wpedpc-help.php:203
+msgid "remove the copies: to the Trash or permanently, as the rule says."
+msgstr "înlătură copiile: la gunoi sau definitiv, după cum spune regula."
+
+#: includes/class-wpedpc-help.php:204
+msgid "Run:"
+msgstr "Rulare:"
+
+#: includes/class-wpedpc-help.php:204
+msgid "one clean-up, started by you (Manual) or by the schedule (Scheduled)."
+msgstr "o curățare, pornită de tine (Manual) sau de program (Programat)."
+
+#: includes/class-wpedpc-help.php:205
+msgid "Trash:"
+msgstr "Gunoi:"
+
+#: includes/class-wpedpc-help.php:205
+msgid "the WordPress recycle bin. Posts there can be restored."
+msgstr "coșul de gunoi din WordPress. Articolele de acolo pot fi restaurate."
+
+#: includes/class-wpedpc-help.php:213
+msgid "The 3 steps"
+msgstr "Cei 3 pași"
+
+#: includes/class-wpedpc-help.php:214
+msgid "A rule is made in three steps. You can go back to any step at any time with the numbers at the top."
+msgstr "O regulă se face în trei pași. Poți reveni la orice pas, oricând, cu numerele din partea de sus."
+
+#: includes/class-wpedpc-help.php:216
+msgid "What to compare:"
+msgstr "Ce se compară:"
+
+#: includes/class-wpedpc-help.php:216
+msgid "you choose what makes two posts “the same”, where to look, which copy stays and what happens to the others. Click “Save” to keep the rule, or “Scan” to save it and see the results."
+msgstr "alegi ce face ca două articole să fie „la fel”, unde să caute, ce copie rămâne și ce se întâmplă cu celelalte. Dă clic pe „Salvează” ca să păstrezi regula sau pe „Scanează” ca să o salvezi și să vezi rezultatele."
+
+#: includes/class-wpedpc-help.php:217
+msgid "Review:"
+msgstr "Verifică:"
+
+#: includes/class-wpedpc-help.php:217
+msgid "the list of what was found. Nothing has been removed yet. Here you can untick posts, keep a different copy or skip one."
+msgstr "lista cu ce a fost găsit. Încă nu a fost înlăturat nimic. Aici poți debifa articole, păstra altă copie sau omite una."
+
+#: includes/class-wpedpc-help.php:218
+msgid "a summary and the button that removes the selected posts right away."
+msgstr "un rezumat și butonul care înlătură imediat articolele selectate."
+
+#: includes/class-wpedpc-help.php:220
+msgid "If the rule has a schedule, you do not have to clean up now: “Save and close” saves the rule and goes back to the list, and the next automatic run does the work."
+msgstr "Dacă regula are un program, nu trebuie să cureți acum: „Salvează și închide” salvează regula și revine la listă, iar următoarea rulare automată face treaba."
+
+#: includes/class-wpedpc-help.php:221
+msgid "You create “Repeated news”, compare by title, click “Scan”, see 12 copies in 5 groups, untick one you want to keep, go to step 3 and click “Move 11 copies to Trash”."
+msgstr "Creezi „Știri repetate”, compari după titlu, dai clic pe „Scanează”, vezi 12 copii în 5 grupuri, debifezi una pe care vrei să o păstrezi, mergi la pasul 3 și dai clic pe „Aruncă 11 copii la gunoi”."
+
+#: includes/class-wpedpc-help.php:226
+msgid "First choose what the rule removes. Without add-ons, it removes duplicate posts. With WP Delete Post Copies PRO you can also choose “Old posts”, which removes posts older than a date."
+msgstr "Mai întâi alege ce înlătură regula. Fără suplimente, înlătură articolele duplicate. Cu WP Delete Post Copies PRO poți alege și „Articole vechi”, care înlătură articolele mai vechi decât o dată."
+
+#: includes/class-wpedpc-help.php:227 includes/meta-boxes-campaign.php:804
+msgid "What counts as a duplicate"
+msgstr "Ce se consideră duplicat"
+
+#: includes/class-wpedpc-help.php:229
+msgid "Same title:"
+msgstr "Același titlu:"
+
+#: includes/class-wpedpc-help.php:229
+msgid "posts with exactly the same title, even if the text is different. The most common choice for feeds."
+msgstr "articole cu exact același titlu, chiar dacă textul este diferit. Cea mai obișnuită alegere pentru fluxuri."
+
+#: includes/class-wpedpc-help.php:230
+msgid "Same content:"
+msgstr "Același conținut:"
+
+#: includes/class-wpedpc-help.php:230
+msgid "posts with exactly the same text, even if the titles are different."
+msgstr "articole cu exact același text, chiar dacă titlurile sunt diferite."
+
+#: includes/class-wpedpc-help.php:231
+msgid "Same title and content:"
+msgstr "Același titlu și conținut:"
+
+#: includes/class-wpedpc-help.php:231
+msgid "only exact copies. The safest choice: it finds fewer posts, but never two different posts."
+msgstr "doar copii exacte. Cea mai sigură alegere: găsește mai puține articole, dar niciodată două articole diferite."
+
+#: includes/class-wpedpc-help.php:233
+msgid "“Ignore capitalization and extra spaces” treats “Big News” and “big  news ” as the same title."
+msgstr "„Ignoră majusculele și spațiile în plus” tratează „Știre Mare” și „știre  mare ” ca pe același titlu."
+
+#: includes/class-wpedpc-help.php:234
+msgid "“Rain in Madrid” (Monday) and “Rain in Madrid” (Tuesday) with different text: “Same title” finds them, “Same title and content” does not."
+msgstr "„Ploaie la Madrid” (luni) și „Ploaie la Madrid” (marți) cu text diferit: „Același titlu” le găsește, „Același titlu și conținut” nu."
+
+#: includes/class-wpedpc-help.php:235 includes/meta-boxes-campaign.php:748
+msgid "What to compare"
+msgstr "Ce se compară"
+
+#: includes/class-wpedpc-help.php:239 includes/meta-boxes-campaign.php:826
+msgid "Which copy stays"
+msgstr "Ce copie rămâne"
+
+#: includes/class-wpedpc-help.php:240
+msgid "In each group, one post stays and the others are removed. You choose which one stays:"
+msgstr "În fiecare grup rămâne un articol, iar celelalte sunt înlăturate. Tu alegi care rămâne:"
+
+#: includes/class-wpedpc-help.php:242
+msgid "The oldest post:"
+msgstr "Cel mai vechi articol:"
+
+#: includes/class-wpedpc-help.php:242
+msgid "the first one published. Good to keep the original link that Google already knows."
+msgstr "primul publicat. Bun pentru a păstra legătura originală pe care Google o cunoaște deja."
+
+#: includes/class-wpedpc-help.php:243
+msgid "The newest post:"
+msgstr "Cel mai nou articol:"
+
+#: includes/class-wpedpc-help.php:243
+msgid "the last one published."
+msgstr "ultimul publicat."
+
+#: includes/class-wpedpc-help.php:244
+msgid "The most recently edited post:"
+msgstr "Articolul editat cel mai recent:"
+
+#: includes/class-wpedpc-help.php:244
+msgid "the one someone changed last, probably the most up to date."
+msgstr "cel modificat ultimul de cineva, probabil cel mai actualizat."
+
+#: includes/class-wpedpc-help.php:245
+msgid "The post with most comments:"
+msgstr "Articolul cu cele mai multe comentarii:"
+
+#: includes/class-wpedpc-help.php:245
+msgid "so you do not lose the conversation."
+msgstr "ca să nu pierzi conversația."
+
+#: includes/class-wpedpc-help.php:246
+msgid "The post with a featured image:"
+msgstr "Articolul cu imagine reprezentativă:"
+
+#: includes/class-wpedpc-help.php:246
+msgid "keeps the copy that has a picture."
+msgstr "păstrează copia care are o imagine."
+
+#: includes/class-wpedpc-help.php:248
+msgid "Three copies of “Summer sale”: one from May with 8 comments, two from June without comments. With “The post with most comments”, the May post stays and the two June posts go."
+msgstr "Trei copii ale articolului „Reduceri de vară”: una din mai cu 8 comentarii și două din iunie fără comentarii. Cu „Articolul cu cele mai multe comentarii”, rămâne cel din mai, iar cele două din iunie dispar."
+
+#: includes/class-wpedpc-help.php:249
+msgid "In step 2 you can still choose another copy in any group with “Keep this one”."
+msgstr "La pasul 2 poți alege în continuare altă copie în orice grup cu „Păstrează-l pe acesta”."
+
+#: includes/class-wpedpc-help.php:254 includes/meta-boxes-campaign.php:796
+msgid "Where to look"
+msgstr "Unde se caută"
+
+#: includes/class-wpedpc-help.php:256
+msgid "Post types:"
+msgstr "Tipuri de articole:"
+
+#: includes/class-wpedpc-help.php:256
+msgid "posts, pages, products… The number next to each one is how many are published. Internal types are hidden behind “Show internal types” because you rarely need them."
+msgstr "articole, pagini, produse… Numărul de lângă fiecare arată câte sunt publicate. Tipurile interne sunt ascunse în spatele opțiunii „Arată tipurile interne”, pentru că rareori ai nevoie de ele."
+
+#: includes/class-wpedpc-help.php:257
+msgid "Statuses:"
+msgstr "Stări:"
+
+#: includes/class-wpedpc-help.php:257
+msgid "published, drafts, scheduled, pending or private. Only posts in the ticked statuses are checked."
+msgstr "publicate, ciorne, programate, în așteptare sau private. Sunt verificate doar articolele cu stările bifate."
+
+#: includes/class-wpedpc-help.php:258
+msgid "Categories:"
+msgstr "Categorii:"
+
+#: includes/class-wpedpc-help.php:258
+msgid "“All categories” or only some. With “only some”, a post must be in one of them to be checked."
+msgstr "„Toate categoriile” sau doar unele. Cu doar unele, un articol trebuie să fie în una dintre ele ca să fie verificat."
+
+#: includes/class-wpedpc-help.php:259
+msgid "Never touch these posts:"
+msgstr "Nu atinge niciodată aceste articole:"
+
+#: includes/class-wpedpc-help.php:259
+msgid "type a title and pick the post. This rule will never remove it."
+msgstr "scrie un titlu și alege articolul. Această regulă nu îl va înlătura niciodată."
+
+#: includes/class-wpedpc-help.php:261
+msgid "Your feeds only write in the “News” category. Choose “only some categories” and tick “News”: the rule will not look at the rest of your blog."
+msgstr "Fluxurile tale scriu doar în categoria „Știri”. Alege „Doar articolele din aceste categorii” și bifează „Știri”: regula nu se va uita la restul blogului."
+
+#: includes/class-wpedpc-help.php:266
+msgid "Trash or delete"
+msgstr "Gunoi sau ștergere"
+
+#: includes/class-wpedpc-help.php:268
+msgid "Move to Trash (recommended):"
+msgstr "Aruncă la gunoi (recomandat):"
+
+#: includes/class-wpedpc-help.php:268
+msgid "the copies go to the WordPress Trash. You can restore them from there or from History for 30 days."
+msgstr "copiile ajung la gunoiul din WordPress. Le poți restaura de acolo sau din istoric timp de 30 de zile."
+
+#: includes/class-wpedpc-help.php:269
+msgid "Delete permanently:"
+msgstr "Șterge definitiv:"
+
+#: includes/class-wpedpc-help.php:269
+msgid "the copies, their comments and their custom fields are erased at once. There is no way back."
+msgstr "copiile, comentariile și câmpurile lor personalizate sunt șterse imediat. Nu există cale de întoarcere."
+
+#: includes/class-wpedpc-help.php:271 includes/meta-boxes-campaign.php:858
+msgid "Attached files"
+msgstr "Fișiere atașate"
+
+#: includes/class-wpedpc-help.php:272
+msgid "Only with “Delete permanently” you can also delete the files (images, PDFs…) attached to the removed copies. A file that another post still uses is never deleted, and History tells you which files went and which stayed."
+msgstr "Doar cu „Șterge definitiv” poți șterge și fișierele (imagini, PDF-uri…) atașate la copiile înlăturate. Un fișier folosit încă de alt articol nu este șters niciodată, iar istoricul îți spune ce fișiere au dispărut și care au rămas."
+
+#: includes/class-wpedpc-help.php:273
+msgid "“Advanced” can also delete images found inside the text of the removed copies, only if they are in your uploads folder and nobody else uses them."
+msgstr "„Avansat” poate șterge și imaginile găsite în textul copiilor înlăturate, doar dacă sunt în dosarul tău de încărcări și nu le mai folosește nimeni."
+
+#: includes/class-wpedpc-help.php:274
+msgid "A copy has photo.jpg attached and the kept post uses logo.png, which the copy also shows. With “Delete files attached only to the removed posts”, photo.jpg is deleted and logo.png stays."
+msgstr "O copie are atașat foto.jpg, iar articolul păstrat folosește logo.png, pe care îl arată și copia. Cu „Șterge fișierele atașate doar la articolele înlăturate”, foto.jpg este șters, iar logo.png rămâne."
+
+#: includes/class-wpedpc-help.php:279 includes/meta-boxes-campaign.php:1102
+msgid "Run automatically"
+msgstr "Rulează automat"
+
+#: includes/class-wpedpc-help.php:280
+msgid "Switch on “Run automatically” and choose when. The preview under the options shows, in words, when the next runs will be."
+msgstr "Pornește „Rulează automat” și alege când. Previzualizarea de sub opțiuni arată, în cuvinte, când vor fi următoarele rulări."
+
+#: includes/class-wpedpc-help.php:282
+msgid "At regular intervals:"
+msgstr "La intervale regulate:"
+
+#: includes/class-wpedpc-help.php:282
+msgid "for example every 30 minutes or every 6 hours."
+msgstr "de exemplu la fiecare 30 de minute sau la fiecare 6 ore."
+
+#: includes/class-wpedpc-help.php:283
+msgid "On certain days of the week:"
+msgstr "În anumite zile ale săptămânii:"
+
+#: includes/class-wpedpc-help.php:283
+msgid "tick the days and add up to 4 times. Example: Monday to Friday at 03:00."
+msgstr "bifează zilele și adaugă până la 4 ore. Exemplu: de luni până vineri la 03:00."
+
+#: includes/class-wpedpc-help.php:284
+msgid "Once a month:"
+msgstr "O dată pe lună:"
+
+#: includes/class-wpedpc-help.php:284
+msgid "a day of the month and a time. Example: day 1 at 02:30."
+msgstr "o zi a lunii și o oră. Exemplu: ziua 1 la 02:30."
+
+#: includes/class-wpedpc-help.php:285
+msgid "Advanced:"
+msgstr "Avansat:"
+
+#: includes/class-wpedpc-help.php:285
+msgid "a cron expression, for people who know them. Example: “0 3 * * 1-5” means 03:00 from Monday to Friday."
+msgstr "o expresie cron, pentru cei care le cunosc. Exemplu: „0 3 * * 1-5” înseamnă 03:00 de luni până vineri."
+
+#: includes/class-wpedpc-help.php:287
+msgid "Automatic runs follow the saved rule: what to compare, which copy stays and Trash or delete. They do not use the posts you untick in step 2. To keep a post forever, add it to “Never touch these posts”."
+msgstr "Rulările automate urmează regula salvată: ce se compară, ce copie rămâne și gunoi sau ștergere. Nu țin cont de articolele pe care le debifezi la pasul 2. Ca să păstrezi un articol pentru totdeauna, adaugă-l la „Nu atinge niciodată aceste articole”."
+
+#: includes/class-wpedpc-help.php:288
+msgid "WordPress runs scheduled tasks when someone visits the site. On a site with very few visits, a run may start a little late."
+msgstr "WordPress rulează sarcinile programate când cineva vizitează site-ul. Pe un site cu foarte puține vizite, o rulare poate începe puțin mai târziu."
+
+#: includes/class-wpedpc-help.php:293 includes/meta-boxes-campaign.php:897
+msgid "Step 2: Review"
+msgstr "Pasul 2: Verifică"
+
+#: includes/class-wpedpc-help.php:294
+msgid "Here you see every group of copies. Nothing is removed until step 3."
+msgstr "Aici vezi toate grupurile de copii. Nu este înlăturat nimic până la pasul 3."
+
+#: includes/class-wpedpc-help.php:296
+msgid "Checkbox of a group:"
+msgstr "Bifa unui grup:"
+
+#: includes/class-wpedpc-help.php:296
+msgid "untick it to leave that whole group as it is."
+msgstr "debifeaz-o ca să lași tot grupul așa cum este."
+
+#: includes/class-wpedpc-help.php:297
+msgid "Keep this one:"
+msgstr "Păstrează-l pe acesta:"
+
+#: includes/class-wpedpc-help.php:297
+msgid "makes that post the one that stays in its group."
+msgstr "face ca acel articol să fie cel care rămâne în grupul său."
+
+#: includes/class-wpedpc-help.php:298
+msgid "Skip:"
+msgstr "Omite:"
+
+#: includes/class-wpedpc-help.php:298
+msgid "leaves one copy alone this time."
+msgstr "lasă în pace o copie de data aceasta."
+
+#: includes/class-wpedpc-help.php:299
+msgid "View:"
+msgstr "Vezi:"
+
+#: includes/class-wpedpc-help.php:299
+msgid "opens the post in a new tab, to compare."
+msgstr "deschide articolul într-o filă nouă, pentru comparație."
+
+#: includes/class-wpedpc-help.php:300
+msgid "Filter by title:"
+msgstr "Filtrează după titlu:"
+
+#: includes/class-wpedpc-help.php:300
+msgid "type a few words or a post ID to find a group quickly."
+msgstr "scrie câteva cuvinte sau ID-ul unui articol ca să găsești repede un grup."
+
+#: includes/class-wpedpc-help.php:301
+msgid "Save and close:"
+msgstr "Salvează și închide:"
+
+#: includes/class-wpedpc-help.php:301
+msgid "saves the rule and goes back to the list without cleaning up. If the rule runs on a schedule and you unticked posts, it offers to protect them so the automatic run keeps them."
+msgstr "salvează regula și revine la listă fără să curețe. Dacă regula rulează după un program și ai debifat articole, îți propune să le protejezi, ca rularea automată să le păstreze."
+
+#: includes/class-wpedpc-help.php:303
+msgid "In the group “Weekly menu” the rule keeps the oldest post, but you prefer the newest one because it has the new prices. Click “Keep this one” on the newest post."
+msgstr "În grupul „Meniul săptămânii” regula păstrează cel mai vechi articol, dar tu îl preferi pe cel mai nou, pentru că are prețurile noi. Dă clic pe „Păstrează-l pe acesta” la cel mai nou articol."
+
+#: includes/class-wpedpc-help.php:310
+msgid "Reading History"
+msgstr "Cum citești istoricul"
+
+#: includes/class-wpedpc-help.php:311
+msgid "Every clean-up of every rule is listed here, the newest first. Each line is one run."
+msgstr "Aici apar toate curățările tuturor regulilor, cele mai noi primele. Fiecare linie este o rulare."
+
+#: includes/class-wpedpc-help.php:313
+msgid "When:"
+msgstr "Când:"
+
+#: includes/class-wpedpc-help.php:313
+msgid "click the date to open the list of posts of that run."
+msgstr "dă clic pe dată ca să deschizi lista cu articolele acelei rulări."
+
+#: includes/class-wpedpc-help.php:314
+msgid "Started by:"
+msgstr "Pornită de:"
+
+#: includes/class-wpedpc-help.php:314
+msgid "“Manual” if a person clicked the button, “Scheduled” if the rule ran by itself."
+msgstr "„Manual” dacă o persoană a dat clic pe buton, „Programat” dacă regula a rulat singură."
+
+#: includes/class-wpedpc-help.php:315
+msgid "Result:"
+msgstr "Rezultat:"
+
+#: includes/class-wpedpc-help.php:315
+msgid "green “Completed”, gray “Nothing to clean up”, yellow “Stopped” or red with the number of errors."
+msgstr "verde „Finalizată”, gri „Nimic de curățat”, galben „Oprită” sau roșu cu numărul de erori."
+
+#: includes/class-wpedpc-help.php:316
+msgid "Removed:"
+msgstr "Înlăturate:"
+
+#: includes/class-wpedpc-help.php:316
+msgid "how many posts went to the Trash or were deleted, and how many attached files were deleted."
+msgstr "câte articole au ajuns la gunoi sau au fost șterse și câte fișiere atașate au fost șterse."
+
+#: includes/class-wpedpc-help.php:317
+msgid "Took:"
+msgstr "Durată:"
+
+#: includes/class-wpedpc-help.php:317
+msgid "how long the run lasted."
+msgstr "cât a durat rularea."
+
+#: includes/class-wpedpc-help.php:319
+msgid "Inside a run, each post shows its title, the post it was a copy of, the files deleted or kept with it, and its state today (In Trash, Restored, Deleted…)."
+msgstr "Într-o rulare, fiecare articol își arată titlul, articolul a cărui copie era, fișierele șterse sau păstrate împreună cu el și starea de acum (La gunoi, Restaurat, Șters…)."
+
+#: includes/class-wpedpc-help.php:320
+msgid "Use the filters at the top to see only one rule or only the runs with errors."
+msgstr "Folosește filtrele din partea de sus ca să vezi o singură regulă sau doar rulările cu erori."
+
+#: includes/class-wpedpc-help.php:325
+msgid "Undo a clean-up"
+msgstr "Anulează o curățare"
+
+#: includes/class-wpedpc-help.php:326
+msgid "Posts that went to the Trash can come back. Open the run, find the post and click “Restore”. It goes back to the state it had before (published, draft…)."
+msgstr "Articolele ajunse la gunoi se pot întoarce. Deschide rularea, găsește articolul și dă clic pe „Restaurează”. Revine la starea pe care o avea înainte (publicat, ciornă…)."
+
+#: includes/class-wpedpc-help.php:328
+msgid "“In Trash”: it can be restored."
+msgstr "„La gunoi”: poate fi restaurat."
+
+#: includes/class-wpedpc-help.php:329
+msgid "“Restored”: it is back on your site."
+msgstr "„Restaurat”: este din nou pe site-ul tău."
+
+#: includes/class-wpedpc-help.php:330
+msgid "“Deleted” or “Trash emptied”: it is gone for good. Only a backup of your site can bring it back."
+msgstr "„Șters” sau „Gunoi golit”: a dispărut definitiv. Doar o copie de siguranță a site-ului îl poate aduce înapoi."
+
+#: includes/class-wpedpc-help.php:332
+msgid "Yesterday a rule moved 40 copies to the Trash and today you notice one of them was a different event with the same name. Open yesterday’s run, find it and click “Restore”. Then add it to “Never touch these posts” in that rule."
+msgstr "Ieri o regulă a aruncat 40 de copii la gunoi, iar azi observi că una dintre ele era alt eveniment cu același nume. Deschide rularea de ieri, găsește-o și dă clic pe „Restaurează”. Apoi adaug-o la „Nu atinge niciodată aceste articole” în acea regulă."
+
+#: includes/class-wpedpc-help.php:337
+msgid "CSV report"
+msgstr "Raport CSV"
+
+#: includes/class-wpedpc-help.php:338
+msgid "“Download CSV” saves the history as a spreadsheet file that opens in Excel, Google Sheets or LibreOffice. There is one for all the history (top of this page) and one per run (inside each run)."
+msgstr "„Descarcă CSV” salvează istoricul ca fișier de calcul tabelar care se deschide în Excel, Google Sheets sau LibreOffice. Există unul pentru tot istoricul (în partea de sus a acestei pagini) și câte unul pentru fiecare rulare (în interiorul ei)."
+
+#: includes/class-wpedpc-help.php:339
+msgid "Each line is one removed post: date, rule, who started it, post ID and title, the post that was kept, the result, its state today, and the files deleted or kept with it."
+msgstr "Fiecare linie este un articol înlăturat: data, regula, cine a pornit-o, ID-ul și titlul articolului, articolul păstrat, rezultatul, starea de acum și fișierele șterse sau păstrate împreună cu el."
+
+#: includes/class-wpedpc-help.php:340
+msgid "Your client asks what was removed last month. Download the CSV, filter by date in your spreadsheet and send it."
+msgstr "Clientul tău întreabă ce a fost înlăturat luna trecută. Descarcă CSV-ul, filtrează după dată în foaia de calcul și trimite-l."
+
+#: includes/class-wpedpc-help.php:347
+msgid "Protected posts"
+msgstr "Articole protejate"
+
+#: includes/class-wpedpc-help.php:348
+msgid "“Posts no rule may touch” is a list of posts that no rule will ever remove, not even a scheduled one."
+msgstr "„Articole pe care nicio regulă nu le poate atinge” este o listă de articole pe care nicio regulă nu le va înlătura vreodată, nici măcar una programată."
+
+#: includes/class-wpedpc-help.php:350
+msgid "Click the box and type part of a title."
+msgstr "Dă clic în casetă și scrie o parte dintr-un titlu."
+
+#: includes/class-wpedpc-help.php:351
+msgid "Pick the post from the list. You can add as many as you want."
+msgstr "Alege articolul din listă. Poți adăuga oricâte vrei."
+
+#: includes/class-wpedpc-help.php:352
+msgid "Click “Save Changes”."
+msgstr "Dă clic pe „Salvează modificările”."
+
+#: includes/class-wpedpc-help.php:354
+msgid "To take a post off the list, click the small × next to its name and save."
+msgstr "Ca să scoți un articol din listă, dă clic pe micul × de lângă numele lui și salvează."
+
+#: includes/class-wpedpc-help.php:355
+msgid "Your front page, your posts page and your privacy policy page are always protected, so you do not need to add them."
+msgstr "Pagina din față, pagina cu articole și pagina cu politica de confidențialitate sunt protejate întotdeauna, deci nu trebuie să le adaugi."
+
+#: includes/class-wpedpc-help.php:356
+msgid "You have “Terms of service” and an old draft with the same title. Add “Terms of service” here and every rule will skip it."
+msgstr "Ai „Termeni de utilizare” și o ciornă veche cu același titlu. Adaugă „Termeni de utilizare” aici și toate regulile o vor omite."
+
+#: includes/class-wpedpc-help.php:357
+msgid "To protect a post from only one rule, use “Never touch these posts” inside that rule instead."
+msgstr "Ca să protejezi un articol de o singură regulă, folosește „Nu atinge niciodată aceste articole” în acea regulă."
+
+#: includes/class-wpedpc-help.php:362
+msgid "Removing the plugin"
+msgstr "Înlăturarea modulului"
+
+#: includes/class-wpedpc-help.php:363
+msgid "Deactivating the plugin never deletes anything: your rules and their history wait for you."
+msgstr "Dezactivarea modulului nu șterge niciodată nimic: regulile tale și istoricul lor te așteaptă."
+
+#: includes/class-wpedpc-help.php:364
+msgid "“Delete all rules, history and settings” only matters when you delete the plugin from the Plugins screen:"
+msgstr "„Șterge toate regulile, istoricul și setările” contează doar când ștergi modulul din ecranul Module:"
+
+#: includes/class-wpedpc-help.php:366
+msgid "Unticked (default): the plugin files are deleted, your rules and history stay in the database, ready if you install it again."
+msgstr "Nebifat (implicit): fișierele modulului sunt șterse, regulile și istoricul rămân în baza de date, gata dacă îl instalezi din nou."
+
+#: includes/class-wpedpc-help.php:367
+msgid "Ticked: the rules, the history and the settings of this plugin are deleted too. Your posts are not touched."
+msgstr "Bifat: sunt șterse și regulile, istoricul și setările acestui modul. Articolele tale nu sunt atinse."
+
+#: includes/class-wpedpc-help.php:369
+msgid "Saving this page with the box ticked does not delete anything by itself."
+msgstr "Salvarea acestei pagini cu bifa pusă nu șterge nimic de la sine."
+
+#: includes/class-wpedpc-help.php:374 includes/settings/display-settings.php:23
+msgid "License"
+msgstr "Licență"
+
+#: includes/class-wpedpc-help.php:375
+msgid "This tab is for add-ons you bought, like WP Delete Post Copies PRO. The free plugin does not need a license."
+msgstr "Această filă este pentru suplimentele pe care le-ai cumpărat, cum ar fi WP Delete Post Copies PRO. Modulul gratuit nu are nevoie de licență."
+
+#: includes/class-wpedpc-help.php:377
+msgid "Copy the license key from your purchase email or from your account on etruel.com."
+msgstr "Copiază cheia de licență din emailul de cumpărare sau din contul tău de pe etruel.com."
+
+#: includes/class-wpedpc-help.php:378
+msgid "Paste it in the field of the add-on and click to activate it."
+msgstr "Lipește-o în câmpul suplimentului și dă clic ca să o activezi."
+
+#: includes/class-wpedpc-help.php:379
+msgid "With an active license you get updates of the add-on in the Plugins screen, like any other plugin."
+msgstr "Cu o licență activă primești actualizările suplimentului în ecranul Module, ca pentru orice alt modul."
+
+#: includes/class-wpedpc-help.php:381
+msgid "Moving to a new site? Deactivate the license here first, then activate it on the new site."
+msgstr "Te muți pe un site nou? Dezactivează mai întâi licența aici, apoi activeaz-o pe site-ul nou."
+
+#: includes/class-wpedpc-help.php:391
+msgid "More help"
+msgstr "Mai mult ajutor"
+
+#: includes/class-wpedpc-help.php:392
+msgid "Plugin page"
+msgstr "Pagina modulului"
+
+#: includes/class-wpedpc-help.php:393
+msgid "Support forum"
+msgstr "Forum de suport"
+
+#: includes/class-wpedpc-help.php:394
+msgid "History of all rules"
+msgstr "Istoricul tuturor regulilor"
+
+#: includes/class-wpedpc-schedule.php:122
+msgid "A cron expression has 5 parts separated by spaces: minute, hour, day of the month, month and day of the week."
+msgstr "O expresie cron are 5 părți separate prin spații: minut, oră, ziua lunii, lună și ziua săptămânii."
+
+#: includes/class-wpedpc-schedule.php:137
+msgid "The %1$s part (“%2$s”) is not valid."
+msgstr "Partea „%1$s” („%2$s”) nu este validă."
+
+#: includes/class-wpedpc-schedule.php:159
+msgid "The %1$s must be between %2$d and %3$d."
+msgstr "Valoarea pentru „%1$s” trebuie să fie între %2$d și %3$d."
+
+#: includes/class-wpedpc-schedule.php:209
+msgid "This schedule never runs (for example, 31 February)."
+msgstr "Acest program nu rulează niciodată (de exemplu, 31 februarie)."
+
+#: includes/class-wpedpc-schedule.php:317
+msgid "%1$s, at minute %2$d"
+msgstr "%1$s, la minutul %2$d"
+
+#: includes/class-wpedpc-schedule.php:331
+msgid "%s time a day"
+msgid_plural "%s times a day"
+msgstr[0] "%s dată pe zi"
+msgstr[1] "%s ori pe zi"
+msgstr[2] "%s de ori pe zi"
+
+#: includes/class-wpedpc-schedule.php:338
+msgid "on weekdays"
+msgstr "de luni până vineri"
+
+#: includes/class-wpedpc-schedule.php:340
+msgid "on weekends"
+msgstr "în weekend"
+
+#: includes/class-wpedpc-schedule.php:347
+msgid "on %l"
+msgstr "în fiecare %l"
+
+#: includes/class-wpedpc-schedule.php:353
+msgid "on day %l of the month"
+msgid_plural "on days %l of the month"
+msgstr[0] "în ziua %l a lunii"
+msgstr[1] "în zilele %l ale lunii"
+msgstr[2] "în zilele %l ale lunii"
+
+#: includes/class-wpedpc-schedule.php:357
+msgid "%1$s or %2$s"
+msgstr "%1$s sau %2$s"
+
+#: includes/class-wpedpc-schedule.php:368
+msgid "in %l"
+msgstr "în %l"
+
+#: includes/class-wpedpc-schedule.php:374
+msgid "%1$s at %2$s"
+msgstr "%1$s la %2$s"
+
+#: includes/class-wpedpc-schedule.php:377
+msgid "every day at %s"
+msgstr "în fiecare zi la %s"
+
+#: includes/class-wpedpc-schedule.php:381 includes/class-wpedpc-schedule.php:385
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"
+
+#: includes/class-wpedpc-schedule.php:515
+msgid "Choose how often the rule runs."
+msgstr "Alege cât de des rulează regula."
+
+#: includes/class-wpedpc-schedule.php:533
+msgid "Choose a day of the month between 1 and 28."
+msgstr "Alege o zi a lunii între 1 și 28."
+
+#: includes/class-wpedpc-schedule.php:546
+msgid "Choose at least one day."
+msgstr "Alege cel puțin o zi."
+
+#: includes/class-wpedpc-schedule.php:572
+msgid "Enter the times as hours and minutes, for example 03:00."
+msgstr "Introdu orele cu ore și minute, de exemplu 03:00."
+
+#: includes/class-wpedpc-schedule.php:575
+msgid "All the times must use the same minutes, for example 09:30 and 18:30."
+msgstr "Toate orele trebuie să folosească aceleași minute, de exemplu 09:30 și 18:30."
+
+#: includes/class-wpedpc-schedule.php:582
+msgid "Enter at least one time."
+msgstr "Introdu cel puțin o oră."
+
+#: includes/class-wpedpc-schedule.php:586
+msgid "Use at most %d times a day."
+msgstr "Folosește cel mult %d ore pe zi."
+
+#: includes/class-wpedpc-schedule.php:609
+msgid "Rules are checked every 5 minutes, so the shortest interval is 5 minutes."
+msgstr "Regulile sunt verificate la fiecare 5 minute, deci cel mai scurt interval este de 5 minute."
+
+#: includes/class-wpedpc-schedule.php:68 includes/class-wpedpc-schedule.php:306
+msgid "Every %s minute"
+msgid_plural "Every %s minutes"
+msgstr[0] "La fiecare %s minut"
+msgstr[1] "La fiecare %s minute"
+msgstr[2] "La fiecare %s de minute"
+
+#: includes/class-wpedpc-schedule.php:71 includes/class-wpedpc-schedule.php:310
+msgid "Every hour"
+msgstr "La fiecare oră"
+
+#: includes/class-wpedpc-schedule.php:74 includes/class-wpedpc-schedule.php:313
+msgid "Every %s hour"
+msgid_plural "Every %s hours"
+msgstr[0] "La fiecare %s oră"
+msgstr[1] "La fiecare %s ore"
+msgstr[2] "La fiecare %s de ore"
+
+#: includes/class-wpedpc-schedule.php:84
+msgid "minute"
+msgstr "minut"
+
+#: includes/class-wpedpc-schedule.php:85
+msgid "hour"
+msgstr "oră"
+
+#: includes/class-wpedpc-schedule.php:86
+msgid "day of the month"
+msgstr "ziua lunii"
+
+#: includes/class-wpedpc-schedule.php:87
+msgid "month"
+msgstr "lună"
+
+#: includes/class-wpedpc-schedule.php:88
+msgid "day of the week"
+msgstr "ziua săptămânii"
+
+#: includes/class-wpedpc-select2.php:26
+msgid "Insufficient permissions"
+msgstr "Permisiuni insuficiente"
+
+#: includes/meta-boxes-campaign.php:1027
+msgid "Post status"
+msgstr "Starea articolului"
+
+#: includes/meta-boxes-campaign.php:1028
+msgid "Published"
+msgstr "Publicat"
+
+#: includes/meta-boxes-campaign.php:1029
+msgid "More statuses"
+msgstr "Mai multe stări"
+
+#: includes/meta-boxes-campaign.php:1045
+msgid "Categories"
+msgstr "Categorii"
+
+#: includes/meta-boxes-campaign.php:1046
+msgid "All categories"
+msgstr "Toate categoriile"
+
+#: includes/meta-boxes-campaign.php:1047
+msgid "Only posts in these categories"
+msgstr "Doar articolele din aceste categorii"
+
+#: includes/meta-boxes-campaign.php:1069 includes/settings/wpedpc_settings.php:33
+msgid "Search posts by title"
+msgstr "Caută articole după titlu"
+
+#. translators: %s: link to the Settings screen.
+#: includes/meta-boxes-campaign.php:1079
+msgid "These posts are never removed by this rule. Posts protected in %s are skipped by every rule, and so are the front page, the posts page and the privacy policy page."
+msgstr "Aceste articole nu sunt înlăturate niciodată de această regulă. Articolele protejate în %s sunt omise de toate regulile, la fel ca pagina din față, pagina cu articole și pagina cu politica de confidențialitate."
+
+#: includes/meta-boxes-campaign.php:1082
+msgid "Advanced: protect by ID"
+msgstr "Avansat: protejează după ID"
+
+#: includes/meta-boxes-campaign.php:1083
+msgid "Post IDs separated by commas"
+msgstr "ID-uri de articole separate prin virgule"
+
+#: includes/meta-boxes-campaign.php:1108
+msgid "Optional. Automatic runs skip the review step and do what you chose above for the removed posts."
+msgstr "Opțional. Rulările automate omit pasul de verificare și fac ce ai ales mai sus pentru articolele înlăturate."
+
+#: includes/meta-boxes-campaign.php:1110
+msgid "The new schedule was not valid, so it was not saved. The rule keeps its previous schedule, shown below."
+msgstr "Noul program nu era valid, așa că nu a fost salvat. Regula își păstrează programul anterior, arătat mai jos."
+
+#: includes/meta-boxes-campaign.php:1114
+msgid "How often"
+msgstr "Cât de des"
+
+#: includes/meta-boxes-campaign.php:1116
+msgid "At regular intervals"
+msgstr "La intervale regulate"
+
+#: includes/meta-boxes-campaign.php:1117
+msgid "On certain days of the week"
+msgstr "În anumite zile ale săptămânii"
+
+#: includes/meta-boxes-campaign.php:1118
+msgid "Once a month"
+msgstr "O dată pe lună"
+
+#: includes/meta-boxes-campaign.php:1119
+msgid "Advanced: cron expression"
+msgstr "Avansat: expresie cron"
+
+#: includes/meta-boxes-campaign.php:1122
+msgid "Interval"
+msgstr "Interval"
+
+#: includes/meta-boxes-campaign.php:1130
+msgid "on day"
+msgstr "în ziua"
+
+#: includes/meta-boxes-campaign.php:1136
+msgid "of every month"
+msgstr "a fiecărei luni"
+
+#: includes/meta-boxes-campaign.php:1140
+msgid "Days"
+msgstr "Zile"
+
+#: includes/meta-boxes-campaign.php:1147
+msgid "Every day"
+msgstr "În fiecare zi"
+
+#: includes/meta-boxes-campaign.php:1148
+msgid "Weekdays"
+msgstr "De luni până vineri"
+
+#: includes/meta-boxes-campaign.php:1149
+msgid "Weekends"
+msgstr "Weekenduri"
+
+#: includes/meta-boxes-campaign.php:1153
+msgctxt "time of the day"
+msgid "At"
+msgstr "La"
+
+#: includes/meta-boxes-campaign.php:1158
+msgid "Remove this time"
+msgstr "Înlătură această oră"
+
+#: includes/meta-boxes-campaign.php:1162
+msgid "+ Add a time"
+msgstr "+ Adaugă o oră"
+
+#: includes/meta-boxes-campaign.php:1165
+msgid "Cron expression"
+msgstr "Expresie cron"
+
+#: includes/meta-boxes-campaign.php:1171
+msgid "Five parts separated by spaces: minute, hour, day of the month, month and day of the week. For example, %1$s runs every Monday at 02:30 and %2$s runs on the 1st and 15th of every month at 06:00."
+msgstr "Cinci părți separate prin spații: minut, oră, ziua lunii, lună și ziua săptămânii. De exemplu, %1$s rulează în fiecare luni la 02:30, iar %2$s rulează pe 1 și 15 ale fiecărei luni la 06:00."
+
+#. translators: 1: time zone name; 2: link to Settings > General.
+#: includes/meta-boxes-campaign.php:1183
+msgid "Times use the site time zone (%1$s). %2$s"
+msgstr "Orele folosesc fusul orar al site-ului (%1$s). %2$s"
+
+#: includes/meta-boxes-campaign.php:1185
+msgid "Change it"
+msgstr "Modifică-l"
+
+#: includes/meta-boxes-campaign.php:1192
+msgid "Up to"
+msgstr "Până la"
+
+#: includes/meta-boxes-campaign.php:1194
+msgid "copies per run"
+msgstr "copii pe rulare"
+
+#: includes/meta-boxes-campaign.php:184
+msgid "Scanning %s posts…"
+msgstr "Scanez %s articole…"
+
+#: includes/meta-boxes-campaign.php:185
+msgid "The scan could not finish."
+msgstr "Scanarea nu a putut fi finalizată."
+
+#: includes/meta-boxes-campaign.php:186
+msgid "Try again"
+msgstr "Încearcă din nou"
+
+#: includes/meta-boxes-campaign.php:187
+msgid "duplicate group"
+msgid_plural "duplicate groups"
+msgstr[0] "grup duplicat"
+msgstr[1] "grupuri duplicate"
+msgstr[2] "grupuri duplicate"
+
+#: includes/meta-boxes-campaign.php:188
+msgid "extra copy"
+msgid_plural "extra copies"
+msgstr[0] "copie în plus"
+msgstr[1] "copii în plus"
+msgstr[2] "copii în plus"
+
+#: includes/meta-boxes-campaign.php:189
+msgid "attached file"
+msgid_plural "attached files"
+msgstr[0] "fișier atașat"
+msgstr[1] "fișiere atașate"
+msgstr[2] "fișiere atașate"
+
+#: includes/meta-boxes-campaign.php:190
+msgid "copy to remove"
+msgid_plural "copies to remove"
+msgstr[0] "copie de înlăturat"
+msgstr[1] "copii de înlăturat"
+msgstr[2] "copii de înlăturat"
+
+#: includes/meta-boxes-campaign.php:191 includes/meta-boxes-campaign.php:192
+msgid "post to remove"
+msgid_plural "posts to remove"
+msgstr[0] "articol de înlăturat"
+msgstr[1] "articole de înlăturat"
+msgstr[2] "articole de înlăturat"
+
+#: includes/meta-boxes-campaign.php:193
+msgid "post kept"
+msgid_plural "posts kept"
+msgstr[0] "articol păstrat"
+msgstr[1] "articole păstrate"
+msgstr[2] "articole păstrate"
+
+#: includes/meta-boxes-campaign.php:194
+msgid "1 file"
+msgstr "1 fișier"
+
+#: includes/meta-boxes-campaign.php:196
+msgid "%s files"
+msgstr "%s fișiere"
+
+#: includes/meta-boxes-campaign.php:198
+msgid "Scanned %1$s posts by %2$s in %3$s s."
+msgstr "Articole scanate: %1$s, după %2$s, în %3$s s."
+
+#: includes/meta-boxes-campaign.php:199
+msgid "title"
+msgstr "titlu"
+
+#: includes/meta-boxes-campaign.php:200
+msgid "content"
+msgstr "conținut"
+
+#: includes/meta-boxes-campaign.php:201
+msgid "title and content"
+msgstr "titlu și conținut"
+
+#: includes/meta-boxes-campaign.php:202
+msgid "Scan again"
+msgstr "Scanează din nou"
+
+#: includes/meta-boxes-campaign.php:203
+msgid "Select all"
+msgstr "Selectează tot"
+
+#: includes/meta-boxes-campaign.php:204
+msgid "Keep"
+msgstr "Păstrează"
+
+#: includes/meta-boxes-campaign.php:205
+msgid "Remove"
+msgstr "Înlătură"
+
+#: includes/meta-boxes-campaign.php:206
+msgid "Skipped"
+msgstr "Omis"
+
+#: includes/meta-boxes-campaign.php:207
+msgid "Skip"
+msgstr "Omite"
+
+#: includes/meta-boxes-campaign.php:208
+msgid "Undo skip"
+msgstr "Nu mai omite"
+
+#: includes/meta-boxes-campaign.php:209
+msgid "Keep this one"
+msgstr "Păstrează-l pe acesta"
+
+#: includes/meta-boxes-campaign.php:210
+msgid "View"
+msgstr "Vezi"
+
+#: includes/meta-boxes-campaign.php:211
+msgid "Filter by title"
+msgstr "Filtrează după titlu"
+
+#: includes/meta-boxes-campaign.php:212
+msgid "Expand all"
+msgstr "Extinde tot"
+
+#: includes/meta-boxes-campaign.php:213
+msgid "Collapse all"
+msgstr "Restrânge tot"
+
+#: includes/meta-boxes-campaign.php:215
+msgid "%s copy"
+msgid_plural "%s copies"
+msgstr[0] "%s copie"
+msgstr[1] "%s copii"
+msgstr[2] "%s de copii"
+
+#: includes/meta-boxes-campaign.php:217
+msgid "keep %1$s, remove %2$s"
+msgstr "păstrează %1$s, înlătură %2$s"
+
+#: includes/meta-boxes-campaign.php:218
+msgid "No duplicates found with these settings."
+msgstr "Nu am găsit duplicate cu aceste setări."
+
+#: includes/meta-boxes-campaign.php:219
+msgid "Try comparing by title only, or include more post types or statuses."
+msgstr "Încearcă să compari doar după titlu sau include mai multe tipuri de articole sau stări."
+
+#: includes/meta-boxes-campaign.php:220
+msgid "Change settings"
+msgstr "Modifică setările"
+
+#: includes/meta-boxes-campaign.php:221
+msgid "No groups match this filter."
+msgstr "Niciun grup nu se potrivește cu acest filtru."
+
+#: includes/meta-boxes-campaign.php:222
+msgid "copy selected"
+msgid_plural "copies selected"
+msgstr[0] "copie selectată"
+msgstr[1] "copii selectate"
+msgstr[2] "copii selectate"
+
+#: includes/meta-boxes-campaign.php:223
+msgid "post selected"
+msgid_plural "posts selected"
+msgstr[0] "articol selectat"
+msgstr[1] "articole selectate"
+msgstr[2] "articole selectate"
+
+#: includes/meta-boxes-campaign.php:225
+msgid "from %s group"
+msgid_plural "from %s groups"
+msgstr[0] "din %s grup"
+msgstr[1] "din %s grupuri"
+msgstr[2] "din %s de grupuri"
+
+#: includes/meta-boxes-campaign.php:227
+msgid "Clean up %s copy"
+msgid_plural "Clean up %s copies"
+msgstr[0] "Curăță %s copie"
+msgstr[1] "Curăță %s copii"
+msgstr[2] "Curăță %s de copii"
+
+#: includes/meta-boxes-campaign.php:229
+msgid "Clean up %s post"
+msgid_plural "Clean up %s posts"
+msgstr[0] "Curăță %s articol"
+msgstr[1] "Curăță %s articole"
+msgstr[2] "Curăță %s de articole"
+
+#: includes/meta-boxes-campaign.php:231
+msgid "Checked %1$s posts in %3$s s."
+msgstr "Articole verificate: %1$s, în %3$s s."
+
+#: includes/meta-boxes-campaign.php:232
+msgid "No posts match this rule."
+msgstr "Niciun articol nu se potrivește cu această regulă."
+
+#: includes/meta-boxes-campaign.php:233
+msgid "Try another date, or include more post types, statuses or categories."
+msgstr "Încearcă altă dată sau include mai multe tipuri de articole, stări sau categorii."
+
+#: includes/meta-boxes-campaign.php:234
+msgid "Posts selected by date (PRO)"
+msgstr "Articole selectate după dată (PRO)"
+
+#: includes/meta-boxes-campaign.php:235
+msgid "These posts were chosen by their date: there is no kept copy."
+msgstr "Aceste articole au fost alese după data lor: nu există o copie păstrată."
+
+#: includes/meta-boxes-campaign.php:236
+msgid "These are the first 1,000 posts to remove. Clean them up and scan again to continue with the rest."
+msgstr "Acestea sunt primele 1.000 de articole de înlăturat. Curăță-le și scanează din nou ca să continui cu restul."
+
+#: includes/meta-boxes-campaign.php:237
+msgid "Page"
+msgstr "Pagina"
+
+#: includes/meta-boxes-campaign.php:238
+msgid "of"
+msgstr "din"
+
+#: includes/meta-boxes-campaign.php:239
+msgid "Previous page"
+msgstr "Pagina anterioară"
+
+#: includes/meta-boxes-campaign.php:240
+msgid "Next page"
+msgstr "Pagina următoare"
+
+#: includes/meta-boxes-campaign.php:242
+msgid "%1$s of %2$s"
+msgstr "%1$s din %2$s"
+
+#: includes/meta-boxes-campaign.php:243
+msgid "Moving copies to the Trash…"
+msgstr "Arunc copiile la gunoi…"
+
+#: includes/meta-boxes-campaign.php:244
+msgid "Deleting copies permanently…"
+msgstr "Șterg definitiv copiile…"
+
+#: includes/meta-boxes-campaign.php:245
+msgid "Checking which files other posts use…"
+msgstr "Verific ce fișiere folosesc alte articole…"
+
+#: includes/meta-boxes-campaign.php:246
+msgid "Stop"
+msgstr "Oprește"
+
+#: includes/meta-boxes-campaign.php:247
+msgid "Stopping after this batch…"
+msgstr "Mă opresc după acest lot…"
+
+#: includes/meta-boxes-campaign.php:249
+msgid "%s copy moved to Trash"
+msgid_plural "%s copies moved to Trash"
+msgstr[0] "%s copie aruncată la gunoi"
+msgstr[1] "%s copii aruncate la gunoi"
+msgstr[2] "%s de copii aruncate la gunoi"
+
+#: includes/meta-boxes-campaign.php:251
+msgid "%s post moved to Trash"
+msgid_plural "%s posts moved to Trash"
+msgstr[0] "%s articol aruncat la gunoi"
+msgstr[1] "%s articole aruncate la gunoi"
+msgstr[2] "%s de articole aruncate la gunoi"
+
+#: includes/meta-boxes-campaign.php:253
+msgid "%s post deleted permanently"
+msgid_plural "%s posts deleted permanently"
+msgstr[0] "%s articol șters definitiv"
+msgstr[1] "%s articole șterse definitiv"
+msgstr[2] "%s de articole șterse definitiv"
+
+#: includes/meta-boxes-campaign.php:255
+msgid "Stopped. %s post was removed before stopping."
+msgid_plural "Stopped. %s posts were removed before stopping."
+msgstr[0] "Oprită. %s articol a fost înlăturat înainte de oprire."
+msgstr[1] "Oprită. %s articole au fost înlăturate înainte de oprire."
+msgstr[2] "Oprită. %s de articole au fost înlăturate înainte de oprire."
+
+#: includes/meta-boxes-campaign.php:257
+msgid "%s copy deleted permanently"
+msgid_plural "%s copies deleted permanently"
+msgstr[0] "%s copie ștearsă definitiv"
+msgstr[1] "%s copii șterse definitiv"
+msgstr[2] "%s de copii șterse definitiv"
+
+#: includes/meta-boxes-campaign.php:259
+msgid "Stopped. %s copy was removed before stopping."
+msgid_plural "Stopped. %s copies were removed before stopping."
+msgstr[0] "Oprită. %s copie a fost înlăturată înainte de oprire."
+msgstr[1] "Oprită. %s copii au fost înlăturate înainte de oprire."
+msgstr[2] "Oprită. %s de copii au fost înlăturate înainte de oprire."
+
+#: includes/meta-boxes-campaign.php:261 includes/meta-boxes-campaign.php:348 includes/post-types.php:350
+msgid "%s error"
+msgid_plural "%s errors"
+msgstr[0] "%s eroare"
+msgstr[1] "%s erori"
+msgstr[2] "%s de erori"
+
+#: includes/meta-boxes-campaign.php:263
+msgid "%s post kept"
+msgid_plural "%s posts kept"
+msgstr[0] "%s articol păstrat"
+msgstr[1] "%s articole păstrate"
+msgstr[2] "%s de articole păstrate"
+
+#: includes/meta-boxes-campaign.php:265
+msgid "took %s second"
+msgid_plural "took %s seconds"
+msgstr[0] "a durat %s secundă"
+msgstr[1] "a durat %s secunde"
+msgstr[2] "a durat %s de secunde"
+
+#: includes/meta-boxes-campaign.php:266
+msgid "View Trash"
+msgstr "Vezi gunoiul"
+
+#: includes/meta-boxes-campaign.php:267
+msgid "Download report (CSV)"
+msgstr "Descarcă raportul (CSV)"
+
+#: includes/meta-boxes-campaign.php:268
+msgid "See history"
+msgstr "Vezi istoricul"
+
+#: includes/meta-boxes-campaign.php:269
+msgid "Delete copies permanently?"
+msgstr "Ștergi definitiv copiile?"
+
+#: includes/meta-boxes-campaign.php:271
+msgid "%s post will be deleted with its comments and custom fields. This cannot be undone."
+msgid_plural "%s posts will be deleted with their comments and custom fields. This cannot be undone."
+msgstr[0] "%s articol va fi șters împreună cu comentariile și câmpurile lui personalizate. Nu se poate reveni."
+msgstr[1] "%s articole vor fi șterse împreună cu comentariile și câmpurile lor personalizate. Nu se poate reveni."
+msgstr[2] "%s de articole vor fi șterse împreună cu comentariile și câmpurile lor personalizate. Nu se poate reveni."
+
+#: includes/meta-boxes-campaign.php:273
+msgid "Files used only by these copies will be deleted too: up to %s file."
+msgid_plural "Files used only by these copies will be deleted too: up to %s files."
+msgstr[0] "Vor fi șterse și fișierele folosite doar de aceste copii: cel mult %s fișier."
+msgstr[1] "Vor fi șterse și fișierele folosite doar de aceste copii: cel mult %s fișiere."
+msgstr[2] "Vor fi șterse și fișierele folosite doar de aceste copii: cel mult %s de fișiere."
+
+#: includes/meta-boxes-campaign.php:275
+msgid "Type %s to confirm"
+msgstr "Scrie %s pentru confirmare"
+
+#: includes/meta-boxes-campaign.php:276 includes/meta-boxes-campaign.php:941
+msgid "Cancel"
+msgstr "Anulează"
+
+#: includes/meta-boxes-campaign.php:278
+msgid "Delete %s copy permanently"
+msgid_plural "Delete %s copies permanently"
+msgstr[0] "Șterge definitiv %s copie"
+msgstr[1] "Șterge definitiv %s copii"
+msgstr[2] "Șterge definitiv %s de copii"
+
+#: includes/meta-boxes-campaign.php:280
+msgid "Move %s copy to Trash"
+msgid_plural "Move %s copies to Trash"
+msgstr[0] "Aruncă %s copie la gunoi"
+msgstr[1] "Aruncă %s copii la gunoi"
+msgstr[2] "Aruncă %s de copii la gunoi"
+
+#: includes/meta-boxes-campaign.php:282
+msgid "Move %s post to Trash"
+msgid_plural "Move %s posts to Trash"
+msgstr[0] "Aruncă %s articol la gunoi"
+msgstr[1] "Aruncă %s articole la gunoi"
+msgstr[2] "Aruncă %s de articole la gunoi"
+
+#: includes/meta-boxes-campaign.php:284
+msgid "Delete %s post permanently"
+msgid_plural "Delete %s posts permanently"
+msgstr[0] "Șterge definitiv %s articol"
+msgstr[1] "Șterge definitiv %s articole"
+msgstr[2] "Șterge definitiv %s de articole"
+
+#: includes/meta-boxes-campaign.php:285
+msgid "Delete posts permanently?"
+msgstr "Ștergi definitiv articolele?"
+
+#: includes/meta-boxes-campaign.php:286
+msgid "Unsaved changes"
+msgstr "Modificări nesalvate"
+
+#: includes/meta-boxes-campaign.php:287 includes/meta-boxes-campaign.php:888
+msgid "All changes saved"
+msgstr "Toate modificările sunt salvate"
+
+#: includes/meta-boxes-campaign.php:288 includes/meta-boxes-campaign.php:919
+msgid "Save and close"
+msgstr "Salvează și închide"
+
+#: includes/meta-boxes-campaign.php:289
+msgid "Back to Rules"
+msgstr "Înapoi la reguli"
+
+#: includes/meta-boxes-campaign.php:291
+msgid "No duplicates to remove right now."
+msgstr "Niciun duplicat de înlăturat acum."
+
+#: includes/meta-boxes-campaign.php:292
+msgid "No posts to remove right now."
+msgstr "Niciun articol de înlăturat acum."
+
+#: includes/meta-boxes-campaign.php:294
+msgid "%s copy would be removed"
+msgid_plural "%s copies would be removed"
+msgstr[0] "%s copie ar fi înlăturată"
+msgstr[1] "%s copii ar fi înlăturate"
+msgstr[2] "%s de copii ar fi înlăturate"
+
+#: includes/meta-boxes-campaign.php:296
+msgid "%s post would be removed"
+msgid_plural "%s posts would be removed"
+msgstr[0] "%s articol ar fi înlăturat"
+msgstr[1] "%s articole ar fi înlăturate"
+msgstr[2] "%s de articole ar fi înlăturate"
+
+#: includes/meta-boxes-campaign.php:297
+msgid "Checking what this rule would remove…"
+msgstr "Verific ce ar înlătura această regulă…"
+
+#: includes/meta-boxes-campaign.php:298
+msgid "See the list"
+msgstr "Vezi lista"
+
+#: includes/meta-boxes-campaign.php:299
+msgid "Review and choose in the editor"
+msgstr "Verifică și alege în editor"
+
+#: includes/meta-boxes-campaign.php:300
+msgid "Close"
+msgstr "Închide"
+
+#: includes/meta-boxes-campaign.php:302
+msgid "What “%s” would remove"
+msgstr "Ce ar înlătura „%s”"
+
+#: includes/meta-boxes-campaign.php:303
+msgid "One line per group of duplicates: the post that stays and the copies that go."
+msgstr "O linie pentru fiecare grup de duplicate: articolul care rămâne și copiile care dispar."
+
+#: includes/meta-boxes-campaign.php:305
+msgid "Keeps #%1$s · removes %2$s"
+msgstr "Păstrează #%1$s · înlătură %2$s"
+
+#: includes/meta-boxes-campaign.php:307
+msgid "And %s more. The editor shows them all."
+msgstr "Și încă %s. Editorul le arată pe toate."
+
+#: includes/meta-boxes-campaign.php:309
+msgid "Last run of “%s”"
+msgstr "Ultima rulare a regulii „%s”"
+
+#: includes/meta-boxes-campaign.php:310
+msgid "Open the full history"
+msgstr "Deschide istoricul complet"
+
+#: includes/meta-boxes-campaign.php:312
+msgid "%s removed, just now"
+msgid_plural "%s removed, just now"
+msgstr[0] "%s înlăturat, chiar acum"
+msgstr[1] "%s înlăturate, chiar acum"
+msgstr[2] "%s înlăturate, chiar acum"
+
+#: includes/meta-boxes-campaign.php:314
+msgid "%s file deleted"
+msgid_plural "%s files deleted"
+msgstr[0] "%s fișier șters"
+msgstr[1] "%s fișiere șterse"
+msgstr[2] "%s de fișiere șterse"
+
+#: includes/meta-boxes-campaign.php:316
+msgid "%s file kept (another post uses it)"
+msgid_plural "%s files kept (another post uses them)"
+msgstr[0] "%s fișier păstrat (îl folosește alt articol)"
+msgstr[1] "%s fișiere păstrate (le folosește alt articol)"
+msgstr[2] "%s de fișiere păstrate (le folosește alt articol)"
+
+#: includes/meta-boxes-campaign.php:317
+msgid "This rule also runs on its schedule. You do not have to clean up now: “Save and close” leaves the copies to the next automatic run."
+msgstr "Această regulă rulează și după programul ei. Nu trebuie să cureți acum: „Salvează și închide” lasă copiile pentru următoarea rulare automată."
+
+#: includes/meta-boxes-campaign.php:318
+msgid "This rule also runs on its schedule. You do not have to clean up now: “Save and close” leaves these posts to the next automatic run."
+msgstr "Această regulă rulează și după programul ei. Nu trebuie să cureți acum: „Salvează și închide” lasă aceste articole pentru următoarea rulare automată."
+
+#: includes/meta-boxes-campaign.php:319
+msgid "Automatic runs do not use the choices you made here"
+msgstr "Rulările automate nu folosesc alegerile făcute aici"
+
+#: includes/meta-boxes-campaign.php:321
+msgid "You chose to keep %s post that the rule removes. The next automatic run would remove it."
+msgid_plural "You chose to keep %s posts that the rule removes. The next automatic run would remove them."
+msgstr[0] "Ai ales să păstrezi %s articol pe care regula îl înlătură. Următoarea rulare automată l-ar înlătura."
+msgstr[1] "Ai ales să păstrezi %s articole pe care regula le înlătură. Următoarea rulare automată le-ar înlătura."
+msgstr[2] "Ai ales să păstrezi %s de articole pe care regula le înlătură. Următoarea rulare automată le-ar înlătura."
+
+#: includes/meta-boxes-campaign.php:323
+msgid "Add %s post to “Never touch these posts” so this rule always keeps it"
+msgid_plural "Add these %s posts to “Never touch these posts” so this rule always keeps them"
+msgstr[0] "Adaugă %s articol la „Nu atinge niciodată aceste articole”, ca această regulă să îl păstreze întotdeauna"
+msgstr[1] "Adaugă aceste %s articole la „Nu atinge niciodată aceste articole”, ca această regulă să le păstreze întotdeauna"
+msgstr[2] "Adaugă aceste %s de articole la „Nu atinge niciodată aceste articole”, ca această regulă să le păstreze întotdeauna"
+
+#: includes/meta-boxes-campaign.php:324
+msgid "The copies go to the Trash"
+msgstr "Copiile ajung la gunoi"
+
+#: includes/meta-boxes-campaign.php:325
+msgid "You can restore them from the Trash or from the History of this rule."
+msgstr "Le poți restaura de la gunoi sau din istoricul acestei reguli."
+
+#: includes/meta-boxes-campaign.php:326
+msgid "The copies are deleted permanently"
+msgstr "Copiile sunt șterse definitiv"
+
+#: includes/meta-boxes-campaign.php:327
+msgid "The posts go to the Trash"
+msgstr "Articolele ajung la gunoi"
+
+#: includes/meta-boxes-campaign.php:328
+msgid "The posts are deleted permanently"
+msgstr "Articolele sunt șterse definitiv"
+
+#: includes/meta-boxes-campaign.php:329
+msgid "Their comments and custom fields are deleted too. This cannot be undone."
+msgstr "Sunt șterse și comentariile și câmpurile lor personalizate. Nu se poate reveni."
+
+#: includes/meta-boxes-campaign.php:330
+msgid "Files attached only to them are deleted too."
+msgstr "Sunt șterse și fișierele atașate doar la ele."
+
+#: includes/meta-boxes-campaign.php:331
+msgid "Images found in their text are deleted too."
+msgstr "Sunt șterse și imaginile găsite în textul lor."
+
+#: includes/meta-boxes-campaign.php:332 includes/meta-boxes-campaign.php:1213
+msgid "Next runs:"
+msgstr "Următoarele rulări:"
+
+#. translators: %s: number of the time.
+#: includes/meta-boxes-campaign.php:334 includes/meta-boxes-campaign.php:1157
+msgid "Time %s"
+msgstr "Ora %s"
+
+#: includes/meta-boxes-campaign.php:335
+msgid "The schedule is not valid. Fix it before saving."
+msgstr "Programul nu este valid. Corectează-l înainte să salvezi."
+
+#: includes/meta-boxes-campaign.php:336
+msgid "A clean-up is running. If you leave, it stops after the current batch."
+msgstr "O curățare este în curs. Dacă pleci, se oprește după lotul curent."
+
+#: includes/meta-boxes-campaign.php:337
+msgid "No runs yet. They appear here after the first clean-up."
+msgstr "Nicio rulare încă. Vor apărea aici după prima curățare."
+
+#: includes/meta-boxes-campaign.php:338
+msgid "When"
+msgstr "Când"
+
+#: includes/meta-boxes-campaign.php:339
+msgid "Started by"
+msgstr "Pornită de"
+
+#: includes/meta-boxes-campaign.php:340
+msgid "Result"
+msgstr "Rezultat"
+
+#: includes/meta-boxes-campaign.php:341
+msgid "Removed"
+msgstr "Înlăturate"
+
+#: includes/meta-boxes-campaign.php:342
+msgid "Took"
+msgstr "Durată"
+
+#: includes/meta-boxes-campaign.php:343 includes/meta-boxes-campaign.php:739 includes/post-types.php:45 includes/post-types.php:93
+msgid "Rule"
+msgstr "Regulă"
+
+#: includes/meta-boxes-campaign.php:349
+msgid "to Trash"
+msgstr "la gunoi"
+
+#: includes/meta-boxes-campaign.php:350
+msgid "deleted"
+msgstr "șterse"
+
+#: includes/meta-boxes-campaign.php:351
+msgid "In Trash"
+msgstr "La gunoi"
+
+#: includes/meta-boxes-campaign.php:352
+msgid "Restore"
+msgstr "Restaurează"
+
+#: includes/meta-boxes-campaign.php:353
+msgid "Restored"
+msgstr "Restaurat"
+
+#: includes/meta-boxes-campaign.php:354
+msgid "Trash emptied"
+msgstr "Gunoi golit"
+
+#: includes/meta-boxes-campaign.php:355
+msgid "Deleted"
+msgstr "Șters"
+
+#: includes/meta-boxes-campaign.php:356
+msgid "Error"
+msgstr "Eroare"
+
+#: includes/meta-boxes-campaign.php:358
+msgid "duplicate of #%s"
+msgstr "duplicat al #%s"
+
+#: includes/meta-boxes-campaign.php:359
+msgid "The list of posts is only kept for the last 30 runs."
+msgstr "Lista articolelor este păstrată doar pentru ultimele 30 de rulări."
+
+#: includes/meta-boxes-campaign.php:360
+msgid "The server did not answer. Check your connection and try again."
+msgstr "Serverul nu a răspuns. Verifică-ți conexiunea și încearcă din nou."
+
+#: includes/meta-boxes-campaign.php:361
+msgid "s"
+msgstr "s"
+
+#: includes/meta-boxes-campaign.php:454 includes/post-types.php:505 includes/review-actions.php:56 includes/review-actions.php:557
+msgid "You are not allowed to do this."
+msgstr "Nu ai voie să faci asta."
+
+#: includes/meta-boxes-campaign.php:673
+msgid "Rule “%1$s” saved. Next automatic run: %2$s."
+msgstr "Regula „%1$s” a fost salvată. Următoarea rulare automată: %2$s."
+
+#: includes/meta-boxes-campaign.php:676
+msgid "Rule “%s” saved. It runs only when you start it."
+msgstr "Regula „%s” a fost salvată. Rulează doar când o pornești tu."
+
+#: includes/meta-boxes-campaign.php:692
+msgid "Scheduled, next run %s"
+msgstr "Programată, următoarea rulare: %s"
+
+#: includes/meta-boxes-campaign.php:695 includes/post-types.php:402
+msgid "Runs when you start it"
+msgstr "Rulează când o pornești tu"
+
+#: includes/meta-boxes-campaign.php:731 includes/post-types.php:44 includes/post-types.php:50 includes/post-types.php:94
+msgid "Rules"
+msgstr "Reguli"
+
+#: includes/meta-boxes-campaign.php:731 includes/meta-boxes-campaign.php:733
+msgid "New rule"
+msgstr "Regulă nouă"
+
+#: includes/meta-boxes-campaign.php:738
+msgid "Rule sections"
+msgstr "Secțiunile regulii"
+
+#: includes/meta-boxes-campaign.php:747
+msgid "Steps"
+msgstr "Pași"
+
+#: includes/meta-boxes-campaign.php:748
+msgid "What to remove"
+msgstr "Ce se înlătură"
+
+#: includes/meta-boxes-campaign.php:749
+msgid "Review"
+msgstr "Verifică"
+
+#: includes/meta-boxes-campaign.php:750
+msgid "Clean up"
+msgstr "Curăță"
+
+#: includes/meta-boxes-campaign.php:755
+msgid "Step 1: What to compare"
+msgstr "Pasul 1: Ce se compară"
+
+#: includes/meta-boxes-campaign.php:757
+msgid "Rule name"
+msgstr "Numele regulii"
+
+#: includes/meta-boxes-campaign.php:759
+msgid "Only you see this name. Pick something that says what the rule cleans."
+msgstr "Doar tu vezi acest nume. Alege ceva care spune ce curăță regula."
+
+#: includes/meta-boxes-campaign.php:763
+msgid "This rule was made with an add-on that is not active (for example, WP Delete Post Copies PRO), so it removes nothing for now. Activate the add-on to use it as it was. If you save it here, it becomes a duplicates rule."
+msgstr "Această regulă a fost făcută cu un supliment care nu este activ (de exemplu, WP Delete Post Copies PRO), deci deocamdată nu înlătură nimic. Activează suplimentul ca să o folosești așa cum era. Dacă o salvezi aici, devine o regulă pentru duplicate."
+
+#: includes/meta-boxes-campaign.php:768
+msgid "What should this rule remove?"
+msgstr "Ce trebuie să înlăture această regulă?"
+
+#: includes/meta-boxes-campaign.php:808
+msgid "Same title"
+msgstr "Același titlu"
+
+#: includes/meta-boxes-campaign.php:808
+msgid "Posts with the same title, even if the text differs. The most common case with feeds."
+msgstr "Articole cu același titlu, chiar dacă textul diferă. Cel mai obișnuit caz cu fluxurile."
+
+#: includes/meta-boxes-campaign.php:809
+msgid "Same content"
+msgstr "Același conținut"
+
+#: includes/meta-boxes-campaign.php:809
+msgid "Posts with exactly the same text, even with different titles."
+msgstr "Articole cu exact același text, chiar și cu titluri diferite."
+
+#: includes/meta-boxes-campaign.php:810
+msgid "Same title and content"
+msgstr "Același titlu și conținut"
+
+#: includes/meta-boxes-campaign.php:810
+msgid "Only exact copies. The safest choice."
+msgstr "Doar copii exacte. Cea mai sigură alegere."
+
+#: includes/meta-boxes-campaign.php:822
+msgid "Ignore capitalization and extra spaces"
+msgstr "Ignoră majusculele și spațiile în plus"
+
+#: includes/meta-boxes-campaign.php:832
+msgid "You can still pick a different copy in any group when you review the results."
+msgstr "Poți alege în continuare altă copie în orice grup când verifici rezultatele."
+
+#: includes/meta-boxes-campaign.php:836
+msgid "Never touch these posts"
+msgstr "Nu atinge niciodată aceste articole"
+
+#: includes/meta-boxes-campaign.php:842
+msgid "What happens to the copies"
+msgstr "Ce se întâmplă cu copiile"
+
+#: includes/meta-boxes-campaign.php:842
+msgid "What happens to the removed posts"
+msgstr "Ce se întâmplă cu articolele înlăturate"
+
+#: includes/meta-boxes-campaign.php:843
+msgid "Used when you clean up from step 3 and by the automatic runs of this rule."
+msgstr "Se folosește când cureți de la pasul 3 și la rulările automate ale acestei reguli."
+
+#: includes/meta-boxes-campaign.php:846
+msgid "Move to Trash"
+msgstr "Aruncă la gunoi"
+
+#: includes/meta-boxes-campaign.php:846
+msgid "Recommended"
+msgstr "Recomandat"
+
+#: includes/meta-boxes-campaign.php:847
+msgid "You can restore them from the Trash or from the History of this rule. WordPress empties the Trash after 30 days."
+msgstr "Le poți restaura de la gunoi sau din istoricul acestei reguli. WordPress golește gunoiul după 30 de zile."
+
+#: includes/meta-boxes-campaign.php:851
+msgid "Delete permanently"
+msgstr "Șterge definitiv"
+
+#: includes/meta-boxes-campaign.php:852
+msgid "The posts, their comments and custom fields are erased. This cannot be undone."
+msgstr "Articolele, comentariile și câmpurile lor personalizate sunt șterse. Nu se poate reveni."
+
+#: includes/meta-boxes-campaign.php:861
+msgid "Keep files"
+msgstr "Păstrează fișierele"
+
+#: includes/meta-boxes-campaign.php:862
+msgid "Images and documents stay in the Media Library."
+msgstr "Imaginile și documentele rămân în biblioteca Media."
+
+#: includes/meta-boxes-campaign.php:866
+msgid "Delete files attached only to the removed posts"
+msgstr "Șterge fișierele atașate doar la articolele înlăturate"
+
+#: includes/meta-boxes-campaign.php:867
+msgid "Only with “Delete permanently”. Files also used by a kept post are never deleted."
+msgstr "Doar cu „Șterge definitiv”. Fișierele folosite și de un articol păstrat nu sunt șterse niciodată."
+
+#: includes/meta-boxes-campaign.php:871
+msgid "Advanced"
+msgstr "Avansat"
+
+#: includes/meta-boxes-campaign.php:872
+msgid "Also delete images found in the text of the removed posts"
+msgstr "Șterge și imaginile găsite în textul articolelor înlăturate"
+
+#: includes/meta-boxes-campaign.php:873
+msgid "Only with “Delete permanently”, only files inside your uploads folder, and only if no other post uses them."
+msgstr "Doar cu „Șterge definitiv”, doar fișierele din dosarul tău de încărcări și doar dacă nu le folosește alt articol."
+
+#: includes/meta-boxes-campaign.php:876
+msgid "Back to Clean up"
+msgstr "Înapoi la curățare"
+
+#: includes/meta-boxes-campaign.php:883
+msgid "Delete by date (PRO)"
+msgstr "Șterge după dată (PRO)"
+
+#: includes/meta-boxes-campaign.php:888
+msgid "Not saved yet"
+msgstr "Încă nesalvată"
+
+#: includes/meta-boxes-campaign.php:890
+msgid "Save"
+msgstr "Salvează"
+
+#: includes/meta-boxes-campaign.php:891 includes/post-types.php:389 includes/post-types.php:564
+msgid "Scan"
+msgstr "Scanează"
+
+#: includes/meta-boxes-campaign.php:902
+msgid "Step 3: Clean up"
+msgstr "Pasul 3: Curăță"
+
+#: includes/meta-boxes-campaign.php:905
+msgid "Ready to clean up"
+msgstr "Totul este gata pentru curățare"
+
+#: includes/meta-boxes-campaign.php:912
+msgid "Change"
+msgstr "Modifică"
+
+#: includes/meta-boxes-campaign.php:914
+msgid "The button below removes the selected posts right away. It does not wait for the automatic schedule and does not change it."
+msgstr "Butonul de mai jos înlătură imediat articolele selectate. Nu așteaptă programul automat și nu îl modifică."
+
+#: includes/meta-boxes-campaign.php:917
+msgid "Back"
+msgstr "Înapoi"
+
+#: includes/meta-boxes-campaign.php:920
+msgid "Clean up now"
+msgstr "Curăță acum"
+
+#: includes/meta-boxes-campaign.php:969
+msgid "Post types"
+msgstr "Tipuri de articole"
+
+#: includes/meta-boxes-campaign.php:974
+msgid "Show internal types"
+msgstr "Arată tipurile interne"
+
+#: includes/meta-boxes-campaign.php:975
+msgid "Removing copies of these can break menus, templates or other plugins. Use them only if you know what they are."
+msgstr "Înlăturarea copiilor de aceste tipuri poate strica meniuri, șabloane sau alte module. Folosește-le doar dacă știi ce sunt."
+
+#: includes/paused-rules.php:110
+msgid "WP Delete Post Copies: your automatic clean-ups are paused because of the update"
+msgstr "WP Delete Post Copies: curățările tale automate sunt în pauză din cauza actualizării"
+
+#: includes/paused-rules.php:111
+msgid "This version searches the whole site and may find more copies than before. Open each rule to review what it would remove, then turn the automatic runs back on."
+msgstr "Această versiune caută în tot site-ul și poate găsi mai multe copii decât înainte. Deschide fiecare regulă ca să verifici ce ar înlătura, apoi pornește din nou rulările automate."
+
+#: includes/paused-rules.php:120
+msgid "See all the rules"
+msgstr "Vezi toate regulile"
+
+#: includes/paused-rules.php:127
+msgid "Turn on %s rule"
+msgid_plural "Turn on all %s rules"
+msgstr[0] "Pornește %s regulă"
+msgstr[1] "Pornește toate cele %s reguli"
+msgstr[2] "Pornește toate cele %s de reguli"
+
+#: includes/paused-rules.php:130
+msgid "Leave them paused"
+msgstr "Lasă-le în pauză"
+
+#: includes/paused-rules.php:142 includes/post-types.php:580 includes/settings/wpedpc_settings.php:114
+msgid "You do not have permission to perform this action."
+msgstr "Nu ai permisiunea să faci această acțiune."
+
+#: includes/paused-rules.php:153
+msgid "Automatic runs turned on for %s rule."
+msgid_plural "Automatic runs turned on for %s rules."
+msgstr[0] "Rulări automate pornite pentru %s regulă."
+msgstr[1] "Rulări automate pornite pentru %s reguli."
+msgstr[2] "Rulări automate pornite pentru %s de reguli."
+
+#: includes/plugins.php:25
+msgid "General Settings"
+msgstr "Setări generale"
+
+#: includes/plugins.php:54
+msgid "View more plugins by etruel"
+msgstr "Vezi mai multe module de la etruel"
+
+#: includes/plugins.php:54
+msgid "etruel's Store"
+msgstr "Magazinul etruel"
+
+#: includes/post-types.php:129
+msgid "For example: News duplicates"
+msgstr "De exemplu: Știri duplicate"
+
+#: includes/post-types.php:141
+msgid "Rule saved."
+msgstr "Regula a fost salvată."
+
+#: includes/post-types.php:156
+msgid "%s rule updated."
+msgid_plural "%s rules updated."
+msgstr[0] "%s regulă actualizată."
+msgstr[1] "%s reguli actualizate."
+msgstr[2] "%s de reguli actualizate."
+
+#: includes/post-types.php:158
+msgid "%s rule not updated, somebody is editing it."
+msgid_plural "%s rules not updated, somebody is editing them."
+msgstr[0] "%s regulă nu a fost actualizată, cineva o editează."
+msgstr[1] "%s reguli nu au fost actualizate, cineva le editează."
+msgstr[2] "%s de reguli nu au fost actualizate, cineva le editează."
+
+#: includes/post-types.php:160
+msgid "%s rule permanently deleted."
+msgid_plural "%s rules permanently deleted."
+msgstr[0] "%s regulă ștearsă definitiv."
+msgstr[1] "%s reguli șterse definitiv."
+msgstr[2] "%s de reguli șterse definitiv."
+
+#: includes/post-types.php:162
+msgid "%s rule moved to the Trash."
+msgid_plural "%s rules moved to the Trash."
+msgstr[0] "%s regulă aruncată la gunoi."
+msgstr[1] "%s reguli aruncate la gunoi."
+msgstr[2] "%s de reguli aruncate la gunoi."
+
+#: includes/post-types.php:164
+msgid "%s rule restored from the Trash."
+msgid_plural "%s rules restored from the Trash."
+msgstr[0] "%s regulă restaurată de la gunoi."
+msgstr[1] "%s reguli restaurate de la gunoi."
+msgstr[2] "%s de reguli restaurate de la gunoi."
+
+#: includes/post-types.php:241
+msgid "Schedule"
+msgstr "Program"
+
+#: includes/post-types.php:242
+msgid "Name"
+msgstr "Nume"
+
+#: includes/post-types.php:243
+msgid "Actions"
+msgstr "Acțiuni"
+
+#: includes/post-types.php:244
+msgid "Compares"
+msgstr "Compară"
+
+#: includes/post-types.php:245
+msgid "Looks in"
+msgstr "Caută în"
+
+#: includes/post-types.php:246
+msgid "Copies go to"
+msgstr "Copiile ajung"
+
+#: includes/post-types.php:247
+msgid "Last run"
+msgstr "Ultima rulare"
+
+#: includes/post-types.php:248
+msgid "Next run"
+msgstr "Următoarea rulare"
+
+#: includes/post-types.php:274
+msgid "On"
+msgstr "Pornit"
+
+#: includes/post-types.php:274
+msgid "Off"
+msgstr "Oprit"
+
+#: includes/post-types.php:281
+msgid "Run “%s” automatically"
+msgstr "Rulează automat „%s”"
+
+#: includes/post-types.php:291
+msgid "Add-on not active"
+msgstr "Suplimentul nu este activ"
+
+#: includes/post-types.php:292
+msgid "Removes nothing until the add-on is active"
+msgstr "Nu înlătură nimic până când suplimentul nu este activ"
+
+#: includes/post-types.php:313
+msgid "Title and content"
+msgstr "Titlu și conținut"
+
+#: includes/post-types.php:313
+msgid "Content"
+msgstr "Conținut"
+
+#: includes/post-types.php:313 includes/run-campaign.php:358
+msgid "Title"
+msgstr "Titlu"
+
+#: includes/post-types.php:318
+msgid "Keeps: %s"
+msgstr "Păstrează: %s"
+
+#: includes/post-types.php:332
+msgid "some categories"
+msgstr "unele categorii"
+
+#: includes/post-types.php:336
+msgid "Deleted permanently"
+msgstr "Șterse definitiv"
+
+#: includes/post-types.php:338
+msgid "Trash"
+msgstr "La gunoi"
+
+#: includes/post-types.php:344
+msgid "Never"
+msgstr "Niciodată"
+
+#: includes/post-types.php:366
+msgid "%1$s removed, %2$s ago"
+msgstr "%1$s înlăturate, acum %2$s"
+
+#: includes/post-types.php:418
+msgid "Cron: %s"
+msgstr "Cron: %s"
+
+#: includes/post-types.php:46 includes/post-types.php:47
+msgid "Add New Rule"
+msgstr "Adaugă o regulă nouă"
+
+#: includes/post-types.php:462
+msgid "Copies removed, last 30 days"
+msgstr "Copii înlăturate, ultimele 30 de zile"
+
+#: includes/post-types.php:463
+msgid "Runs with errors, last 30 days"
+msgstr "Rulări cu erori, ultimele 30 de zile"
+
+#: includes/post-types.php:464
+msgid "Next scheduled run"
+msgstr "Următoarea rulare programată"
+
+#: includes/post-types.php:464
+msgid "None"
+msgstr "Niciuna"
+
+#: includes/post-types.php:465
+msgid "Rules running automatically"
+msgstr "Reguli care rulează automat"
+
+#: includes/post-types.php:468
+msgid "of %s"
+msgstr "din %s"
+
+#: includes/post-types.php:48
+msgid "Edit Rule"
+msgstr "Editează regula"
+
+#: includes/post-types.php:482
+msgid "No clean-up rules yet"
+msgstr "Încă nu există reguli de curățare"
+
+#: includes/post-types.php:483
+msgid "Find posts with the same title or content and decide which copy to keep. Nothing is removed until you review the results."
+msgstr "Găsește articolele cu același titlu sau conținut și decide ce copie păstrezi. Nu este înlăturat nimic până când nu verifici rezultatele."
+
+#: includes/post-types.php:487 includes/post-types.php:511
+msgid "Quick scan"
+msgstr "Scanare rapidă"
+
+#: includes/post-types.php:488
+msgid "Checks published posts for the same title and keeps the oldest copy. You see the results first; copies go to the Trash."
+msgstr "Caută același titlu în articolele publicate și păstrează cea mai veche copie. Mai întâi vezi rezultatele; copiile ajung la gunoi."
+
+#: includes/post-types.php:489
+msgid "Run a quick scan"
+msgstr "Pornește o scanare rapidă"
+
+#: includes/post-types.php:492 includes/post-types.php:494
+msgid "Create a rule"
+msgstr "Creează o regulă"
+
+#: includes/post-types.php:493
+msgid "Choose the post types, what counts as a duplicate, which copy stays and whether it runs on a schedule."
+msgstr "Alege tipurile de articole, ce se consideră duplicat, ce copie rămâne și dacă rulează după un program."
+
+#: includes/post-types.php:51
+msgid "View Rule"
+msgstr "Vezi regula"
+
+#: includes/post-types.php:52
+msgid "Search Rules"
+msgstr "Caută reguli"
+
+#: includes/post-types.php:53
+msgid "No rules found"
+msgstr "Nu am găsit nicio regulă"
+
+#: includes/post-types.php:54
+msgid "No rules found in Trash"
+msgstr "Nu am găsit nicio regulă la gunoi"
+
+#: includes/post-types.php:56
+msgid "Duplicate Posts"
+msgstr "Articole duplicate"
+
+#: includes/post-types.php:576
+msgid "No rule ID has been supplied."
+msgstr "Nu a fost furnizat niciun ID de regulă."
+
+#: includes/post-types.php:583 includes/run-campaign.php:259
+msgid "The supplied ID is not a rule."
+msgstr "ID-ul furnizat nu este al unei reguli."
+
+#: includes/post-types.php:598
+msgid "Automatic runs turned off for"
+msgstr "Rulări automate oprite pentru"
+
+#: includes/post-types.php:604
+msgid "Automatic runs turned on for"
+msgstr "Rulări automate pornite pentru"
+
+#: includes/post-types.php:607
+msgid "The schedule could not be changed. Reload the page and try again:"
+msgstr "Programul nu a putut fi modificat. Reîncarcă pagina și încearcă din nou:"
+
+#: includes/post-types.php:620
+msgid "History cleared for"
+msgstr "Istoric golit pentru"
+
+#: includes/post-types.php:665
+msgid "Edit"
+msgstr "Editează"
+
+#: includes/post-types.php:667
+msgid "Clear the history of this rule? This cannot be undone. The copies in the Trash stay there."
+msgstr "Golești istoricul acestei reguli? Nu se poate reveni. Copiile de la gunoi rămân acolo."
+
+#: includes/post-types.php:667
+msgid "Clear history"
+msgstr "Golește istoricul"
+
+#: includes/review-actions.php:168
+msgid "The database could not finish the search. Try again with fewer post types or categories, or comparing only the title."
+msgstr "Baza de date nu a putut finaliza căutarea. Încearcă din nou cu mai puține tipuri de articole sau categorii sau comparând doar titlul."
+
+#: includes/review-actions.php:234
+msgid "This rule was made with an add-on that is not active. It removes nothing until the add-on is active again."
+msgstr "Această regulă a fost făcută cu un supliment care nu este activ. Nu înlătură nimic până când suplimentul nu este din nou activ."
+
+#: includes/review-actions.php:295
+msgid "Select at least one copy to clean up."
+msgstr "Selectează cel puțin o copie de curățat."
+
+#: includes/review-actions.php:345
+msgid "This clean-up was stopped or has expired."
+msgstr "Această curățare a fost oprită sau a expirat."
+
+#: includes/review-actions.php:349 includes/run-campaign.php:273
+msgid "This rule is running right now. Wait a moment and try again."
+msgstr "Această regulă rulează chiar acum. Așteaptă puțin și încearcă din nou."
+
+#: includes/review-actions.php:366
+msgid "The database could not check which files are used by other posts. Try again in a moment."
+msgstr "Baza de date nu a putut verifica ce fișiere sunt folosite de alte articole. Încearcă din nou peste puțin timp."
+
+#: includes/review-actions.php:458
+msgid "“%s” restored."
+msgstr "„%s” a fost restaurat."
+
+#: includes/review-actions.php:502
+msgid "Scheduled"
+msgstr "Programat"
+
+#: includes/review-actions.php:502
+msgid "Manual"
+msgstr "Manual"
+
+#: includes/review-actions.php:53
+msgid "Your session expired. Reload the page and try again."
+msgstr "Sesiunea ta a expirat. Reîncarcă pagina și încearcă din nou."
+
+#: includes/review-actions.php:68 includes/review-actions.php:523
+msgid "This rule does not exist."
+msgstr "Această regulă nu există."
+
+#: includes/review-actions.php:92
+msgid "These results are too old. Scan again to clean up."
+msgstr "Aceste rezultate sunt prea vechi. Scanează din nou ca să cureți."
+
+#: includes/run-campaign.php:100
+msgid "-- Media kept: the post goes to the Trash, so its files are not touched."
+msgstr "-- Fișiere media păstrate: articolul ajunge la gunoi, deci fișierele lui nu sunt atinse."
+
+#: includes/run-campaign.php:172
+msgid "-- Image %s kept: it is not in the uploads folder."
+msgstr "-- Imaginea %s păstrată: nu este în dosarul de încărcări."
+
+#: includes/run-campaign.php:177
+msgid "-- Image %s kept: file not found in the uploads folder."
+msgstr "-- Imaginea %s păstrată: fișierul nu a fost găsit în dosarul de încărcări."
+
+#: includes/run-campaign.php:190
+msgid "-- Image %s kept: another post uses it."
+msgstr "-- Imaginea %s păstrată: o folosește alt articol."
+
+#: includes/run-campaign.php:197
+msgid "-- Image %1$s deleted (attachment %2$d)."
+msgstr "-- Imaginea %1$s ștearsă (atașament %2$d)."
+
+#: includes/run-campaign.php:204
+msgid "-- Image file %s deleted."
+msgstr "-- Fișierul imagine %s șters."
+
+#: includes/run-campaign.php:229
+msgid "History cleared."
+msgstr "Istoric golit."
+
+#: includes/run-campaign.php:231
+msgid "The history could not be cleared."
+msgstr "Istoricul nu a putut fi golit."
+
+#: includes/run-campaign.php:30
+msgid "-- Post %d skipped: not found or protected."
+msgstr "-- Articolul %d omis: nu a fost găsit sau este protejat."
+
+#: includes/run-campaign.php:308
+msgid "Deleting:"
+msgstr "Șterg:"
+
+#: includes/run-campaign.php:353
+msgid "Posts to delete"
+msgstr "Articole de șters"
+
+#: includes/run-campaign.php:357
+msgid "Post ID"
+msgstr "ID articol"
+
+#: includes/run-campaign.php:359
+msgid "Category"
+msgstr "Categorie"
+
+#: includes/run-campaign.php:360
+msgid "Post date"
+msgstr "Data articolului"
+
+#: includes/run-campaign.php:362
+msgid "ID of the kept post"
+msgstr "ID-ul articolului păstrat"
+
+#: includes/run-campaign.php:363
+msgid "Date of the kept post"
+msgstr "Data articolului păstrat"
+
+#: includes/run-campaign.php:396
+msgid "Attached file"
+msgstr "Fișier atașat"
+
+#: includes/run-campaign.php:405
+msgid "Image in the text"
+msgstr "Imagine în text"
+
+#: includes/run-campaign.php:406
+msgid "(in uploads: may be deleted if no other post uses it)"
+msgstr "(în dosarul de încărcări: poate fi ștearsă dacă nu o folosește alt articol)"
+
+#: includes/run-campaign.php:406
+msgid "(outside uploads: never deleted)"
+msgstr "(în afara dosarului de încărcări: nu este ștearsă niciodată)"
+
+#: includes/run-campaign.php:418
+msgid "Custom field"
+msgstr "Câmp personalizat"
+
+#: includes/run-campaign.php:425
+msgid "Open the post in a new tab"
+msgstr "Deschide articolul într-o filă nouă"
+
+#: includes/run-campaign.php:426
+msgid "View details"
+msgstr "Vezi detaliile"
+
+#: includes/run-campaign.php:438
+msgid "Total"
+msgstr "Total"
+
+#: includes/run-campaign.php:534
+msgid "Post %1$s (%2$s) could not be deleted."
+msgstr "Articolul %1$s (%2$s) nu a putut fi șters."
+
+#: includes/run-campaign.php:538
+msgid "\"%1$s\" (ID #%2$s) deleted."
+msgstr "\"%1$s\" (ID #%2$s) șters."
+
+#: includes/run-campaign.php:55
+msgid "-- Post %d skipped: it does not match the rule any more."
+msgstr "-- Articolul %d omis: nu se mai potrivește cu regula."
+
+#: includes/run-campaign.php:565
+msgid "%s copy removed."
+msgid_plural "%s copies removed."
+msgstr[0] "%s copie înlăturată."
+msgstr[1] "%s copii înlăturate."
+msgstr[2] "%s de copii înlăturate."
+
+#: includes/run-campaign.php:568 includes/run-campaign.php:571
+msgid "%s copy would be removed."
+msgid_plural "%s copies would be removed."
+msgstr[0] "%s copie ar fi înlăturată."
+msgstr[1] "%s copii ar fi înlăturate."
+msgstr[2] "%s de copii ar fi înlăturate."
+
+#: includes/run-campaign.php:64
+msgid "-- Post %d is already in the Trash."
+msgstr "-- Articolul %d este deja la gunoi."
+
+#: includes/run-campaign.php:72
+msgid "-- Post %d skipped: the Trash is turned off on this site."
+msgstr "-- Articolul %d omis: gunoiul este oprit pe acest site."
+
+#: includes/run-campaign.php:86
+msgid "-- Attachment %d kept: another post uses it."
+msgstr "-- Atașamentul %d păstrat: îl folosește alt articol."
+
+#: includes/run-campaign.php:92
+msgid "-- Attachment %d deleted."
+msgstr "-- Atașamentul %d șters."
+
+#: includes/settings/licenses-settings.php:107
+msgid "Enter the license key to receive updates."
+msgstr "Introdu cheia de licență ca să primești actualizări."
+
+#: includes/settings/licenses-settings.php:110 includes/settings/wpedpc_settings.php:91
+msgid "Learn more"
+msgstr "Află mai multe"
+
+#: includes/settings/licenses-settings.php:113
+msgid "Get this extension"
+msgstr "Obține această extensie"
+
+#: includes/settings/licenses-settings.php:125
+msgid "The license key of an add-on goes here, once the add-on is active."
+msgstr "Cheia de licență a unui supliment se introduce aici, după ce suplimentul este activ."
+
+#: includes/settings/licenses-settings.php:21
+msgid "Add-on for WP Delete Post Copies that also removes old posts: everything before a date, or older than a number of days, weeks, months or years."
+msgstr "Supliment pentru WP Delete Post Copies care înlătură și articolele vechi: tot ce este dinaintea unei date sau mai vechi de un număr de zile, săptămâni, luni sau ani."
+
+#: includes/settings/licenses-settings.php:93
+msgid "WP Delete Post Copies PRO"
+msgstr "WP Delete Post Copies PRO"
+
+#: includes/settings/licenses-settings.php:99
+msgid "Installed"
+msgstr "Instalat"
+
+#: includes/settings/wpedpc_settings.php:119
+msgid "The link has expired. Go back, reload the page and try again."
+msgstr "Legătura a expirat. Mergi înapoi, reîncarcă pagina și încearcă din nou."
+
+#: includes/settings/wpedpc_settings.php:133 includes/settings/wpedpc_settings.php:138
+msgid "Settings saved."
+msgstr "Setările au fost salvate."
+
+#: includes/settings/wpedpc_settings.php:29
+msgid "Posts no rule may touch"
+msgstr "Articole pe care nicio regulă nu le poate atinge"
+
+#: includes/settings/wpedpc_settings.php:30
+msgid "Use this for pages and posts that must never be removed, like your home page or legal notices."
+msgstr "Folosește această listă pentru paginile și articolele care nu trebuie înlăturate niciodată, cum ar fi prima pagină sau mențiunile legale."
+
+#: includes/settings/wpedpc_settings.php:52
+msgid "Always protected, without adding them here: %s (front page, posts page, privacy policy and shop pages)."
+msgstr "Protejate întotdeauna, fără să le adaugi aici: %s (pagina din față, pagina cu articole, politica de confidențialitate și paginile magazinului)."
+
+#: includes/settings/wpedpc_settings.php:54
+msgid "The front page, the posts page and the privacy policy page are always protected, once they are set in Settings › Reading and Settings › Privacy."
+msgstr "Pagina din față, pagina cu articole și pagina cu politica de confidențialitate sunt protejate întotdeauna, după ce sunt stabilite în Setări › Afișare și Setări › Confidențialitate."
+
+#: includes/settings/wpedpc_settings.php:67
+msgid "When the plugin is deleted"
+msgstr "Când modulul este șters"
+
+#: includes/settings/wpedpc_settings.php:68
+msgid "Deactivating the plugin always keeps your rules and history."
+msgstr "Dezactivarea modulului păstrează întotdeauna regulile și istoricul."
+
+#: includes/settings/wpedpc_settings.php:73
+msgid "Delete all rules, history and settings"
+msgstr "Șterge toate regulile, istoricul și setările"
+
+#: includes/settings/wpedpc_settings.php:75
+msgid "Takes effect only when you delete the plugin from the Plugins screen. Nothing is removed when you save this page."
+msgstr "Are efect doar când ștergi modulul din ecranul Module. Nu este înlăturat nimic când salvezi această pagină."
+
+#: includes/settings/wpedpc_settings.php:82
+msgid "Save Changes"
+msgstr "Salvează modificările"
+
+#: includes/settings/wpedpc_settings.php:86
+msgid "PRO add-on"
+msgstr "Supliment PRO"
+
+#: includes/settings/wpedpc_settings.php:88
+msgid "Delete posts by date"
+msgstr "Șterge articole după dată"
+
+#: includes/settings/wpedpc_settings.php:89
+msgid "The PRO add-on adds rules for old posts: remove what was published or last edited before a date, or keep only the last few months."
+msgstr "Suplimentul PRO adaugă reguli pentru articolele vechi: înlătură ce a fost publicat sau editat ultima dată înaintea unei date sau păstrează doar ultimele luni."
+
+#. translators: %s: link to the reviews page.
+#: includes/settings/wpedpc_settings.php:98
+msgid "Does this plugin help you? %s"
+msgstr "Te ajută acest modul? %s"
+
+#: includes/settings/wpedpc_settings.php:99
+msgid "Leave a review on WordPress.org"
+msgstr "Lasă o recenzie pe WordPress.org"
+
+#: includes/update-gate.php:104
+msgid "Update WP Delete Post Copies to %s first. The PRO update becomes available right after."
+msgstr "Actualizează mai întâi WP Delete Post Copies la %s. Actualizarea PRO devine disponibilă imediat după aceea."

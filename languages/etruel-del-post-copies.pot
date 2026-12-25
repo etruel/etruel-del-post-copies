@@ -1,152 +1,117 @@
-# Copyright (C) 2026 Etruel Developments LLC
+# Copyright (C) 2026 etruel Developments
 # This file is distributed under the same license as the WP Delete Post Copies plugin.
+#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WP Delete Post Copies 7.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/etruel-del-post-copies\n"
+"Report-Msgid-Bugs-To: https://etruel.com/my-account/support/\n"
+"POT-Creation-Date: 2026-12-25 23:35+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language-Team: Etruel Developments <translations@etruel.com>\n"
+"Language: en_US\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-28T14:49:16+00:00\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_x:1,2c;_ex:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c\n"
+"X-Poedit-Basepath: ..\n"
+"X-Textdomain-Support: yes\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: lang\n"
+"X-Poedit-SearchPathExcluded-1: tools\n"
 "X-Domain: etruel-del-post-copies\n"
 
-#. Plugin Name of the plugin
-#: edel-post-copies.php
-msgid "WP Delete Post Copies"
-msgstr ""
-
-#. Plugin URI of the plugin
-#: edel-post-copies.php
-msgid "https://etruel.com/downloads/wp-delete-post-copies/"
-msgstr ""
-
-#. Description of the plugin
-#: edel-post-copies.php
-msgid "Delete duplicate posts by title or content, including attachments, with powerful filters. Supports manual and scheduled cleanups."
-msgstr ""
-
-#. Author of the plugin
-#: edel-post-copies.php
-msgid "Etruel Developments LLC"
-msgstr ""
-
-#. Author URI of the plugin
-#: edel-post-copies.php
-msgid "https://etruel.com"
-msgstr ""
-
-#: edel-post-copies.php:65
-#: edel-post-copies.php:70
-msgid "Cheatin&#8217; huh?"
-msgstr ""
-
-#: edel-post-copies.php:162
-#: edel-post-copies.php:163
-#: edel-post-copies.php:238
-#: includes/meta-boxes-campaign.php:702
-#: includes/post-types.php:394
-#: includes/post-types.php:666
+#: edel-post-copies.php:168 edel-post-copies.php:169 edel-post-copies.php:245 includes/meta-boxes-campaign.php:741 includes/post-types.php:394 includes/post-types.php:666
 msgid "History"
 msgstr ""
 
-#: edel-post-copies.php:171
-#: edel-post-copies.php:172
-#: includes/meta-boxes-campaign.php:1041
-#: includes/settings/display-settings.php:22
-#: includes/settings/display-settings.php:40
+#: edel-post-copies.php:177 edel-post-copies.php:178 includes/meta-boxes-campaign.php:1080 includes/settings/display-settings.php:22 includes/settings/display-settings.php:40
 msgid "Settings"
 msgstr ""
 
-#: edel-post-copies.php:182
+#: edel-post-copies.php:188
 msgid "Every Five Minutes"
 msgstr ""
 
-#: edel-post-copies.php:239
+#: edel-post-copies.php:246
 msgid "Download CSV"
 msgstr ""
 
-#: edel-post-copies.php:241
+#: edel-post-copies.php:248
 msgid "Every run of every rule. Copies still in the Trash can be restored from here."
 msgstr ""
 
-#: edel-post-copies.php:243
+#: edel-post-copies.php:250
 msgid "Filter by rule"
 msgstr ""
 
-#: edel-post-copies.php:245
+#: edel-post-copies.php:252
 msgid "All rules"
 msgstr ""
 
-#: edel-post-copies.php:250
+#: edel-post-copies.php:257
 msgid "Filter by result"
 msgstr ""
 
-#: edel-post-copies.php:252
+#: edel-post-copies.php:259
 msgid "All results"
 msgstr ""
 
-#: edel-post-copies.php:253
-#: includes/meta-boxes-campaign.php:305
-#: includes/post-types.php:354
+#: edel-post-copies.php:260 includes/meta-boxes-campaign.php:344 includes/post-types.php:354
 msgid "Completed"
 msgstr ""
 
-#: edel-post-copies.php:254
-#: includes/meta-boxes-campaign.php:306
+#: edel-post-copies.php:261 includes/meta-boxes-campaign.php:345
 msgid "Nothing to clean up"
 msgstr ""
 
-#: edel-post-copies.php:255
-#: includes/meta-boxes-campaign.php:307
-#: includes/post-types.php:352
+#: edel-post-copies.php:262 includes/meta-boxes-campaign.php:346 includes/post-types.php:352
 msgid "Stopped"
 msgstr ""
 
-#: edel-post-copies.php:256
+#: edel-post-copies.php:263
 msgid "With errors"
 msgstr ""
 
-#: edel-post-copies.php:271
+#: edel-post-copies.php:278
 msgid "- WordPress 6.2 or higher needed!"
 msgstr ""
 
-#: edel-post-copies.php:275
+#: edel-post-copies.php:282
 msgid "- PHP 7.4 or higher needed!"
 msgstr ""
 
-#. translators: 1: etruel.com URL, 2: WordPress.org reviews URL.
+#: edel-post-copies.php:68 edel-post-copies.php:73
+msgid "Cheatin&#8217; huh?"
+msgstr ""
+
 #: includes/admin-footer.php:28
-#, php-format
 msgid "Thank you for using <a href=\"%1$s\" target=\"_blank\">WP Delete Post Copies</a>! Please <a href=\"%2$s\" target=\"_blank\">rate us</a> on <a href=\"%2$s\" target=\"_blank\">WordPress.org</a>"
 msgstr ""
 
-#. translators: %s: property name.
 #: includes/class-wpedpc-campaign.php:242
-#, php-format
 msgid "Can't get property %s"
 msgstr ""
 
-#: includes/class-wpedpc-campaign.php:263
-msgid "New Campaign of Deletes"
+#: includes/class-wpedpc-campaign.php:263 includes/post-types.php:49
+msgid "New Rule"
 msgstr ""
 
-#: includes/class-wpedpc-cleaner.php:151
+#: includes/class-wpedpc-cleaner.php:271
 msgid "This post is not in the Trash any more."
 msgstr ""
 
-#: includes/class-wpedpc-cleaner.php:154
+#: includes/class-wpedpc-cleaner.php:274
 msgid "This post was not moved to the Trash by Duplicate Posts."
 msgstr ""
 
-#: includes/class-wpedpc-cleaner.php:157
+#: includes/class-wpedpc-cleaner.php:277
 msgid "You are not allowed to restore this post."
 msgstr ""
 
-#: includes/class-wpedpc-cleaner.php:164
+#: includes/class-wpedpc-cleaner.php:284
 msgid "The post could not be restored."
 msgstr ""
 
@@ -314,8 +279,7 @@ msgstr ""
 msgid "In that box you can:"
 msgstr ""
 
-#: includes/class-wpedpc-help.php:173
-#: includes/class-wpedpc-help.php:203
+#: includes/class-wpedpc-help.php:173 includes/class-wpedpc-help.php:203 includes/class-wpedpc-help.php:218
 msgid "Clean up:"
 msgstr ""
 
@@ -444,7 +408,7 @@ msgid "A rule is made in three steps. You can go back to any step at any time wi
 msgstr ""
 
 #: includes/class-wpedpc-help.php:216
-msgid "1. What to compare:"
+msgid "What to compare:"
 msgstr ""
 
 #: includes/class-wpedpc-help.php:216
@@ -452,15 +416,11 @@ msgid "you choose what makes two posts “the same”, where to look, which copy
 msgstr ""
 
 #: includes/class-wpedpc-help.php:217
-msgid "2. Review:"
+msgid "Review:"
 msgstr ""
 
 #: includes/class-wpedpc-help.php:217
 msgid "the list of what was found. Nothing has been removed yet. Here you can untick posts, keep a different copy or skip one."
-msgstr ""
-
-#: includes/class-wpedpc-help.php:218
-msgid "3. Clean up:"
 msgstr ""
 
 #: includes/class-wpedpc-help.php:218
@@ -479,8 +439,7 @@ msgstr ""
 msgid "First choose what the rule removes. Without add-ons, it removes duplicate posts. With WP Delete Post Copies PRO you can also choose “Old posts”, which removes posts older than a date."
 msgstr ""
 
-#: includes/class-wpedpc-help.php:227
-#: includes/meta-boxes-campaign.php:765
+#: includes/class-wpedpc-help.php:227 includes/meta-boxes-campaign.php:804
 msgid "What counts as a duplicate"
 msgstr ""
 
@@ -516,13 +475,11 @@ msgstr ""
 msgid "“Rain in Madrid” (Monday) and “Rain in Madrid” (Tuesday) with different text: “Same title” finds them, “Same title and content” does not."
 msgstr ""
 
-#: includes/class-wpedpc-help.php:235
-#: includes/meta-boxes-campaign.php:709
+#: includes/class-wpedpc-help.php:235 includes/meta-boxes-campaign.php:748
 msgid "What to compare"
 msgstr ""
 
-#: includes/class-wpedpc-help.php:239
-#: includes/meta-boxes-campaign.php:787
+#: includes/class-wpedpc-help.php:239 includes/meta-boxes-campaign.php:826
 msgid "Which copy stays"
 msgstr ""
 
@@ -578,8 +535,7 @@ msgstr ""
 msgid "In step 2 you can still choose another copy in any group with “Keep this one”."
 msgstr ""
 
-#: includes/class-wpedpc-help.php:254
-#: includes/meta-boxes-campaign.php:757
+#: includes/class-wpedpc-help.php:254 includes/meta-boxes-campaign.php:796
 msgid "Where to look"
 msgstr ""
 
@@ -639,8 +595,7 @@ msgstr ""
 msgid "the copies, their comments and their custom fields are erased at once. There is no way back."
 msgstr ""
 
-#: includes/class-wpedpc-help.php:271
-#: includes/meta-boxes-campaign.php:819
+#: includes/class-wpedpc-help.php:271 includes/meta-boxes-campaign.php:858
 msgid "Attached files"
 msgstr ""
 
@@ -656,8 +611,7 @@ msgstr ""
 msgid "A copy has photo.jpg attached and the kept post uses logo.png, which the copy also shows. With “Delete files attached only to the removed posts”, photo.jpg is deleted and logo.png stays."
 msgstr ""
 
-#: includes/class-wpedpc-help.php:279
-#: includes/meta-boxes-campaign.php:1063
+#: includes/class-wpedpc-help.php:279 includes/meta-boxes-campaign.php:1102
 msgid "Run automatically"
 msgstr ""
 
@@ -705,8 +659,7 @@ msgstr ""
 msgid "WordPress runs scheduled tasks when someone visits the site. On a site with very few visits, a run may start a little late."
 msgstr ""
 
-#: includes/class-wpedpc-help.php:293
-#: includes/meta-boxes-campaign.php:858
+#: includes/class-wpedpc-help.php:293 includes/meta-boxes-campaign.php:897
 msgid "Step 2: Review"
 msgstr ""
 
@@ -922,8 +875,7 @@ msgstr ""
 msgid "Saving this page with the box ticked does not delete anything by itself."
 msgstr ""
 
-#: includes/class-wpedpc-help.php:374
-#: includes/settings/display-settings.php:23
+#: includes/class-wpedpc-help.php:374 includes/settings/display-settings.php:23
 msgid "License"
 msgstr ""
 
@@ -963,62 +915,15 @@ msgstr ""
 msgid "History of all rules"
 msgstr ""
 
-#. translators: %s: number of minutes.
-#: includes/class-wpedpc-schedule.php:68
-#: includes/class-wpedpc-schedule.php:306
-#, php-format
-msgid "Every %s minute"
-msgid_plural "Every %s minutes"
-msgstr[0] ""
-msgstr[1] ""
-
-#: includes/class-wpedpc-schedule.php:71
-#: includes/class-wpedpc-schedule.php:310
-msgid "Every hour"
-msgstr ""
-
-#. translators: %s: number of hours.
-#: includes/class-wpedpc-schedule.php:74
-#: includes/class-wpedpc-schedule.php:313
-#, php-format
-msgid "Every %s hour"
-msgid_plural "Every %s hours"
-msgstr[0] ""
-msgstr[1] ""
-
-#: includes/class-wpedpc-schedule.php:84
-msgid "minute"
-msgstr ""
-
-#: includes/class-wpedpc-schedule.php:85
-msgid "hour"
-msgstr ""
-
-#: includes/class-wpedpc-schedule.php:86
-msgid "day of the month"
-msgstr ""
-
-#: includes/class-wpedpc-schedule.php:87
-msgid "month"
-msgstr ""
-
-#: includes/class-wpedpc-schedule.php:88
-msgid "day of the week"
-msgstr ""
-
 #: includes/class-wpedpc-schedule.php:122
 msgid "A cron expression has 5 parts separated by spaces: minute, hour, day of the month, month and day of the week."
 msgstr ""
 
-#. translators: 1: field name, e.g. "hour"; 2: what was typed.
 #: includes/class-wpedpc-schedule.php:137
-#, php-format
 msgid "The %1$s part (“%2$s”) is not valid."
 msgstr ""
 
-#. translators: 1: field name, e.g. "hour"; 2: lowest value; 3: highest value.
 #: includes/class-wpedpc-schedule.php:159
-#, php-format
 msgid "The %1$s must be between %2$d and %3$d."
 msgstr ""
 
@@ -1026,15 +931,11 @@ msgstr ""
 msgid "This schedule never runs (for example, 31 February)."
 msgstr ""
 
-#. translators: 1: "Every 6 hours"; 2: minute, e.g. 15.
 #: includes/class-wpedpc-schedule.php:317
-#, php-format
 msgid "%1$s, at minute %2$d"
 msgstr ""
 
-#. translators: %s: number of runs.
 #: includes/class-wpedpc-schedule.php:331
-#, php-format
 msgid "%s time a day"
 msgid_plural "%s times a day"
 msgstr[0] ""
@@ -1048,45 +949,33 @@ msgstr ""
 msgid "on weekends"
 msgstr ""
 
-#. translators: %s: list of weekdays.
 #: includes/class-wpedpc-schedule.php:347
 msgid "on %l"
 msgstr ""
 
-#. translators: %s: list of days of the month, e.g. "1 and 15".
 #: includes/class-wpedpc-schedule.php:353
 msgid "on day %l of the month"
 msgid_plural "on days %l of the month"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: 1: "on day 1 of the month"; 2: "on Monday".
 #: includes/class-wpedpc-schedule.php:357
-#, php-format
 msgid "%1$s or %2$s"
 msgstr ""
 
-#. translators: %s: list of months.
 #: includes/class-wpedpc-schedule.php:368
 msgid "in %l"
 msgstr ""
 
-#. translators: 1: "on Monday and Friday"; 2: list of times.
 #: includes/class-wpedpc-schedule.php:374
-#, php-format
 msgid "%1$s at %2$s"
 msgstr ""
 
-#. translators: %s: list of times.
 #: includes/class-wpedpc-schedule.php:377
-#, php-format
 msgid "every day at %s"
 msgstr ""
 
-#. translators: 1: schedule text, e.g. "Every 6 hours"; 2: extra detail, e.g. "on Monday" or "in January".
-#: includes/class-wpedpc-schedule.php:381
-#: includes/class-wpedpc-schedule.php:385
-#, php-format
+#: includes/class-wpedpc-schedule.php:381 includes/class-wpedpc-schedule.php:385
 msgid "%1$s, %2$s"
 msgstr ""
 
@@ -1114,9 +1003,7 @@ msgstr ""
 msgid "Enter at least one time."
 msgstr ""
 
-#. translators: %d: maximum number of times.
 #: includes/class-wpedpc-schedule.php:586
-#, php-format
 msgid "Use at most %d times a day."
 msgstr ""
 
@@ -1124,1071 +1011,1033 @@ msgstr ""
 msgid "Rules are checked every 5 minutes, so the shortest interval is 5 minutes."
 msgstr ""
 
+#: includes/class-wpedpc-schedule.php:68 includes/class-wpedpc-schedule.php:306
+msgid "Every %s minute"
+msgid_plural "Every %s minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wpedpc-schedule.php:71 includes/class-wpedpc-schedule.php:310
+msgid "Every hour"
+msgstr ""
+
+#: includes/class-wpedpc-schedule.php:74 includes/class-wpedpc-schedule.php:313
+msgid "Every %s hour"
+msgid_plural "Every %s hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wpedpc-schedule.php:84
+msgid "minute"
+msgstr ""
+
+#: includes/class-wpedpc-schedule.php:85
+msgid "hour"
+msgstr ""
+
+#: includes/class-wpedpc-schedule.php:86
+msgid "day of the month"
+msgstr ""
+
+#: includes/class-wpedpc-schedule.php:87
+msgid "month"
+msgstr ""
+
+#: includes/class-wpedpc-schedule.php:88
+msgid "day of the week"
+msgstr ""
+
 #: includes/class-wpedpc-select2.php:26
 msgid "Insufficient permissions"
 msgstr ""
 
-#. translators: %s: number of posts.
-#: includes/meta-boxes-campaign.php:146
-#, php-format
+#: includes/meta-boxes-campaign.php:1027
+msgid "Post status"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1028
+msgid "Published"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1029
+msgid "More statuses"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1045
+msgid "Categories"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1046
+msgid "All categories"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1047
+msgid "Only posts in these categories"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1069 includes/settings/wpedpc_settings.php:33
+msgid "Search posts by title"
+msgstr ""
+
+#. translators: %s: link to the Settings screen.
+#: includes/meta-boxes-campaign.php:1079
+msgid "These posts are never removed by this rule. Posts protected in %s are skipped by every rule, and so are the front page, the posts page and the privacy policy page."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1082
+msgid "Advanced: protect by ID"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1083
+msgid "Post IDs separated by commas"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1108
+msgid "Optional. Automatic runs skip the review step and do what you chose above for the removed posts."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1110
+msgid "The new schedule was not valid, so it was not saved. The rule keeps its previous schedule, shown below."
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1114
+msgid "How often"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1116
+msgid "At regular intervals"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1117
+msgid "On certain days of the week"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1118
+msgid "Once a month"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1119
+msgid "Advanced: cron expression"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1122
+msgid "Interval"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1130
+msgid "on day"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1136
+msgid "of every month"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1140
+msgid "Days"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1147
+msgid "Every day"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1148
+msgid "Weekdays"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1149
+msgid "Weekends"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1153
+msgctxt "time of the day"
+msgid "At"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1158
+msgid "Remove this time"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1162
+msgid "+ Add a time"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1165
+msgid "Cron expression"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1171
+msgid "Five parts separated by spaces: minute, hour, day of the month, month and day of the week. For example, %1$s runs every Monday at 02:30 and %2$s runs on the 1st and 15th of every month at 06:00."
+msgstr ""
+
+#. translators: 1: time zone name; 2: link to Settings > General.
+#: includes/meta-boxes-campaign.php:1183
+msgid "Times use the site time zone (%1$s). %2$s"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1185
+msgid "Change it"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1192
+msgid "Up to"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:1194
+msgid "copies per run"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:184
 msgid "Scanning %s posts…"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:147
+#: includes/meta-boxes-campaign.php:185
 msgid "The scan could not finish."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:148
+#: includes/meta-boxes-campaign.php:186
 msgid "Try again"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:149
+#: includes/meta-boxes-campaign.php:187
 msgid "duplicate group"
 msgid_plural "duplicate groups"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/meta-boxes-campaign.php:150
+#: includes/meta-boxes-campaign.php:188
 msgid "extra copy"
 msgid_plural "extra copies"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/meta-boxes-campaign.php:151
+#: includes/meta-boxes-campaign.php:189
 msgid "attached file"
 msgid_plural "attached files"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/meta-boxes-campaign.php:152
+#: includes/meta-boxes-campaign.php:190
 msgid "copy to remove"
 msgid_plural "copies to remove"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/meta-boxes-campaign.php:153
-#: includes/meta-boxes-campaign.php:154
+#: includes/meta-boxes-campaign.php:191 includes/meta-boxes-campaign.php:192
 msgid "post to remove"
 msgid_plural "posts to remove"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/meta-boxes-campaign.php:155
+#: includes/meta-boxes-campaign.php:193
 msgid "post kept"
 msgid_plural "posts kept"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/meta-boxes-campaign.php:156
+#: includes/meta-boxes-campaign.php:194
 msgid "1 file"
 msgstr ""
 
-#. translators: %s: number of files.
-#: includes/meta-boxes-campaign.php:158
-#, php-format
+#: includes/meta-boxes-campaign.php:196
 msgid "%s files"
 msgstr ""
 
-#. translators: 1: number of posts, 2: compared fields, 3: seconds.
-#: includes/meta-boxes-campaign.php:160
-#, php-format
+#: includes/meta-boxes-campaign.php:198
 msgid "Scanned %1$s posts by %2$s in %3$s s."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:161
+#: includes/meta-boxes-campaign.php:199
 msgid "title"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:162
+#: includes/meta-boxes-campaign.php:200
 msgid "content"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:163
+#: includes/meta-boxes-campaign.php:201
 msgid "title and content"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:164
+#: includes/meta-boxes-campaign.php:202
 msgid "Scan again"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:165
+#: includes/meta-boxes-campaign.php:203
 msgid "Select all"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:166
+#: includes/meta-boxes-campaign.php:204
 msgid "Keep"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:167
+#: includes/meta-boxes-campaign.php:205
 msgid "Remove"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:168
+#: includes/meta-boxes-campaign.php:206
 msgid "Skipped"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:169
+#: includes/meta-boxes-campaign.php:207
 msgid "Skip"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:170
+#: includes/meta-boxes-campaign.php:208
 msgid "Undo skip"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:171
+#: includes/meta-boxes-campaign.php:209
 msgid "Keep this one"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:172
+#: includes/meta-boxes-campaign.php:210
 msgid "View"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:173
+#: includes/meta-boxes-campaign.php:211
 msgid "Filter by title"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:174
+#: includes/meta-boxes-campaign.php:212
 msgid "Expand all"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:175
+#: includes/meta-boxes-campaign.php:213
 msgid "Collapse all"
 msgstr ""
 
-#. translators: %s: number of copies.
-#: includes/meta-boxes-campaign.php:177
-#, php-format
+#: includes/meta-boxes-campaign.php:215
 msgid "%s copy"
 msgid_plural "%s copies"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: 1: kept, 2: removed.
-#: includes/meta-boxes-campaign.php:179
-#, php-format
+#: includes/meta-boxes-campaign.php:217
 msgid "keep %1$s, remove %2$s"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:180
+#: includes/meta-boxes-campaign.php:218
 msgid "No duplicates found with these settings."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:181
+#: includes/meta-boxes-campaign.php:219
 msgid "Try comparing by title only, or include more post types or statuses."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:182
+#: includes/meta-boxes-campaign.php:220
 msgid "Change settings"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:183
+#: includes/meta-boxes-campaign.php:221
 msgid "No groups match this filter."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:184
+#: includes/meta-boxes-campaign.php:222
 msgid "copy selected"
 msgid_plural "copies selected"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/meta-boxes-campaign.php:185
+#: includes/meta-boxes-campaign.php:223
 msgid "post selected"
 msgid_plural "posts selected"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of groups.
-#: includes/meta-boxes-campaign.php:187
-#, php-format
+#: includes/meta-boxes-campaign.php:225
 msgid "from %s group"
 msgid_plural "from %s groups"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of copies.
-#: includes/meta-boxes-campaign.php:189
-#, php-format
+#: includes/meta-boxes-campaign.php:227
 msgid "Clean up %s copy"
 msgid_plural "Clean up %s copies"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of posts.
-#: includes/meta-boxes-campaign.php:191
-#, php-format
+#: includes/meta-boxes-campaign.php:229
 msgid "Clean up %s post"
 msgid_plural "Clean up %s posts"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: 1: number of posts, 2: compared fields (not used), 3: seconds.
-#: includes/meta-boxes-campaign.php:193
-#, php-format
+#: includes/meta-boxes-campaign.php:231
 msgid "Checked %1$s posts in %3$s s."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:194
+#: includes/meta-boxes-campaign.php:232
 msgid "No posts match this rule."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:195
+#: includes/meta-boxes-campaign.php:233
 msgid "Try another date, or include more post types, statuses or categories."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:196
+#: includes/meta-boxes-campaign.php:234
 msgid "Posts selected by date (PRO)"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:197
-msgid "These posts come from “Delete by date”: there is no kept copy."
+#: includes/meta-boxes-campaign.php:235
+msgid "These posts were chosen by their date: there is no kept copy."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:198
-msgid "Only the first 5,000 groups are listed. The clean-up still covers all of them."
+#: includes/meta-boxes-campaign.php:236
+msgid "These are the first 1,000 posts to remove. Clean them up and scan again to continue with the rest."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:199
+#: includes/meta-boxes-campaign.php:237
 msgid "Page"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:200
+#: includes/meta-boxes-campaign.php:238
 msgid "of"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:201
+#: includes/meta-boxes-campaign.php:239
 msgid "Previous page"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:202
+#: includes/meta-boxes-campaign.php:240
 msgid "Next page"
 msgstr ""
 
-#. translators: 1: done, 2: total.
-#: includes/meta-boxes-campaign.php:204
-#, php-format
+#: includes/meta-boxes-campaign.php:242
 msgid "%1$s of %2$s"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:205
+#: includes/meta-boxes-campaign.php:243
 msgid "Moving copies to the Trash…"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:206
+#: includes/meta-boxes-campaign.php:244
 msgid "Deleting copies permanently…"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:207
+#: includes/meta-boxes-campaign.php:245
+msgid "Checking which files other posts use…"
+msgstr ""
+
+#: includes/meta-boxes-campaign.php:246
 msgid "Stop"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:208
+#: includes/meta-boxes-campaign.php:247
 msgid "Stopping after this batch…"
 msgstr ""
 
-#. translators: %s: number of copies.
-#: includes/meta-boxes-campaign.php:210
-#, php-format
+#: includes/meta-boxes-campaign.php:249
 msgid "%s copy moved to Trash"
 msgid_plural "%s copies moved to Trash"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of posts.
-#: includes/meta-boxes-campaign.php:212
-#, php-format
+#: includes/meta-boxes-campaign.php:251
 msgid "%s post moved to Trash"
 msgid_plural "%s posts moved to Trash"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of posts.
-#: includes/meta-boxes-campaign.php:214
-#, php-format
+#: includes/meta-boxes-campaign.php:253
 msgid "%s post deleted permanently"
 msgid_plural "%s posts deleted permanently"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of posts.
-#: includes/meta-boxes-campaign.php:216
-#, php-format
+#: includes/meta-boxes-campaign.php:255
 msgid "Stopped. %s post was removed before stopping."
 msgid_plural "Stopped. %s posts were removed before stopping."
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of copies.
-#: includes/meta-boxes-campaign.php:218
-#, php-format
+#: includes/meta-boxes-campaign.php:257
 msgid "%s copy deleted permanently"
 msgid_plural "%s copies deleted permanently"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of copies.
-#: includes/meta-boxes-campaign.php:220
-#, php-format
+#: includes/meta-boxes-campaign.php:259
 msgid "Stopped. %s copy was removed before stopping."
 msgid_plural "Stopped. %s copies were removed before stopping."
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of errors.
-#: includes/meta-boxes-campaign.php:222
-#: includes/meta-boxes-campaign.php:309
-#: includes/post-types.php:350
-#, php-format
+#: includes/meta-boxes-campaign.php:261 includes/meta-boxes-campaign.php:348 includes/post-types.php:350
 msgid "%s error"
 msgid_plural "%s errors"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of posts.
-#: includes/meta-boxes-campaign.php:224
-#, php-format
+#: includes/meta-boxes-campaign.php:263
 msgid "%s post kept"
 msgid_plural "%s posts kept"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of seconds.
-#: includes/meta-boxes-campaign.php:226
-#, php-format
+#: includes/meta-boxes-campaign.php:265
 msgid "took %s second"
 msgid_plural "took %s seconds"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/meta-boxes-campaign.php:227
+#: includes/meta-boxes-campaign.php:266
 msgid "View Trash"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:228
+#: includes/meta-boxes-campaign.php:267
 msgid "Download report (CSV)"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:229
+#: includes/meta-boxes-campaign.php:268
 msgid "See history"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:230
+#: includes/meta-boxes-campaign.php:269
 msgid "Delete copies permanently?"
 msgstr ""
 
-#. translators: %s: number of copies.
-#: includes/meta-boxes-campaign.php:232
-#, php-format
+#: includes/meta-boxes-campaign.php:271
 msgid "%s post will be deleted with its comments and custom fields. This cannot be undone."
 msgid_plural "%s posts will be deleted with their comments and custom fields. This cannot be undone."
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of files.
-#: includes/meta-boxes-campaign.php:234
-#, php-format
+#: includes/meta-boxes-campaign.php:273
 msgid "Files used only by these copies will be deleted too: up to %s file."
 msgid_plural "Files used only by these copies will be deleted too: up to %s files."
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number to type.
-#: includes/meta-boxes-campaign.php:236
-#, php-format
+#: includes/meta-boxes-campaign.php:275
 msgid "Type %s to confirm"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:237
-#: includes/meta-boxes-campaign.php:902
+#: includes/meta-boxes-campaign.php:276 includes/meta-boxes-campaign.php:941
 msgid "Cancel"
 msgstr ""
 
-#. translators: %s: number of copies.
-#: includes/meta-boxes-campaign.php:239
-#, php-format
+#: includes/meta-boxes-campaign.php:278
 msgid "Delete %s copy permanently"
 msgid_plural "Delete %s copies permanently"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of copies.
-#: includes/meta-boxes-campaign.php:241
-#, php-format
+#: includes/meta-boxes-campaign.php:280
 msgid "Move %s copy to Trash"
 msgid_plural "Move %s copies to Trash"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of posts.
-#: includes/meta-boxes-campaign.php:243
-#, php-format
+#: includes/meta-boxes-campaign.php:282
 msgid "Move %s post to Trash"
 msgid_plural "Move %s posts to Trash"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of posts.
-#: includes/meta-boxes-campaign.php:245
-#, php-format
+#: includes/meta-boxes-campaign.php:284
 msgid "Delete %s post permanently"
 msgid_plural "Delete %s posts permanently"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/meta-boxes-campaign.php:246
+#: includes/meta-boxes-campaign.php:285
 msgid "Delete posts permanently?"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:247
+#: includes/meta-boxes-campaign.php:286
 msgid "Unsaved changes"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:248
-#: includes/meta-boxes-campaign.php:849
+#: includes/meta-boxes-campaign.php:287 includes/meta-boxes-campaign.php:888
 msgid "All changes saved"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:249
-#: includes/meta-boxes-campaign.php:880
+#: includes/meta-boxes-campaign.php:288 includes/meta-boxes-campaign.php:919
 msgid "Save and close"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:250
+#: includes/meta-boxes-campaign.php:289
 msgid "Back to Rules"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:252
+#: includes/meta-boxes-campaign.php:291
 msgid "No duplicates to remove right now."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:253
+#: includes/meta-boxes-campaign.php:292
 msgid "No posts to remove right now."
 msgstr ""
 
-#. translators: %s: number of copies.
-#: includes/meta-boxes-campaign.php:255
-#, php-format
+#: includes/meta-boxes-campaign.php:294
 msgid "%s copy would be removed"
 msgid_plural "%s copies would be removed"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of posts.
-#: includes/meta-boxes-campaign.php:257
-#, php-format
+#: includes/meta-boxes-campaign.php:296
 msgid "%s post would be removed"
 msgid_plural "%s posts would be removed"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/meta-boxes-campaign.php:258
+#: includes/meta-boxes-campaign.php:297
 msgid "Checking what this rule would remove…"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:259
+#: includes/meta-boxes-campaign.php:298
 msgid "See the list"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:260
+#: includes/meta-boxes-campaign.php:299
 msgid "Review and choose in the editor"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:261
+#: includes/meta-boxes-campaign.php:300
 msgid "Close"
 msgstr ""
 
-#. translators: %s: rule name.
-#: includes/meta-boxes-campaign.php:263
-#, php-format
+#: includes/meta-boxes-campaign.php:302
 msgid "What “%s” would remove"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:264
+#: includes/meta-boxes-campaign.php:303
 msgid "One line per group of duplicates: the post that stays and the copies that go."
 msgstr ""
 
-#. translators: 1: ID of the post kept, 2: IDs of the copies removed.
-#: includes/meta-boxes-campaign.php:266
-#, php-format
+#: includes/meta-boxes-campaign.php:305
 msgid "Keeps #%1$s · removes %2$s"
 msgstr ""
 
-#. translators: %s: number of lines not shown.
-#: includes/meta-boxes-campaign.php:268
-#, php-format
+#: includes/meta-boxes-campaign.php:307
 msgid "And %s more. The editor shows them all."
 msgstr ""
 
-#. translators: %s: rule name.
-#: includes/meta-boxes-campaign.php:270
-#, php-format
+#: includes/meta-boxes-campaign.php:309
 msgid "Last run of “%s”"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:271
+#: includes/meta-boxes-campaign.php:310
 msgid "Open the full history"
 msgstr ""
 
-#. translators: %s: number of posts.
-#: includes/meta-boxes-campaign.php:273
-#, php-format
+#: includes/meta-boxes-campaign.php:312
 msgid "%s removed, just now"
 msgid_plural "%s removed, just now"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of files.
-#: includes/meta-boxes-campaign.php:275
-#, php-format
+#: includes/meta-boxes-campaign.php:314
 msgid "%s file deleted"
 msgid_plural "%s files deleted"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of files.
-#: includes/meta-boxes-campaign.php:277
-#, php-format
+#: includes/meta-boxes-campaign.php:316
 msgid "%s file kept (another post uses it)"
 msgid_plural "%s files kept (another post uses them)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/meta-boxes-campaign.php:278
+#: includes/meta-boxes-campaign.php:317
 msgid "This rule also runs on its schedule. You do not have to clean up now: “Save and close” leaves the copies to the next automatic run."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:279
+#: includes/meta-boxes-campaign.php:318
 msgid "This rule also runs on its schedule. You do not have to clean up now: “Save and close” leaves these posts to the next automatic run."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:280
+#: includes/meta-boxes-campaign.php:319
 msgid "Automatic runs do not use the choices you made here"
 msgstr ""
 
-#. translators: %s: number of posts.
-#: includes/meta-boxes-campaign.php:282
-#, php-format
+#: includes/meta-boxes-campaign.php:321
 msgid "You chose to keep %s post that the rule removes. The next automatic run would remove it."
 msgid_plural "You chose to keep %s posts that the rule removes. The next automatic run would remove them."
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of posts.
-#: includes/meta-boxes-campaign.php:284
-#, php-format
+#: includes/meta-boxes-campaign.php:323
 msgid "Add %s post to “Never touch these posts” so this rule always keeps it"
 msgid_plural "Add these %s posts to “Never touch these posts” so this rule always keeps them"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/meta-boxes-campaign.php:285
+#: includes/meta-boxes-campaign.php:324
 msgid "The copies go to the Trash"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:286
+#: includes/meta-boxes-campaign.php:325
 msgid "You can restore them from the Trash or from the History of this rule."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:287
+#: includes/meta-boxes-campaign.php:326
 msgid "The copies are deleted permanently"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:288
+#: includes/meta-boxes-campaign.php:327
 msgid "The posts go to the Trash"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:289
+#: includes/meta-boxes-campaign.php:328
 msgid "The posts are deleted permanently"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:290
+#: includes/meta-boxes-campaign.php:329
 msgid "Their comments and custom fields are deleted too. This cannot be undone."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:291
+#: includes/meta-boxes-campaign.php:330
 msgid "Files attached only to them are deleted too."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:292
+#: includes/meta-boxes-campaign.php:331
 msgid "Images found in their text are deleted too."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:293
-#: includes/meta-boxes-campaign.php:1174
+#: includes/meta-boxes-campaign.php:332 includes/meta-boxes-campaign.php:1213
 msgid "Next runs:"
 msgstr ""
 
 #. translators: %s: number of the time.
-#: includes/meta-boxes-campaign.php:295
-#: includes/meta-boxes-campaign.php:1118
-#, php-format
+#: includes/meta-boxes-campaign.php:334 includes/meta-boxes-campaign.php:1157
 msgid "Time %s"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:296
+#: includes/meta-boxes-campaign.php:335
 msgid "The schedule is not valid. Fix it before saving."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:297
+#: includes/meta-boxes-campaign.php:336
 msgid "A clean-up is running. If you leave, it stops after the current batch."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:298
+#: includes/meta-boxes-campaign.php:337
 msgid "No runs yet. They appear here after the first clean-up."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:299
+#: includes/meta-boxes-campaign.php:338
 msgid "When"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:300
+#: includes/meta-boxes-campaign.php:339
 msgid "Started by"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:301
+#: includes/meta-boxes-campaign.php:340
 msgid "Result"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:302
+#: includes/meta-boxes-campaign.php:341
 msgid "Removed"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:303
+#: includes/meta-boxes-campaign.php:342
 msgid "Took"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:304
-#: includes/meta-boxes-campaign.php:700
-#: includes/post-types.php:45
-#: includes/post-types.php:93
+#: includes/meta-boxes-campaign.php:343 includes/meta-boxes-campaign.php:739 includes/post-types.php:45 includes/post-types.php:93
 msgid "Rule"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:310
+#: includes/meta-boxes-campaign.php:349
 msgid "to Trash"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:311
+#: includes/meta-boxes-campaign.php:350
 msgid "deleted"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:312
+#: includes/meta-boxes-campaign.php:351
 msgid "In Trash"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:313
+#: includes/meta-boxes-campaign.php:352
 msgid "Restore"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:314
+#: includes/meta-boxes-campaign.php:353
 msgid "Restored"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:315
+#: includes/meta-boxes-campaign.php:354
 msgid "Trash emptied"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:316
+#: includes/meta-boxes-campaign.php:355
 msgid "Deleted"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:317
+#: includes/meta-boxes-campaign.php:356
 msgid "Error"
 msgstr ""
 
-#. translators: %s: post ID.
-#: includes/meta-boxes-campaign.php:319
-#, php-format
+#: includes/meta-boxes-campaign.php:358
 msgid "duplicate of #%s"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:320
+#: includes/meta-boxes-campaign.php:359
 msgid "The list of posts is only kept for the last 30 runs."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:321
+#: includes/meta-boxes-campaign.php:360
 msgid "The server did not answer. Check your connection and try again."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:322
+#: includes/meta-boxes-campaign.php:361
 msgid "s"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:415
-#: includes/post-types.php:505
-#: includes/review-actions.php:53
-#: includes/review-actions.php:502
+#: includes/meta-boxes-campaign.php:454 includes/post-types.php:505 includes/review-actions.php:56 includes/review-actions.php:557
 msgid "You are not allowed to do this."
 msgstr ""
 
-#. translators: 1: rule name, 2: date and time of the next run.
-#: includes/meta-boxes-campaign.php:634
-#, php-format
+#: includes/meta-boxes-campaign.php:673
 msgid "Rule “%1$s” saved. Next automatic run: %2$s."
 msgstr ""
 
-#. translators: %s: rule name.
-#: includes/meta-boxes-campaign.php:637
-#, php-format
+#: includes/meta-boxes-campaign.php:676
 msgid "Rule “%s” saved. It runs only when you start it."
 msgstr ""
 
-#. translators: %s: date and time of the next run.
-#: includes/meta-boxes-campaign.php:653
-#, php-format
+#: includes/meta-boxes-campaign.php:692
 msgid "Scheduled, next run %s"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:656
-#: includes/post-types.php:402
+#: includes/meta-boxes-campaign.php:695 includes/post-types.php:402
 msgid "Runs when you start it"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:692
-#: includes/post-types.php:44
-#: includes/post-types.php:50
-#: includes/post-types.php:94
+#: includes/meta-boxes-campaign.php:731 includes/post-types.php:44 includes/post-types.php:50 includes/post-types.php:94
 msgid "Rules"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:692
-#: includes/meta-boxes-campaign.php:694
+#: includes/meta-boxes-campaign.php:731 includes/meta-boxes-campaign.php:733
 msgid "New rule"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:699
+#: includes/meta-boxes-campaign.php:738
 msgid "Rule sections"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:708
+#: includes/meta-boxes-campaign.php:747
 msgid "Steps"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:709
+#: includes/meta-boxes-campaign.php:748
 msgid "What to remove"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:710
+#: includes/meta-boxes-campaign.php:749
 msgid "Review"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:711
+#: includes/meta-boxes-campaign.php:750
 msgid "Clean up"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:716
+#: includes/meta-boxes-campaign.php:755
 msgid "Step 1: What to compare"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:718
+#: includes/meta-boxes-campaign.php:757
 msgid "Rule name"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:720
+#: includes/meta-boxes-campaign.php:759
 msgid "Only you see this name. Pick something that says what the rule cleans."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:724
+#: includes/meta-boxes-campaign.php:763
 msgid "This rule was made with an add-on that is not active (for example, WP Delete Post Copies PRO), so it removes nothing for now. Activate the add-on to use it as it was. If you save it here, it becomes a duplicates rule."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:729
+#: includes/meta-boxes-campaign.php:768
 msgid "What should this rule remove?"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:769
+#: includes/meta-boxes-campaign.php:808
 msgid "Same title"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:769
+#: includes/meta-boxes-campaign.php:808
 msgid "Posts with the same title, even if the text differs. The most common case with feeds."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:770
+#: includes/meta-boxes-campaign.php:809
 msgid "Same content"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:770
+#: includes/meta-boxes-campaign.php:809
 msgid "Posts with exactly the same text, even with different titles."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:771
+#: includes/meta-boxes-campaign.php:810
 msgid "Same title and content"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:771
+#: includes/meta-boxes-campaign.php:810
 msgid "Only exact copies. The safest choice."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:783
+#: includes/meta-boxes-campaign.php:822
 msgid "Ignore capitalization and extra spaces"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:793
+#: includes/meta-boxes-campaign.php:832
 msgid "You can still pick a different copy in any group when you review the results."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:797
+#: includes/meta-boxes-campaign.php:836
 msgid "Never touch these posts"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:803
+#: includes/meta-boxes-campaign.php:842
 msgid "What happens to the copies"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:803
+#: includes/meta-boxes-campaign.php:842
 msgid "What happens to the removed posts"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:804
+#: includes/meta-boxes-campaign.php:843
 msgid "Used when you clean up from step 3 and by the automatic runs of this rule."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:807
+#: includes/meta-boxes-campaign.php:846
 msgid "Move to Trash"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:807
+#: includes/meta-boxes-campaign.php:846
 msgid "Recommended"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:808
+#: includes/meta-boxes-campaign.php:847
 msgid "You can restore them from the Trash or from the History of this rule. WordPress empties the Trash after 30 days."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:812
+#: includes/meta-boxes-campaign.php:851
 msgid "Delete permanently"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:813
+#: includes/meta-boxes-campaign.php:852
 msgid "The posts, their comments and custom fields are erased. This cannot be undone."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:822
+#: includes/meta-boxes-campaign.php:861
 msgid "Keep files"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:823
+#: includes/meta-boxes-campaign.php:862
 msgid "Images and documents stay in the Media Library."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:827
+#: includes/meta-boxes-campaign.php:866
 msgid "Delete files attached only to the removed posts"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:828
+#: includes/meta-boxes-campaign.php:867
 msgid "Only with “Delete permanently”. Files also used by a kept post are never deleted."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:832
+#: includes/meta-boxes-campaign.php:871
 msgid "Advanced"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:833
+#: includes/meta-boxes-campaign.php:872
 msgid "Also delete images found in the text of the removed posts"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:834
+#: includes/meta-boxes-campaign.php:873
 msgid "Only with “Delete permanently”, only files inside your uploads folder, and only if no other post uses them."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:837
+#: includes/meta-boxes-campaign.php:876
 msgid "Back to Clean up"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:844
+#: includes/meta-boxes-campaign.php:883
 msgid "Delete by date (PRO)"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:849
+#: includes/meta-boxes-campaign.php:888
 msgid "Not saved yet"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:851
+#: includes/meta-boxes-campaign.php:890
 msgid "Save"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:852
-#: includes/post-types.php:389
-#: includes/post-types.php:564
+#: includes/meta-boxes-campaign.php:891 includes/post-types.php:389 includes/post-types.php:564
 msgid "Scan"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:863
+#: includes/meta-boxes-campaign.php:902
 msgid "Step 3: Clean up"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:866
+#: includes/meta-boxes-campaign.php:905
 msgid "Ready to clean up"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:873
+#: includes/meta-boxes-campaign.php:912
 msgid "Change"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:875
+#: includes/meta-boxes-campaign.php:914
 msgid "The button below removes the selected posts right away. It does not wait for the automatic schedule and does not change it."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:878
+#: includes/meta-boxes-campaign.php:917
 msgid "Back"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:881
+#: includes/meta-boxes-campaign.php:920
 msgid "Clean up now"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:930
+#: includes/meta-boxes-campaign.php:969
 msgid "Post types"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:935
+#: includes/meta-boxes-campaign.php:974
 msgid "Show internal types"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:936
+#: includes/meta-boxes-campaign.php:975
 msgid "Removing copies of these can break menus, templates or other plugins. Use them only if you know what they are."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:988
-msgid "Post status"
+#: includes/paused-rules.php:110
+msgid "WP Delete Post Copies: your automatic clean-ups are paused because of the update"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:989
-msgid "Published"
+#: includes/paused-rules.php:111
+msgid "This version searches the whole site and may find more copies than before. Open each rule to review what it would remove, then turn the automatic runs back on."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:990
-msgid "More statuses"
+#: includes/paused-rules.php:120
+msgid "See all the rules"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:1006
-msgid "Categories"
+#: includes/paused-rules.php:127
+msgid "Turn on %s rule"
+msgid_plural "Turn on all %s rules"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/paused-rules.php:130
+msgid "Leave them paused"
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:1007
-msgid "All categories"
+#: includes/paused-rules.php:142 includes/post-types.php:580 includes/settings/wpedpc_settings.php:114
+msgid "You do not have permission to perform this action."
 msgstr ""
 
-#: includes/meta-boxes-campaign.php:1008
-msgid "Only posts in these categories"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1030
-#: includes/settings/wpedpc_settings.php:33
-msgid "Search posts by title"
-msgstr ""
-
-#. translators: %s: link to the Settings screen.
-#: includes/meta-boxes-campaign.php:1040
-#, php-format
-msgid "These posts are never removed by this rule. Posts protected in %s are skipped by every rule, and so are the front page, the posts page and the privacy policy page."
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1043
-msgid "Advanced: protect by ID"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1044
-msgid "Post IDs separated by commas"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1069
-msgid "Optional. Automatic runs skip the review step and do what you chose above for the removed posts."
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1071
-msgid "The new schedule was not valid, so it was not saved. The rule keeps its previous schedule, shown below."
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1075
-msgid "How often"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1077
-msgid "At regular intervals"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1078
-msgid "On certain days of the week"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1079
-msgid "Once a month"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1080
-msgid "Advanced: cron expression"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1083
-msgid "Interval"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1091
-msgid "on day"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1097
-msgid "of every month"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1101
-msgid "Days"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1108
-msgid "Every day"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1109
-msgid "Weekdays"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1110
-msgid "Weekends"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1114
-msgctxt "time of the day"
-msgid "At"
-msgstr ""
-
-#. translators: %s: number of the time.
-#: includes/meta-boxes-campaign.php:1119
-msgid "Remove this time"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1123
-msgid "+ Add a time"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1126
-msgid "Cron expression"
-msgstr ""
-
-#. translators: 1, 2: examples of cron expressions.
-#: includes/meta-boxes-campaign.php:1132
-#, php-format
-msgid "Five parts separated by spaces: minute, hour, day of the month, month and day of the week. For example, %1$s runs every Monday at 02:30 and %2$s runs on the 1st and 15th of every month at 06:00."
-msgstr ""
-
-#. translators: 1: time zone name; 2: link to Settings > General.
-#: includes/meta-boxes-campaign.php:1144
-#, php-format
-msgid "Times use the site time zone (%1$s). %2$s"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1146
-msgid "Change it"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1153
-msgid "Up to"
-msgstr ""
-
-#: includes/meta-boxes-campaign.php:1155
-msgid "copies per run"
-msgstr ""
+#: includes/paused-rules.php:153
+msgid "Automatic runs turned on for %s rule."
+msgid_plural "Automatic runs turned on for %s rules."
+msgstr[0] ""
+msgstr[1] ""
 
 #: includes/plugins.php:25
 msgid "General Settings"
@@ -2202,39 +2051,6 @@ msgstr ""
 msgid "etruel's Store"
 msgstr ""
 
-#: includes/post-types.php:46
-#: includes/post-types.php:47
-msgid "Add New Rule"
-msgstr ""
-
-#: includes/post-types.php:48
-msgid "Edit Rule"
-msgstr ""
-
-#: includes/post-types.php:49
-msgid "New Rule"
-msgstr ""
-
-#: includes/post-types.php:51
-msgid "View Rule"
-msgstr ""
-
-#: includes/post-types.php:52
-msgid "Search Rules"
-msgstr ""
-
-#: includes/post-types.php:53
-msgid "No rules found"
-msgstr ""
-
-#: includes/post-types.php:54
-msgid "No rules found in Trash"
-msgstr ""
-
-#: includes/post-types.php:56
-msgid "Duplicate Posts"
-msgstr ""
-
 #: includes/post-types.php:129
 msgid "For example: News duplicates"
 msgstr ""
@@ -2243,41 +2059,31 @@ msgstr ""
 msgid "Rule saved."
 msgstr ""
 
-#. translators: %s: number of rules.
 #: includes/post-types.php:156
-#, php-format
 msgid "%s rule updated."
 msgid_plural "%s rules updated."
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of rules.
 #: includes/post-types.php:158
-#, php-format
 msgid "%s rule not updated, somebody is editing it."
 msgid_plural "%s rules not updated, somebody is editing them."
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of rules.
 #: includes/post-types.php:160
-#, php-format
 msgid "%s rule permanently deleted."
 msgid_plural "%s rules permanently deleted."
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of rules.
 #: includes/post-types.php:162
-#, php-format
 msgid "%s rule moved to the Trash."
 msgid_plural "%s rules moved to the Trash."
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of rules.
 #: includes/post-types.php:164
-#, php-format
 msgid "%s rule restored from the Trash."
 msgid_plural "%s rules restored from the Trash."
 msgstr[0] ""
@@ -2323,9 +2129,7 @@ msgstr ""
 msgid "Off"
 msgstr ""
 
-#. translators: %s: rule name.
 #: includes/post-types.php:281
-#, php-format
 msgid "Run “%s” automatically"
 msgstr ""
 
@@ -2345,14 +2149,11 @@ msgstr ""
 msgid "Content"
 msgstr ""
 
-#: includes/post-types.php:313
-#: includes/run-campaign.php:358
+#: includes/post-types.php:313 includes/run-campaign.php:358
 msgid "Title"
 msgstr ""
 
-#. translators: %s: which copy is kept, e.g. "The oldest post".
 #: includes/post-types.php:318
-#, php-format
 msgid "Keeps: %s"
 msgstr ""
 
@@ -2372,16 +2173,16 @@ msgstr ""
 msgid "Never"
 msgstr ""
 
-#. translators: 1: number of posts, 2: time ago.
 #: includes/post-types.php:366
-#, php-format
 msgid "%1$s removed, %2$s ago"
 msgstr ""
 
-#. translators: %s: cron expression.
 #: includes/post-types.php:418
-#, php-format
 msgid "Cron: %s"
+msgstr ""
+
+#: includes/post-types.php:46 includes/post-types.php:47
+msgid "Add New Rule"
 msgstr ""
 
 #: includes/post-types.php:462
@@ -2404,22 +2205,23 @@ msgstr ""
 msgid "Rules running automatically"
 msgstr ""
 
-#. translators: %s: number of rules.
 #: includes/post-types.php:468
-#, php-format
 msgid "of %s"
 msgstr ""
 
+#: includes/post-types.php:48
+msgid "Edit Rule"
+msgstr ""
+
 #: includes/post-types.php:482
-msgid "No cleanup rules yet"
+msgid "No clean-up rules yet"
 msgstr ""
 
 #: includes/post-types.php:483
 msgid "Find posts with the same title or content and decide which copy to keep. Nothing is removed until you review the results."
 msgstr ""
 
-#: includes/post-types.php:487
-#: includes/post-types.php:511
+#: includes/post-types.php:487 includes/post-types.php:511
 msgid "Quick scan"
 msgstr ""
 
@@ -2431,8 +2233,7 @@ msgstr ""
 msgid "Run a quick scan"
 msgstr ""
 
-#: includes/post-types.php:492
-#: includes/post-types.php:494
+#: includes/post-types.php:492 includes/post-types.php:494
 msgid "Create a rule"
 msgstr ""
 
@@ -2440,16 +2241,31 @@ msgstr ""
 msgid "Choose the post types, what counts as a duplicate, which copy stays and whether it runs on a schedule."
 msgstr ""
 
+#: includes/post-types.php:51
+msgid "View Rule"
+msgstr ""
+
+#: includes/post-types.php:52
+msgid "Search Rules"
+msgstr ""
+
+#: includes/post-types.php:53
+msgid "No rules found"
+msgstr ""
+
+#: includes/post-types.php:54
+msgid "No rules found in Trash"
+msgstr ""
+
+#: includes/post-types.php:56
+msgid "Duplicate Posts"
+msgstr ""
+
 #: includes/post-types.php:576
 msgid "No rule ID has been supplied."
 msgstr ""
 
-#: includes/post-types.php:580
-#: includes/settings/wpedpc_settings.php:114
-msgid "You do not have permission to perform this action."
-msgstr ""
-
-#: includes/post-types.php:583
+#: includes/post-types.php:583 includes/run-campaign.php:259
 msgid "The supplied ID is not a rule."
 msgstr ""
 
@@ -2474,139 +2290,103 @@ msgid "Edit"
 msgstr ""
 
 #: includes/post-types.php:667
+msgid "Clear the history of this rule? This cannot be undone. The copies in the Trash stay there."
+msgstr ""
+
+#: includes/post-types.php:667
 msgid "Clear history"
 msgstr ""
 
-#: includes/review-actions.php:50
-msgid "Your session expired. Reload the page and try again."
+#: includes/review-actions.php:168
+msgid "The database could not finish the search. Try again with fewer post types or categories, or comparing only the title."
 msgstr ""
 
-#: includes/review-actions.php:65
-#: includes/review-actions.php:477
-msgid "This rule does not exist."
-msgstr ""
-
-#: includes/review-actions.php:89
-msgid "These results are too old. Scan again to clean up."
-msgstr ""
-
-#: includes/review-actions.php:231
+#: includes/review-actions.php:234
 msgid "This rule was made with an add-on that is not active. It removes nothing until the add-on is active again."
 msgstr ""
 
-#: includes/review-actions.php:292
+#: includes/review-actions.php:295
 msgid "Select at least one copy to clean up."
 msgstr ""
 
-#: includes/review-actions.php:342
+#: includes/review-actions.php:345
 msgid "This clean-up was stopped or has expired."
 msgstr ""
 
-#: includes/review-actions.php:346
+#: includes/review-actions.php:349 includes/run-campaign.php:273
 msgid "This rule is running right now. Wait a moment and try again."
 msgstr ""
 
-#. translators: %s: post title.
-#: includes/review-actions.php:419
-#, php-format
+#: includes/review-actions.php:366
+msgid "The database could not check which files are used by other posts. Try again in a moment."
+msgstr ""
+
+#: includes/review-actions.php:458
 msgid "“%s” restored."
 msgstr ""
 
-#: includes/review-actions.php:456
+#: includes/review-actions.php:502
 msgid "Scheduled"
 msgstr ""
 
-#: includes/review-actions.php:456
+#: includes/review-actions.php:502
 msgid "Manual"
 msgstr ""
 
-#. translators: %d: post ID.
-#: includes/run-campaign.php:82
-#, php-format
-msgid "-- Post %d skipped: not found or protected."
+#: includes/review-actions.php:53
+msgid "Your session expired. Reload the page and try again."
 msgstr ""
 
-#. translators: %d: post ID.
-#: includes/run-campaign.php:107
-#, php-format
-msgid "-- Post %d skipped: it does not match the rule any more."
+#: includes/review-actions.php:68 includes/review-actions.php:523
+msgid "This rule does not exist."
 msgstr ""
 
-#. translators: %d: post ID.
-#: includes/run-campaign.php:116
-#, php-format
-msgid "-- Post %d is already in the Trash."
+#: includes/review-actions.php:92
+msgid "These results are too old. Scan again to clean up."
 msgstr ""
 
-#. translators: %d: attachment ID.
-#: includes/run-campaign.php:129
-#, php-format
-msgid "-- Attachment %d kept: another post uses it."
-msgstr ""
-
-#. translators: %d: attachment ID.
-#: includes/run-campaign.php:135
-#, php-format
-msgid "-- Attachment %d deleted."
-msgstr ""
-
-#: includes/run-campaign.php:143
+#: includes/run-campaign.php:100
 msgid "-- Media kept: the post goes to the Trash, so its files are not touched."
 msgstr ""
 
-#. translators: %s: image URL.
-#: includes/run-campaign.php:192
-#, php-format
+#: includes/run-campaign.php:172
 msgid "-- Image %s kept: it is not in the uploads folder."
 msgstr ""
 
-#. translators: %s: image URL.
-#: includes/run-campaign.php:200
-#, php-format
+#: includes/run-campaign.php:177
 msgid "-- Image %s kept: file not found in the uploads folder."
 msgstr ""
 
-#. translators: %s: image URL.
-#: includes/run-campaign.php:214
-#: includes/run-campaign.php:228
-#, php-format
+#: includes/run-campaign.php:190
 msgid "-- Image %s kept: another post uses it."
 msgstr ""
 
-#. translators: 1: image URL, 2: attachment ID.
-#: includes/run-campaign.php:220
-#, php-format
+#: includes/run-campaign.php:197
 msgid "-- Image %1$s deleted (attachment %2$d)."
 msgstr ""
 
-#. translators: %s: file path inside the uploads folder.
-#: includes/run-campaign.php:234
-#, php-format
+#: includes/run-campaign.php:204
 msgid "-- Image file %s deleted."
 msgstr ""
 
-#: includes/run-campaign.php:259
-msgid "Logs of campaign deleted"
+#: includes/run-campaign.php:229
+msgid "History cleared."
 msgstr ""
 
-#: includes/run-campaign.php:261
-msgid "Something goes wrong.  The log was not deleted."
+#: includes/run-campaign.php:231
+msgid "The history could not be cleared."
 msgstr ""
 
-#: includes/run-campaign.php:289
-msgid "The supplied ID is not a campaign."
+#: includes/run-campaign.php:30
+msgid "-- Post %d skipped: not found or protected."
 msgstr ""
 
-#: includes/run-campaign.php:303
-msgid "This campaign is already running."
-msgstr ""
-
-#: includes/run-campaign.php:326
+#: includes/run-campaign.php:308
 msgid "Deleting:"
 msgstr ""
 
 #: includes/run-campaign.php:353
-msgid "Showing posts to delete"
+msgid "Posts to delete"
 msgstr ""
 
 #: includes/run-campaign.php:357
@@ -2618,23 +2398,23 @@ msgid "Category"
 msgstr ""
 
 #: includes/run-campaign.php:360
-msgid "Post Date"
+msgid "Post date"
 msgstr ""
 
 #: includes/run-campaign.php:362
-msgid "Correct Post ID"
+msgid "ID of the kept post"
 msgstr ""
 
 #: includes/run-campaign.php:363
-msgid "Correct Post Date"
+msgid "Date of the kept post"
 msgstr ""
 
 #: includes/run-campaign.php:396
-msgid "Attached Media"
+msgid "Attached file"
 msgstr ""
 
 #: includes/run-campaign.php:405
-msgid "Img in content"
+msgid "Image in the text"
 msgstr ""
 
 #: includes/run-campaign.php:406
@@ -2646,63 +2426,67 @@ msgid "(outside uploads: never deleted)"
 msgstr ""
 
 #: includes/run-campaign.php:418
-msgid "Meta key"
+msgid "Custom field"
 msgstr ""
 
 #: includes/run-campaign.php:425
-msgid "Open post in new tab."
+msgid "Open the post in a new tab"
 msgstr ""
 
 #: includes/run-campaign.php:426
-msgid "View Details."
+msgid "View details"
 msgstr ""
 
 #: includes/run-campaign.php:438
 msgid "Total"
 msgstr ""
 
-#. translators: 1: post ID, 2: post URL.
-#: includes/run-campaign.php:485
-#, php-format
-msgid "!! Problem deleting post %1$s - %2$s !!"
+#: includes/run-campaign.php:534
+msgid "Post %1$s (%2$s) could not be deleted."
 msgstr ""
 
-#. translators: 1: post title, 2: post ID.
-#: includes/run-campaign.php:489
-#, php-format
+#: includes/run-campaign.php:538
 msgid "\"%1$s\" (ID #%2$s) deleted."
 msgstr ""
 
-#: includes/run-campaign.php:512
-msgid "deleted posts copies!"
+#: includes/run-campaign.php:55
+msgid "-- Post %d skipped: it does not match the rule any more."
 msgstr ""
 
-#: includes/run-campaign.php:515
-msgid "Posts copies!"
+#: includes/run-campaign.php:565
+msgid "%s copy removed."
+msgid_plural "%s copies removed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/run-campaign.php:568 includes/run-campaign.php:571
+msgid "%s copy would be removed."
+msgid_plural "%s copies would be removed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/run-campaign.php:64
+msgid "-- Post %d is already in the Trash."
 msgstr ""
 
-#: includes/run-campaign.php:515
-msgid "Go to Campaign Results to see the list."
+#: includes/run-campaign.php:72
+msgid "-- Post %d skipped: the Trash is turned off on this site."
 msgstr ""
 
-#: includes/run-campaign.php:518
-msgid "posts copies!"
+#: includes/run-campaign.php:86
+msgid "-- Attachment %d kept: another post uses it."
 msgstr ""
 
-#: includes/settings/licenses-settings.php:21
-msgid "Add-on for WP Delete Post Copies that also deletes posts by date: posts older than a given date, or older than a number of months."
-msgstr ""
-
-#: includes/settings/licenses-settings.php:93
-msgid "WP Delete Post Copies Professional Addon"
+#: includes/run-campaign.php:92
+msgid "-- Attachment %d deleted."
 msgstr ""
 
 #: includes/settings/licenses-settings.php:107
 msgid "Enter the license key to receive updates."
 msgstr ""
 
-#: includes/settings/licenses-settings.php:110
-msgid "See More"
+#: includes/settings/licenses-settings.php:110 includes/settings/wpedpc_settings.php:91
+msgid "Learn more"
 msgstr ""
 
 #: includes/settings/licenses-settings.php:113
@@ -2710,7 +2494,27 @@ msgid "Get this extension"
 msgstr ""
 
 #: includes/settings/licenses-settings.php:125
-msgid "This is where you would enter the license keys for one of our premium plugins, should you activate one."
+msgid "The license key of an add-on goes here, once the add-on is active."
+msgstr ""
+
+#: includes/settings/licenses-settings.php:21
+msgid "Add-on for WP Delete Post Copies that also removes old posts: everything before a date, or older than a number of days, weeks, months or years."
+msgstr ""
+
+#: includes/settings/licenses-settings.php:93
+msgid "WP Delete Post Copies PRO"
+msgstr ""
+
+#: includes/settings/licenses-settings.php:99
+msgid "Installed"
+msgstr ""
+
+#: includes/settings/wpedpc_settings.php:119
+msgid "The link has expired. Go back, reload the page and try again."
+msgstr ""
+
+#: includes/settings/wpedpc_settings.php:133 includes/settings/wpedpc_settings.php:138
+msgid "Settings saved."
 msgstr ""
 
 #: includes/settings/wpedpc_settings.php:29
@@ -2721,9 +2525,7 @@ msgstr ""
 msgid "Use this for pages and posts that must never be removed, like your home page or legal notices."
 msgstr ""
 
-#. translators: %s: list of pages.
 #: includes/settings/wpedpc_settings.php:52
-#, php-format
 msgid "Always protected, without adding them here: %s (front page, posts page, privacy policy and shop pages)."
 msgstr ""
 
@@ -2760,16 +2562,11 @@ msgid "Delete posts by date"
 msgstr ""
 
 #: includes/settings/wpedpc_settings.php:89
-msgid "The PRO add-on adds a “Delete by date” section to every rule: remove posts older than a date or keep only the last few months."
-msgstr ""
-
-#: includes/settings/wpedpc_settings.php:91
-msgid "Learn more"
+msgid "The PRO add-on adds rules for old posts: remove what was published or last edited before a date, or keep only the last few months."
 msgstr ""
 
 #. translators: %s: link to the reviews page.
 #: includes/settings/wpedpc_settings.php:98
-#, php-format
 msgid "Does this plugin help you? %s"
 msgstr ""
 
@@ -2777,11 +2574,6 @@ msgstr ""
 msgid "Leave a review on WordPress.org"
 msgstr ""
 
-#: includes/settings/wpedpc_settings.php:119
-msgid "The link has expired. Go back, reload the page and try again."
-msgstr ""
-
-#: includes/settings/wpedpc_settings.php:133
-#: includes/settings/wpedpc_settings.php:138
-msgid "Settings saved."
+#: includes/update-gate.php:104
+msgid "Update WP Delete Post Copies to %s first. The PRO update becomes available right after."
 msgstr ""
