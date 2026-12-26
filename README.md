@@ -1,27 +1,26 @@
-# README #
-Development version of [WP Delete Post Copies](https://wordpress.org/plugins/etruel-del-post-copies/)
+# WP Delete Post Copies
 
-This plugin searches duplicated posts by title or content, filtering by category and can permanently delete them with images or send them to the trash in manual mode or automatic scheduled with WordPress cron.
+Development version of [WP Delete Post Copies](https://wordpress.org/plugins/etruel-del-post-copies/), a WordPress plugin that finds duplicate posts by title or content and removes the extra copies.
 
-And as a special feature, the erasing images by two different manners, images attached to posts can be trash or delete permanently and also can delete images added in posts content by html tag .
-The images in posts content can be deleted from the folder if they are hosted locally.
+![Review the duplicate groups before removing them](screenshot-3.png)
 
-### Some Features ###
-    Allows limit the query to avoid timeouts or high loads on the server when performing Mysql queries.
-    Allows send to trash or delete permanently the posts or any post type, public or private as well images or attachments of every post.
-    Also deletes custom meta fields values from postmeta table of each deleted post.
-    Allows to delete attachments.
-    Allows to search and permanently delete images in posts content if they are hosted locally.
-    Allows to filter by post status, revisions or also inherit.
-    Allows to filter on one or some categories. But if ignores categories, the query is very much quicker.
-    You can select if it should be kept as original the first or the last duplicated post, deleting the others.
-    Allows exclude posts to delete by post IDs.
-    You can preview a table of posts before make the delete in manual mode.
-    You can manually delete any single post from the preview table.
+## Features
 
-Is probable that if there is a large amount of duplicated posts, for the timeouts on each server, the query can be interrupted when is proceeding manually and therefore the log can’t be recorded. To avoid this decreases the “Limit per time” value. A value of 100 or 150 is suitable, but also with 10 at a time, works very well.
+- Rules in 3 steps: what to compare, review, clean up.
+- Works with posts, pages, products and any other post type, filtered by status and category.
+- You choose which copy stays: oldest, newest, most recently edited, most comments or with a featured image.
+- Move to Trash by default. Deleting permanently asks for confirmation.
+- History of every run, with Restore and a CSV report.
+- Attached files and images in the content are deleted only with permanent deletion, and only if nothing else uses them.
+- Protected posts that no rule may touch.
+- Automatic clean-ups on a schedule.
+- Made for very large sites: the database does the search, and clean-ups run in batches.
+- In 17 languages.
 
-PLEASE MAKE BACKUPs OF YOUR DATABASE AND FILES BEFORE USE. This will avoid you many problems if something goes wrong.
+Requires WordPress 6.2 and PHP 7.4.
 
-### How do I get set up? ###
-Find help and instructions at the link above.
+Please back up your database and files before deleting posts permanently.
+
+## Help
+
+Use the Help tab of each screen, or the [support forum](https://wordpress.org/support/plugin/etruel-del-post-copies/).

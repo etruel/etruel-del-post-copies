@@ -9,71 +9,72 @@ Stable tag: 7.0.0
 License: GPLv2 or later  
 License URI: http://www.gnu.org/licenses/gpl-2.0.html  
 
-Delete duplicate posts by title or content, including attachments, with powerful filters. Supports manual and scheduled cleanups.
+Find duplicate posts by title or content, review them and remove the extra copies. With Trash, history, restore and automatic clean-ups.
 
 == Description ==
 
-**WP Delete Post Copies** is a powerful tool to search and delete duplicate posts by comparing their titles or content. You can filter results by category or post status, choose which post to keep, and remove the rest — including their media files.
+**WP Delete Post Copies** finds the posts that are repeated on your site and removes the extra copies. You see every group of duplicates first, choose which copy stays, and the rest go to the Trash.
 
-You can run deletions manually with previews or set up scheduled cleanups using WordPress cron jobs. This plugin also offers the unique feature of deleting locally hosted images from post content (`<img>` tags), in addition to attached media.
+It works with posts, pages, products and any other post type, on small blogs and on very large sites.
 
-Maker of Campaigns of deletes. With every campaign can search and delete duplicated posts (types) by title or content on different categories and can permanently delete them with images or send them to the trash in manual mode or automatic squeduled with Wordpress cron.
+= Clean up in 3 steps =
 
-> ⚠️ **Please backup your database and files before running deletions.**
+1. **What to compare:** same title, same content or both, and where to look: post types, statuses and categories.
+2. **Review:** the duplicate groups, with the copy that stays marked in green. Keep another one, or skip any post.
+3. **Clean up:** move the copies to the Trash or delete them permanently.
 
-=== Key Features ===
+Save it as a **rule** and run it whenever you want, or let it run by itself. Just installed? **Quick scan** looks for published posts with the same title in one click.
 
-* Detects duplicates by **title**, **content**, or both, optionally ignoring capitalization and extra spaces.
-* Finds duplicates on large sites: the database returns only the repeated posts, whatever the size of the site.
-* **Review before removing:** every manual clean-up shows the duplicate groups first. You choose which copy stays in each group and can skip any copy.
-* Choose which copy is kept: the oldest, the newest, the most recently edited, the one with most comments or the one with a featured image.
-* **Move to Trash by default.** Deleting permanently is a separate option and asks you to type the number of posts to confirm.
-* Clean-ups run in small batches with a progress bar and a **Stop** button, so the server never times out.
-* **History** of every run: which posts were removed, which post was kept instead, **Restore** while they are in the Trash, and a CSV report.
-* Optional **schedule**: every day, every week, every few hours or a custom cron expression.
-* Filter by **post types**, **post status** and **categories**. Internal post types are hidden unless you ask for them.
-* Protect posts that no rule may touch.
-* Attached files and images in the content are only deleted with "Delete permanently", only inside the uploads folder and only if no other post uses them.
+= You are always in control =
 
-== Why use WP Delete Post Copies? ==
+* **Review before removing:** a manual clean-up removes only the posts you saw and selected.
+* **Move to Trash by default.** Deleting permanently is a separate option, and it asks you to type the number of posts to confirm.
+* **History and Restore:** which posts each run removed, which one was kept, a button to bring them back while they are in the Trash, and a CSV report.
+* **Protected posts:** choose the posts no rule may touch. The front page, the posts page, the privacy policy page and the WooCommerce pages are always protected.
+* **You choose which copy stays:** the oldest, the newest, the most recently edited, the one with most comments or the one with a featured image.
 
-Cleaning up duplicate content is essential for:
+= Images and files, handled with care =
 
-✅ **Improving SEO** — Avoid penalties from search engines due to repeated content.  
-✅ **Optimizing database performance** — Fewer posts = faster queries.  
-✅ **Reducing storage usage** — Delete media files tied to duplicates and save space.  
-✅ **Maintaining editorial quality** — Keep your content clear and consistent.  
-✅ **Saving time** — Automate cleanups and avoid tedious manual checks.
+With "Delete permanently" you can also remove the files attached to the copies and the images inside their content. A file is kept while anything else uses it: another post, a gallery, a product, a custom field, a page builder, a category, the logo or the site icon.
 
-== Large sites ==
+= Automatic clean-ups =
 
-Manual clean-ups work in batches of 10 posts per request, so they are not interrupted by server timeouts. Scheduled runs remove up to "copies per run" posts each time (100 by default); lower that value on slow servers.
+Turn on the schedule of a rule and choose when it runs: every few minutes or hours, on some days of the week at up to 4 times, or once a month. The next 3 runs are always on screen. Cron expressions are there for advanced users.
 
-**PLEASE MAKE BACKUPs OF YOUR DATABASE AND FILES BEFORE USE.**
-This will avoid you many problems if something goes wrong.
+= Made for very large sites =
 
-== Add-On ==  
-🔌 **[WP Delete Post Copies PRO](https://etruel.com/downloads/etruel-del-post-copies-pro/)**
-Take your site cleanup to the next level.  
-With **WP Delete Post Copies PRO**, you can not only remove duplicates — you can also schedule campaigns to automatically delete old posts based on a selected date.
+* The database does the search and returns only the posts of that run.
+* Manual clean-ups work in small batches, with a progress bar and a **Stop** button.
+* Searches and automatic runs have a time limit, and what is left waits for the next run.
 
-Perfect for:  
-✅ Implementing content retention policies (e.g., automatically delete posts older than 6 months).  
-✅ Keeping your database lean and optimized continuously.  
-✅ Improving SEO by removing outdated content.  
-✅ Saving server space by deleting old media linked to posts.
+= In your language =
 
-**Additional PRO Features:**  
-- Scheduled campaigns to delete old posts by selected date.  
-- More filters and advanced configuration options.  
-- Better performance on large sites with big databases.  
-- Priority support and ongoing updates.
+Every screen and the help tabs come in 17 languages: Arabic, Chinese, Dutch, French, German, Greek, Italian, Japanese, Persian, Polish, Portuguese (Brazil), Romanian, Russian, Slovak, Spanish (12 countries), Turkish and Vietnamese.
 
-> 📢 Many users already trust our tools to keep their sites fast and free of duplicate content!  
-**[Click here to learn more about WP Delete Post Copies PRO](https://etruel.com/downloads/etruel-del-post-copies-pro/)**
+= Why clean up duplicate posts? =
 
+* **SEO:** search engines find one page for each story instead of several.
+* **Order:** readers and editors find what they look for.
+* **Space:** fewer posts in the database and fewer files on the server.
+* **Time:** a rule does in seconds what takes hours by hand.
 
-**DISCLAIMER:**
+It goes very well with sites that import content from feeds, where the same story often arrives more than once.
+
+> **Please back up your database and files before deleting posts permanently.**
+
+= WP Delete Post Copies PRO =
+
+**[WP Delete Post Copies PRO](https://etruel.com/downloads/etruel-del-post-copies-pro/)** adds a second type of rule: **Old posts**.
+
+* Remove the posts older than a period, for example 6 months. The limit moves forward every day, so the site keeps only the most recent ones.
+* Or everything before a fixed date.
+* By the day the post was published or the day it was last edited.
+* With the same review, history, restore, protected posts and schedule.
+
+Perfect for news, events, offers and any content that expires.
+
+= Disclaimer =
+
 This plugin is designed to permanently delete posts, images, and other data. Use it with extreme caution.
 The use of this plugin and its extensions is entirely at your own risk. We will not be held responsible for any issues arising from its use, including but not limited to: difficulties in operation, inaccuracies or incomplete results, data loss, compatibility problems, computer viruses, malicious code, or any other technical problems.
 We are not liable for any direct, indirect, incidental, special, consequential, or punitive damages (including but not limited to lost profits, lost data, costs of replacement services, or missed business opportunities) resulting from the use of this plugin or any related tools, services, or linked resources — regardless of the cause or legal theory, even if we have been advised of the possibility of such damages.
@@ -83,7 +84,33 @@ You can either install it automatically from the WordPress admin, or do it manua
 
 1. Upload the plugin to `/wp-content/plugins/` and unzip it.
 2. Activate it from the **Plugins** menu in WordPress.
-3. Go to **Duplicate Posts** in the admin menu and run a quick scan, or create a rule.
+3. Go to **Duplicate Posts** in the admin menu and run a quick scan or create a rule.
+
+== Frequently Asked Questions ==
+
+= Can I get back a post that was removed? =
+
+Yes, if the rule moves the copies to the Trash, which is the default. Open **Duplicate Posts > History**, find the post and click "Restore". Posts deleted permanently cannot be restored.
+
+= Will the plugin remove anything by itself? =
+
+Only if you turn on the schedule of a rule. New rules run when you start them.
+
+= I am updating from version 6. What happens to my campaigns? =
+
+They are now called rules and keep their settings. The scheduled ones wait paused, because the search now covers the whole site: a notice links to each one so you can review it and turn it on again.
+
+= How many posts does an automatic run remove? =
+
+Up to the "copies per run" of the rule: 100 by default and up to 1,000. The rest waits for the next run.
+
+= What happens to the images of the copies? =
+
+Nothing, unless you choose to delete them, which is only possible with "Delete permanently". Files that something else on the site uses are kept.
+
+= Does it work with WooCommerce products and custom post types? =
+
+Yes. Choose the post types in "Where to look".
 
 == Screenshots ==
 1. Rules list: schedule switch, what each rule compares and the result of its last run.
