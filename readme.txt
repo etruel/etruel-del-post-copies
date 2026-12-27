@@ -122,7 +122,7 @@ Yes. Choose the post types in "Where to look".
 
 == Changelog ==
 
-= 7.0.0 =
+= 7.0.0 Dec 28, 2026 =
 
 * **New interface:** a "Duplicate Posts" menu with Rules (the new name of Campaigns), a rule editor in 3 steps (What to compare, Review, Clean up), a History page and a simpler Settings page.
 * **Review before removing:** manual clean-ups show the duplicate groups first and only remove the posts you saw.
